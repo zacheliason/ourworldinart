@@ -33,7 +33,7 @@ npm run dev
 npm run build
 ```
 
-Deployments are performed by the GitHub Pages workflow. Do not commit API keys or `.env` files.
+Deployments are performed by a dispatch from this source repository to the separate `ourworldinart/ourworldinart.github.io` Pages repository. The target repository builds this source at the requested commit and deploys the resulting artifact. Do not commit API keys, compiled `dist/` files, or `.env` files.
 
 ## Project structure
 
