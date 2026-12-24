@@ -86,6 +86,7 @@ export default {
             artists: [],
             artistsMap: null,
             artworks: null,
+            locations: null,
             desktopSearchQuery: '',
             mobileSearchQuery: '',
             showMoved: false,
@@ -115,7 +116,7 @@ export default {
         },
 
         filteredArtworks() {
-            if (!this.artworks || this.isTyping) {
+            if (!this.artworks || !this.locations || this.isTyping) {
                 return this.cachedGeojson || [];
             }
 
@@ -187,6 +188,7 @@ export default {
             .then(response => response.json())
             .then(jsonData => {
                 this.locations = jsonData
+                this.initializeMapWhenReady()
             })
             .catch(error => {
                 console.error(error);
@@ -197,7 +199,7 @@ export default {
             .then(response => response.json())
             .then(jsonData => {
                 this.artworks = jsonData.map((artwork, index) => ({ ...artwork, history_id: `legacy:${index}` }))
-                this.initMap(this.to_geojson(this.jitter(this.join_location(this.artworks, this.locations))));
+                this.initializeMapWhenReady()
             })
             .catch(error => {
                 console.error(error);
@@ -254,6 +256,12 @@ export default {
             if (!this.showMoved) return artworks
             const movedIds = new Set(this.moves.map(move => move.id))
             return artworks.filter(artwork => movedIds.has(artwork.history_id) || movedIds.has(artwork.qid))
+        },
+
+        initializeMapWhenReady() {
+            if (!this.artworks || !this.locations || this.map) return
+            const joinedArtworks = this.join_location(this.artworks, this.locations)
+            this.initMap(this.to_geojson(this.jitter(joinedArtworks)))
         },
 
         isMobile() {
@@ -413,6 +421,7 @@ export default {
         join_location(artworks, locations) {
             return artworks.map(artwork => {
                 const location = locations[artwork.location_id];
+                if (!location) return null;
                 return {
                     ...artwork,
                     Latitude: location[0],
@@ -420,7 +429,7 @@ export default {
                     location: location[2],
                     location_header: location[3]
                 };
-            });
+            }).filter(Boolean);
         },
 
         handleKeyPress(event) {
