@@ -1,21 +1,25 @@
 {
   "name": "OurWorldInArt",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
     "preview": "vite preview --port 4173",
-    "deploy": "gh-pages -d dist"
+    "refresh": "node scripts/refresh.mjs",
+    "build:registry": "node scripts/build-registry.mjs",
+    "lint": "eslint --ext .js,.mjs scripts src/main.js vite.config.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "mapbox-gl": "^3.4.0",
-    "vue": "^3.2.38",
-    "vue-browser-detect-plugin": "^0.1.18",
-    "vue-router": "^4.1.5"
+    "vue": "^3.2.38"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^3.0.3",
+    "eslint": "^8.57.1",
     "gh-pages": "^6.1.1",
+    "prettier": "^3.10.2",
     "vite": "^3.0.9"
   }
 }

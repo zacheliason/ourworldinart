@@ -1,0 +1,49 @@
+# Our World in Art
+
+An interactive map of artworks and their published museum locations, built with Vue 3, Vite, Mapbox GL JS, and static JSON data.
+
+[Live map](https://zacheliason.github.io/ourworldinart/)
+
+## Why it exists
+
+I built this because I kept wishing I knew where to find paintings by Marc Chagall. It started as a scrape of public Wikipedia and WikiArt information and now keeps a traceable monthly record of published locations.
+
+## How it works
+
+- Vue 3 renders the interface and Mapbox GL JS renders the map.
+- `public/*.json` is the current static collection used by the site.
+- `scripts/refresh.mjs` creates monthly snapshots in `snapshots/` and appends detected changes to `moves.jsonl`.
+- GitHub Actions runs the build on pull requests and refreshes data monthly.
+
+## Data and licences
+
+The collection combines the original Wikipedia/WikiArt data with Wikidata and museum open data. Planned/implemented adapters cover the Art Institute of Chicago (CC0 images), Cleveland Museum of Art (CC0), the Met (CC0 open-access collection), and legacy museum locations. Source records and image rights remain governed by each provider; the code is MIT licensed. See the linked provider documentation before reusing data.
+
+## Limitations
+
+This is a monthly snapshot, not a live availability service. A pin means an artwork was last published at that museum or gallery; it may be in storage, conservation, or on loan. Missing images mean the source image is unavailable or its link has broken, not that the work does not exist. Check with the museum before travelling.
+
+## Run locally
+
+```sh
+npm install
+cp .env.example .env
+# Set VITE_MAPBOX_TOKEN in .env
+npm run dev
+npm run build
+```
+
+Deployments are performed by the GitHub Pages workflow. Do not commit API keys or `.env` files.
+
+## Project structure
+
+- `src/components/Map.vue`: map, filters, and artwork popup.
+- `public/artworks.json`, `public/locations.json`: current legacy data.
+- `data/artworks.registry.json`: stable refresh inputs and source IDs.
+- `scripts/refresh.mjs`: monthly snapshot and movement pipeline.
+- `snapshots/`, `moves.jsonl`: location history.
+- `.github/workflows/`: build, refresh, link check, and Pages deployment automation.
+
+## Licence
+
+The application code is MIT licensed. Data and images retain the licences of their original sources.

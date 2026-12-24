@@ -1,9 +1,12 @@
 import { createApp } from 'vue'
 import App from './App.vue'
-import router from './router'
 import './assets/main.css'
 
-const app = createApp(App)
+window.__owaImageFailed = (img) => {
+  const fallback = document.createElement('div')
+  fallback.className = 'image-not-found'
+  fallback.textContent = 'no image found'
+  img.replaceWith(fallback)
+}
 
-app.use(router)
-app.mount('#app')
+createApp(App).mount('#app')

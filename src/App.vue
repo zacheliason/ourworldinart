@@ -6,7 +6,7 @@
 
 <script>
   import Map from './components/Map.vue';
-  import '../node_modules/mapbox-gl/dist/mapbox-gl.css';
+  import 'mapbox-gl/dist/mapbox-gl.css';
 
   export default {
     components: {

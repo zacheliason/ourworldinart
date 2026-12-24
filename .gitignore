@@ -16,6 +16,8 @@ dist
 dist-ssr
 coverage
 *.local
+.env
+artwork-links.txt
 
 /cypress/videos/
 /cypress/screenshots/

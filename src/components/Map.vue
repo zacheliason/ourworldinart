@@ -1,5 +1,8 @@
 <template> 
     <div ref="mapContainer" class="map-container"></div>
+    <a class="last-updated" :class="{ 'popup-open': current_popup }" href="#about" v-if="meta.last_updated">
+        Data current as of {{ formatDate(meta.last_updated) }}
+    </a>
     <div id='popup' v-if="current_popup !== ''">
         <div @click='() => current_popup=""' class="x"></div>
         <div id='pop' v-html="current_popup"></div>
@@ -37,21 +40,26 @@
                 </option>
             </datalist>
         </div>
+        <div id="moved-filter-section" v-if="show_tab">
+            <label class="moved-filter">
+                <input type="checkbox" v-model="showMoved">
+                <span>Show moved works</span>
+            </label>
+        </div>
         <div id="filter-tab" v-if="show_tab" @click="() => show_tab=false" title="click to minimize">
             <p>Click on individual artpieces (the white circles) to pull up metadata associated with each one. The artworks on the map continually filter as you type inside the artists box.</p>
-            <p>This map contains all pieces of art I could (easily) find on English Wikipedia and Wikiarts. I made it because I kept wishing I knew where to find paintings by Marc Chagall.</p>
+            <p>This map is a snapshot of locations of works I could find or scrape from public sources (museum open-data APIs, Wikidata, Wikipedia). Each work links to the source used for its location. Treat every pin as “last seen here” rather than “definitely here today”—artpieces are frequently bought, in storage, in conservation, or on loan, or transferred.</p>
+            <p>Images are public-domain or openly licensed where shown and credited to their source. a “no image found” tile means the image is missing or its source link has fallen to internet decay.</p>
+            <p id="about">I built this map because I kept wishing I knew where to find paintings by Marc Chagall!</p>
             <p>The color theme for this website is <a target="_blank" href='https://en.wikipedia.org/wiki/International_orange'>International Orange</a>; the type is set in <span class='key' style='padding-right:0;'><a target="_blank" href='https://en.wikipedia.org/wiki/Futura_(typeface)'>Futura</a></span> and <span style="font-style:italic"><a target="_blank" href='https://en.wikipedia.org/wiki/Mrs_Eaves'>Mrs Eaves</a></span>.</p>
-            <p v-if="out_of_utah" title="">
-                <hr>
-                <p>The costs of hosting this website are low (but not zero) and I am a student! Tip if you like.</p>
-                <div class="stripe-center">
-                    <stripe-buy-button
-                    buy-button-id="buy_btn_1PMmbDKc9EdKPsttWXvRCHhy"
-                    publishable-key="pk_live_51PMmGsKc9EdKPsttzQaandDD1cUFPhAe5D9UeR0iT5gyXOs6gxMZUDF5J7T5XMivMnswRVqxTQGdP9z4PqtHYLy100zZlYNnzm"
-                    >
-                    </stripe-buy-button>
-                </div>
-            </p>
+            <section v-if="moves.length" class="recent-moves">
+                <h3>Recently moved</h3>
+                <p v-for="move in moves.slice().reverse().slice(0, 10)" :key="`${move.id}-${move.datetime}`">
+                    <strong>{{ move.id }}</strong><br>
+                    {{ move.from_location }} → {{ move.to_location }}<br>
+                    <small>{{ formatDate(move.datetime) }}</small>
+                </p>
+            </section>
             
             <div class="icons">
                 <a href="https://github.com/zacheliason" title="Zach Eliason Github"><i class="fa-brands fa-github"></i></a>
@@ -68,7 +76,7 @@
 <script>
 // import { ref } from 'vue'
 import mapboxgl from 'mapbox-gl';
-mapboxgl.accessToken = "pk.eyJ1IjoiemNoZSIsImEiOiJjbHdpMGo5ZG4wazBiMmlxcmpoM2ZkODB0In0.5QZCNahVxBS40uHJu7ONww";
+mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN || '';
 
 export default {
     data() {
@@ -79,18 +87,19 @@ export default {
             artworks: null,
             desktopSearchQuery: '',
             mobileSearchQuery: '',
+            showMoved: false,
+            moves: [],
             debouncedSearchQuery: '',
             artistSearchQuery: '',
             map: null,
             current_popup: '',
-            out_of_utah: false,
+            meta: {},
             previousActiveMarker: null,
             show_tab: true,
             debounceTimeout: null,
             isTyping: false,
             updateMapTimeout: null,
             cachedGeojson: null,
-            initMapLocation: null,
         };
     },
 
@@ -113,18 +122,18 @@ export default {
 
             if (searchQuery === '') {
                 const result = this.to_geojson(
-                    this.jitter(this.join_location(this.artworks, this.locations))
+                    this.jitter(this.join_location(this.filterMoved(this.artworks), this.locations))
                 );
                 this.cachedGeojson = result;
                 return result;
             }
 
-            const matchingArtworks = this.artworks.filter((artwork) => 
+            const matchingArtworks = this.artworks.filter((artwork) =>
                 artwork.artist.toLowerCase().includes(searchQuery)
             );
 
             const result = this.to_geojson(
-                this.jitter(this.join_location(matchingArtworks, this.locations))
+                this.jitter(this.join_location(this.filterMoved(matchingArtworks), this.locations))
             );
             this.cachedGeojson = result;
             return result;
@@ -157,40 +166,6 @@ export default {
             .setAttribute("content","width=device-width, initial-scale=1, maximum-scale=1");
         }
 
-        let ip = ""
-
-        fetch('https://api.ipify.org?format=json')
-        .then(x => x.json())
-        .then(({ ip }) => {
-            this.ip = ip;
-        });
-
-        const getIPInfo = async () => {
-            const url = `http://ip-api.com/json/${ip}`;
-
-            try {
-                const response = await fetch(url);
-                
-                if (!response.ok) {
-                    throw new Error('Network response was not ok ' + response.statusText);
-                }
-
-                const data = await response.json();
-                if ((('country' in data) && data.country != "United States") || ('country' in data && data.country == "United States" && 'region' in data && data.region != "UT")) {
-                    // comment back in for payment tab
-                    this.out_of_utah = false;
-                }
-                // Save latitude and longitude from IP address
-                this.initMapLocation = [data.lat, data.lon];
-                console.log(this.initMapLocation);
-                console.log(data.lon);
-            } catch (error) {
-                // console.log(error.message)
-            }
-        };
-
-        getIPInfo()
-
         fetch('artists_wikipedia.json')
             .then(response => response.json())
             .then(jsonData => {
@@ -200,6 +175,11 @@ export default {
             .catch(error => {
                 console.error(error);
             });
+
+        fetch('data/meta.json')
+            .then(response => response.json())
+            .then(jsonData => { this.meta = jsonData })
+            .catch(error => console.error('Metadata could not be loaded:', error));
  
 
         fetch('locations.json')
@@ -215,12 +195,17 @@ export default {
         fetch('artworks.json')
             .then(response => response.json())
             .then(jsonData => {
-                this.artworks = jsonData
+                this.artworks = jsonData.map((artwork, index) => ({ ...artwork, history_id: `legacy:${index}` }))
                 this.initMap(this.to_geojson(this.jitter(this.join_location(this.artworks, this.locations))));
             })
             .catch(error => {
                 console.error(error);
             });
+
+        fetch('data/moves.json')
+            .then(response => response.json())
+            .then(jsonData => { this.moves = jsonData })
+            .catch(error => console.error('Movement history could not be loaded:', error));
     },
     methods: {
         handleDesktopInput(event) {
@@ -264,6 +249,12 @@ export default {
             }, this.is_mobile ? 500 : 200); // Longer delay for mobile
         },
 
+        filterMoved(artworks) {
+            if (!this.showMoved) return artworks
+            const movedIds = new Set(this.moves.map(move => move.id))
+            return artworks.filter(artwork => movedIds.has(artwork.history_id) || movedIds.has(artwork.qid))
+        },
+
         isMobile() {
             const userAgent = navigator.userAgent;
 
@@ -288,6 +279,8 @@ export default {
 
             for (const [key, group] of pointsMap.entries()) {
                 if (group.length > 1) {
+                    // Keep image-bearing works closest to the shared location pin.
+                    group.sort((a, b) => Number(Boolean(b.image)) - Number(Boolean(a.image)));
                     const [latitude, longitude] = key.split(",").map(Number);
                     const packedCoords = this.packPoints(group.length, latitude, longitude);
 
@@ -556,8 +549,10 @@ export default {
                         'circle-color': [
                             'case',
                             ['boolean', ['feature-state', 'active'], false],
-                            '#FF4F00', 
-                            'white'
+                            '#FF4F00',
+                            ['to-boolean', ['get', 'image']],
+                            'white',
+                            '#9a9a9a'
                         ],
                         'circle-radius': clusterSize
                     }
@@ -636,21 +631,24 @@ export default {
         generatePopupHTML(artwork) {
             let html = "<div style='width:100%;'><div class='m-spacer'></div><div class='m-spacer'></div>"
 
-            if ('image' in artwork) {
-                html += `<div style='text-align:center;'><img class='artwork-image' src=${artwork.image}></div>`
+            if (artwork.image) {
+                const title = this.escapeHtml(artwork.title || 'Artwork')
+                const artist = this.escapeHtml(artwork.artist || 'Unknown artist')
+                const imageUrl = this.escapeHtml(artwork.image)
+                html += `<div style='text-align:center;'><img class='artwork-image' src="${imageUrl}" alt="${title} by ${artist}" loading="lazy" referrerpolicy="no-referrer" onerror="window.__owaImageFailed(this)"></div>`
             } else{
                 html += `<div style='text-align:center;'><div class="image-not-found">no image found</div></div>`
             }
 
-            html += `<h2 class="artwork-title">${artwork.title}</h2>`
+            html += `<h2 class="artwork-title">${this.escapeHtml(artwork.title)}</h2>`
 
             if ('location_header' in artwork) {
                 html += `<div class='artwork-location'>`
-                html += `${artwork.location_header}</div>`
+                html += `${this.escapeHtml(artwork.location_header)}</div>`
             }
 
             html += "<hr>"
-            const skipKeys = ['title', 'image', 'location_header', 'use_date']
+            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id']
 
             // Define the order of keys
             const keyOrder = ['artist', 'location', 'Category', 'date', ...Object.keys(artwork).filter(key => (!skipKeys.includes(key)) && !['artist', 'date', 'Category', 'location'].includes(key)).sort()];
@@ -660,7 +658,7 @@ export default {
                     continue;
                 }
                 const value = artwork[key];
-                html += `<div class='value'><span class='key'>${key}:</span>${value}</div><br>`;
+                html += `<div class='value'><span class='key'>${this.escapeHtml(key)}:</span>${this.escapeHtml(value)}</div><br>`;
             }
 
             const use_date = artwork.use_date
@@ -696,6 +694,16 @@ export default {
 
         return html; 
       },
+
+        escapeHtml(value) {
+            return String(value ?? '').replace(/[&<>'"]/g, character => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
+            })[character])
+        },
+
+        formatDate(value) {
+            return new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(value))
+        },
     },
 
     watch: {
@@ -721,7 +729,7 @@ export default {
         if (this.debounceTimeout) {
             clearTimeout(this.debounceTimeout);
         }
-        this.map.remove();
+        if (this.map) this.map.remove();
         this.map = null;
     }
 }
@@ -745,9 +753,59 @@ img {
   flex: 1;
 }
 
-.stripe-center {
-    display:flex;
-    justify-content: center;
+.last-updated {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 10;
+    padding: .35rem .65rem;
+    color: white;
+    background: rgba(40, 40, 40, .86);
+    font-family: 'futura-pt', sans-serif;
+    font-size: .8rem;
+    text-transform: uppercase;
+}
+
+.last-updated.popup-open {
+    display: none;
+}
+
+.moved-filter {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    color: white;
+    font-family: 'futura-pt', sans-serif;
+    font-size: .8rem;
+    text-transform: uppercase;
+}
+
+.moved-filter input {
+    width: auto !important;
+    margin: 0 .55rem 0 0;
+    accent-color: #FF4F00;
+}
+
+#moved-filter-section {
+    flex: 0 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+    padding: .8rem 2rem;
+    color: white;
+    background-color: rgba(125, 125, 125, .95);
+    border-bottom: 1px solid #cfcfcf;
+}
+
+.recent-moves h3 {
+    margin-bottom: .25rem;
+    color: #FF4F00;
+    font-family: 'futura-pt', sans-serif;
+    text-transform: uppercase;
+}
+
+.recent-moves p {
+    border-top: 1px solid #ddd;
+    padding-top: .5rem;
 }
 
 #filters label {
@@ -763,15 +821,20 @@ img {
 }
 
 #filters {
-    display: inline-block;
+    display: flex;
+    flex-direction: column;
     position: fixed;
     top: 50px;
     left: 50px;
     color:white;
     min-width: 300px;
+    width: max-content;
+    max-height: calc(100vh - 100px);
+    overflow: hidden;
 }
 
 #filter-box {
+    flex: 0 0 auto;
     font-weight: 600;
     text-transform: uppercase;
     background-color: rgba(85,85,85,.9);
@@ -784,7 +847,10 @@ img {
 }
 
 #filter-tab {
+    flex: 1 1 auto;
+    min-height: 0;
     cursor: pointer;
+    width: 100%;
     max-width: 310px;
     overflow-y: scroll;
     font-size: 1.1em;
@@ -794,7 +860,8 @@ img {
     border-radius: 0 0 5px 5px;
     color: black;
     padding:1em 2em;
-    max-height: calc(100vh - 203.5px)
+    box-sizing: border-box;
+    max-height: none;
 }
 
 .icons {
@@ -935,7 +1002,7 @@ display: none !important;
     position: relative;
     width: 2.5em;
     height: 30px; /* Adjust height as needed */
-    background-color: white;
+    background-color: rgba(85, 85, 85, .9);
     cursor: pointer;
     border-radius: 0 0 5px 5px;
     opacity: .9;
@@ -952,8 +1019,8 @@ display: none !important;
     width: 10px;
     height: 10px;
     transform: translate(-50%, -50%) rotate(45deg);
-    border-right: 3px solid #FF4F00;
-    border-bottom: 3px solid #FF4F00;
+    border-right: 3px solid white;
+    border-bottom: 3px solid white;
 }
 
 .futura {
@@ -1038,6 +1105,11 @@ body, html {
         padding: 1.5em;
     }
 
+    .last-updated {
+        bottom: .5rem;
+        right: .5rem;
+    }
+
     #pop {
         position:absolute;
         top: 1.5em;
@@ -1047,18 +1119,25 @@ body, html {
     }
 
     #filters {
-        display: inline-block;
+        display: flex;
+        flex-direction: column;
         position: fixed;
         top: 0;
         left: 0;
         color:white;
         width: 100vw;
         padding-right:0;
+        max-height: calc(100vh - 50px);
     }
 
     #filter-box {
         background-color: grey;
         border-radius: 0 !important;
+    }
+
+    #moved-filter-section {
+        width: 100vw;
+        padding: .8rem 1em;
     }
 
     input {
@@ -1073,7 +1152,7 @@ body, html {
 
     #filter-tab {
         max-width: unset;
-        max-height: unset;
+        max-height: none;
         padding:0 1em 1em;
     }
     #filters input {
