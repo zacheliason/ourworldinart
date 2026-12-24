@@ -76,7 +76,8 @@
 <script>
 // import { ref } from 'vue'
 import mapboxgl from 'mapbox-gl';
-mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN || '';
+const mapboxToken = import.meta.env.VITE_MAPBOX_TOKEN || '';
+mapboxgl.accessToken = mapboxToken;
 
 export default {
     data() {
@@ -474,6 +475,11 @@ export default {
         },
 
         initMap(geojson) {
+            if (!mapboxToken.startsWith('pk.')) {
+                console.error('A Mapbox public access token is required. Set VITE_MAPBOX_TOKEN to a pk.* token.');
+                return;
+            }
+
             const map = new mapboxgl.Map({
                 container: this.$refs.mapContainer,
                 style: "mapbox://styles/mapbox/dark-v11?optimize=true",
