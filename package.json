@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^3.0.3",
-    "eslint": "^8.57.1",
+    "eslint": "^10.17.0",
     "gh-pages": "^6.1.1",
     "prettier": "^3.10.2",
     "vite": "^3.0.9"
