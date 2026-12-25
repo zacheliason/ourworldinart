@@ -27,12 +27,10 @@ jobs:
         env:
           REFRESH_USER_AGENT: ourworldinart/0.1 (https://github.com/zacheliason/ourworldinart)
       - run: npm run build
-      - name: Generate image URL list
-        run: jq -r '.artworks[].image // empty' public/data.json > artwork-links.txt
       - name: Check image links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress 'dist/**/*.html' 'artwork-links.txt'
+          args: --verbose --no-progress 'dist/**/*.html'
           fail: true
       - name: Save changed data
         uses: stefanzweifel/git-auto-commit-action@v7

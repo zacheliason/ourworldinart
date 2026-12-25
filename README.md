@@ -16,6 +16,7 @@ I built this because I kept wishing I knew where to find paintings by Marc Chaga
 - `scripts/refresh.mjs` creates monthly snapshots in `data/history/` and appends detected changes to `data/moves.jsonl`.
 - `scripts/build-data.mjs` generates the ignored runtime payload before dev and production builds.
 - `scripts/validate-images.mjs` checks image URLs during the monthly refresh without making builds network-dependent.
+- Location metadata includes a last-verified timestamp and source; unmatched legacy records remain explicitly labeled as `legacy-2024`.
 - GitHub Actions runs the build on pull requests and refreshes data monthly.
 
 ## Data and licences

@@ -1,4 +1,5 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const root = resolve(new URL('..', import.meta.url).pathname)
@@ -26,22 +27,23 @@ async function fetchJson(url) {
 
 async function authoritativeLocation(record) {
   const refs = record.source_refs || {}
+  const locationId = refs.location_id || record.location_id
+  if (!locations[locationId]) throw new Error(`location is missing: ${locationId}`)
   if (refs.artic) {
     const data = await fetchJson(`https://api.artic.edu/api/v1/artworks/${refs.artic}?fields=id,is_on_view,gallery_title`)
     const item = data.data
-    return { location_id: record.location_id, gallery: item.gallery_title || undefined, on_view: item.is_on_view, source: 'artic' }
+    return { location_id: locationId, gallery: item.gallery_title || undefined, on_view: item.is_on_view, source: 'artic' }
   }
   if (refs.cleveland) {
     const data = await fetchJson(`https://openaccess-api.clevelandart.org/api/artworks/${refs.cleveland}/`)
     const item = data.data || data
-    return { location_id: record.location_id, gallery: item.current_location || undefined, on_view: item.on_view, source: 'cleveland' }
+    return { location_id: locationId, gallery: item.current_location || undefined, on_view: item.on_view, source: 'cleveland' }
   }
   if (refs.met) {
     const item = await fetchJson(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${refs.met}`)
-    return { location_id: record.location_id, gallery: item.GalleryNumber || undefined, on_view: item.GalleryNumber ? true : undefined, source: 'met' }
+    return { location_id: locationId, gallery: item.GalleryNumber || undefined, on_view: item.GalleryNumber ? true : undefined, source: 'met' }
   }
-  if (!locations[record.location_id]) throw new Error('legacy location is missing')
-  return { location_id: record.location_id, source: 'legacy-2024' }
+  return { location_id: locationId, source: 'legacy-2024' }
 }
 
 const historyFiles = (await readdir(resolve(root, 'data/history')).catch(() => []))
@@ -91,7 +93,29 @@ for (const row of rows) {
   }
 }
 
+const movesPath = resolve(root, 'data/moves.jsonl')
+const existingMoves = existsSync(movesPath)
+  ? (await readFile(movesPath, 'utf8')).trim().split('\n').filter(Boolean).map(JSON.parse)
+  : []
+const moveKey = move => JSON.stringify([
+  move.artwork_id,
+  move.datetime,
+  move.from_location_id,
+  move.to_location_id,
+  move.from_gallery,
+  move.to_gallery,
+  move.from_on_view,
+  move.to_on_view,
+])
+const knownMoveKeys = new Set(existingMoves.map(moveKey))
+const newMoves = moves.filter(move => {
+  const key = moveKey(move)
+  if (knownMoveKeys.has(key)) return false
+  knownMoveKeys.add(key)
+  return true
+})
+
 await mkdir(resolve(root, 'data/history'), { recursive: true })
 await writeFile(resolve(root, 'data/history', `${month}.jsonl`), `${rows.map(row => JSON.stringify(row)).join('\n')}\n`)
-await writeFile(resolve(root, 'data/moves.jsonl'), `${moves.map(row => JSON.stringify(row)).join('\n')}${moves.length ? '\n' : ''}`)
-console.log(`Refreshed ${rows.length} records; ${moves.length} moves; ${unchecked.length} unchecked`)
+await writeFile(movesPath, `${[...existingMoves, ...newMoves].map(row => JSON.stringify(row)).join('\n')}${existingMoves.length || newMoves.length ? '\n' : ''}`)
+console.log(`Refreshed ${rows.length} records; ${newMoves.length} new moves; ${unchecked.length} unchecked`)

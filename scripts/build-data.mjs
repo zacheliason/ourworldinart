@@ -15,6 +15,7 @@ const [registry, locations, artistPages] = await Promise.all([
 const historyFiles = (await readdir(resolve(root, 'data/history'))).filter(name => name.endsWith('.jsonl')).sort()
 if (!historyFiles.length) throw new Error('No history snapshots found in data/history')
 const history = await readLines(`data/history/${historyFiles.at(-1)}`)
+const currentById = new Map(history.map(row => [row.artwork_id, row]))
 const movesPath = resolve(root, 'data/moves.jsonl')
 const moves = existsSync(movesPath) ? await readLines('data/moves.jsonl') : []
 const sources = history.reduce((counts, row) => ({
@@ -28,11 +29,21 @@ const runtime = {
     artwork_count: registry.length,
     location_count: Object.keys(locations).length,
     snapshot_count: history.length,
-    unchecked_count: 0,
+    unchecked_count: Math.max(0, registry.length - history.length),
     sources,
   },
   locations,
-  artworks: registry,
+  artworks: registry.map(record => {
+    const current = currentById.get(record.artwork_id)
+    return {
+      ...record,
+      ...(current?.location_id ? { location_id: current.location_id } : {}),
+      ...(current?.datetime ? { last_verified: current.datetime } : {}),
+      ...(current?.source ? { location_source: current.source } : {}),
+      ...(current?.gallery ? { gallery: current.gallery } : {}),
+      ...(current?.on_view !== undefined ? { on_view: current.on_view } : {}),
+    }
+  }),
   artist_pages: artistPages,
   recent_moves: moves,
 }

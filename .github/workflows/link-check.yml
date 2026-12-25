@@ -19,9 +19,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Generate image URL list
-        run: jq -r '.artworks[].image // empty' public/data.json > artwork-links.txt
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress 'dist/**/*.html' 'artwork-links.txt'
+          args: --verbose --no-progress 'dist/**/*.html'
           fail: true
