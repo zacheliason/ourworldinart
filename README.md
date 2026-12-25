@@ -43,7 +43,6 @@ Deployments are performed by a dispatch from this source repository to the separ
 - `data/registry.json`: stable artwork records and source IDs.
 - `data/locations.json`: stable location records.
 - `scripts/refresh.mjs`: monthly snapshot and movement pipeline.
-- `scripts/migrate_data.py`: one-time migration from the original static files.
 - `data/history/`, `data/moves.jsonl`: location history.
 - `.github/workflows/`: build, refresh, link check, and Pages deployment automation.
 
