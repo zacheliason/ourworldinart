@@ -18,13 +18,12 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: npm run build:registry
       - run: npm run refresh
         env:
           REFRESH_USER_AGENT: ourworldinart/0.1 (https://github.com/zacheliason/ourworldinart)
       - run: npm run build
       - name: Generate image URL list
-        run: jq -r '.[].image // empty' public/artworks.json > artwork-links.txt
+        run: jq -r '.artworks[].image // empty' public/data.json > artwork-links.txt
       - name: Check image links
         uses: lycheeverse/lychee-action@v2
         with:
@@ -34,4 +33,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore(data): monthly artwork refresh'
-          file_pattern: 'data public/data snapshots moves.jsonl'
+          file_pattern: 'data public/data.json'

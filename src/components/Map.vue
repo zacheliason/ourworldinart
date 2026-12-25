@@ -54,9 +54,9 @@
             <p>The color theme for this website is <a target="_blank" href='https://en.wikipedia.org/wiki/International_orange'>International Orange</a>; the type is set in <span class='key' style='padding-right:0;'><a target="_blank" href='https://en.wikipedia.org/wiki/Futura_(typeface)'>Futura</a></span> and <span style="font-style:italic"><a target="_blank" href='https://en.wikipedia.org/wiki/Mrs_Eaves'>Mrs Eaves</a></span>.</p>
             <section v-if="moves.length" class="recent-moves">
                 <h3>Recently moved</h3>
-                <p v-for="move in moves.slice().reverse().slice(0, 10)" :key="`${move.id}-${move.datetime}`">
-                    <strong>{{ move.id }}</strong><br>
-                    {{ move.from_location }} → {{ move.to_location }}<br>
+                <p v-for="move in moves.slice().reverse().slice(0, 10)" :key="`${move.artwork_id}-${move.datetime}`">
+                    <strong>{{ move.artwork_id }}</strong><br>
+                    {{ locationName(move.from_location_id) }} → {{ locationName(move.to_location_id) }}<br>
                     <small>{{ formatDate(move.datetime) }}</small>
                 </p>
             </section>
@@ -86,6 +86,7 @@ export default {
             artists: [],
             artistsMap: null,
             artworks: null,
+            locations: null,
             desktopSearchQuery: '',
             mobileSearchQuery: '',
             showMoved: false,
@@ -115,7 +116,7 @@ export default {
         },
 
         filteredArtworks() {
-            if (!this.artworks || this.isTyping) {
+            if (!this.artworks || !this.locations || this.isTyping) {
                 return this.cachedGeojson || [];
             }
 
@@ -167,46 +168,18 @@ export default {
             .setAttribute("content","width=device-width, initial-scale=1, maximum-scale=1");
         }
 
-        fetch('artists_wikipedia.json')
+        fetch('data.json')
             .then(response => response.json())
             .then(jsonData => {
-                this.artistsMap = jsonData
-                this.artists = Object.keys(jsonData); 
+                this.meta = jsonData.meta
+                this.locations = jsonData.locations
+                this.artworks = jsonData.artworks
+                this.artistsMap = jsonData.artist_pages || {}
+                this.artists = Object.keys(this.artistsMap)
+                this.moves = jsonData.recent_moves || []
+                this.initializeMapWhenReady()
             })
-            .catch(error => {
-                console.error(error);
-            });
-
-        fetch('data/meta.json')
-            .then(response => response.json())
-            .then(jsonData => { this.meta = jsonData })
-            .catch(error => console.error('Metadata could not be loaded:', error));
- 
-
-        fetch('locations.json')
-            .then(response => response.json())
-            .then(jsonData => {
-                this.locations = jsonData
-            })
-            .catch(error => {
-                console.error(error);
-            });
- 
-
-        fetch('artworks.json')
-            .then(response => response.json())
-            .then(jsonData => {
-                this.artworks = jsonData.map((artwork, index) => ({ ...artwork, history_id: `legacy:${index}` }))
-                this.initMap(this.to_geojson(this.jitter(this.join_location(this.artworks, this.locations))));
-            })
-            .catch(error => {
-                console.error(error);
-            });
-
-        fetch('data/moves.json')
-            .then(response => response.json())
-            .then(jsonData => { this.moves = jsonData })
-            .catch(error => console.error('Movement history could not be loaded:', error));
+            .catch(error => console.error('Artwork data could not be loaded:', error));
     },
     methods: {
         handleDesktopInput(event) {
@@ -252,8 +225,18 @@ export default {
 
         filterMoved(artworks) {
             if (!this.showMoved) return artworks
-            const movedIds = new Set(this.moves.map(move => move.id))
-            return artworks.filter(artwork => movedIds.has(artwork.history_id) || movedIds.has(artwork.qid))
+            const movedIds = new Set(this.moves.map(move => move.artwork_id))
+            return artworks.filter(artwork => movedIds.has(artwork.artwork_id))
+        },
+
+        locationName(locationId) {
+            return this.locations?.[locationId]?.name || locationId
+        },
+
+        initializeMapWhenReady() {
+            if (!this.artworks || !this.locations || this.map) return
+            const joinedArtworks = this.join_location(this.artworks, this.locations)
+            this.initMap(this.to_geojson(this.jitter(joinedArtworks)))
         },
 
         isMobile() {
@@ -413,14 +396,15 @@ export default {
         join_location(artworks, locations) {
             return artworks.map(artwork => {
                 const location = locations[artwork.location_id];
+                if (!location) return null;
                 return {
                     ...artwork,
-                    Latitude: location[0],
-                    Longitude: location[1],
-                    location: location[2],
-                    location_header: location[3]
+                    Latitude: location.latitude,
+                    Longitude: location.longitude,
+                    location: location.name,
+                    location_header: location.header
                 };
-            });
+            }).filter(Boolean);
         },
 
         handleKeyPress(event) {
@@ -467,7 +451,8 @@ export default {
             
             try {
                 requestAnimationFrame(() => {
-                    this.map.getSource('markers').setData(this.filteredArtworks);
+                    const source = this.map?.getSource('markers');
+                    if (source) source.setData(this.filteredArtworks);
                 });
             } catch(e) {
                 console.error('Map update failed:', e);
@@ -654,7 +639,7 @@ export default {
             }
 
             html += "<hr>"
-            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id']
+            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id', 'artwork_id', 'location_id', 'source_refs']
 
             // Define the order of keys
             const keyOrder = ['artist', 'location', 'Category', 'date', ...Object.keys(artwork).filter(key => (!skipKeys.includes(key)) && !['artist', 'date', 'Category', 'location'].includes(key)).sort()];
@@ -723,7 +708,8 @@ export default {
         filteredArtworks(geojson) {
             if (this.map) {
                 try {
-                    this.map.getSource('markers').setData(geojson);
+                    const source = this.map.getSource('markers');
+                    if (source) source.setData(geojson);
                 } catch(e) {
                     console.error('Error updating map source:', e);
                 }
