@@ -97,6 +97,7 @@ export default {
             current_popup: '',
             meta: {},
             previousActiveMarker: null,
+            previousActiveArtworkId: null,
             show_tab: true,
             debounceTimeout: null,
             isTyping: false,
@@ -143,6 +144,8 @@ export default {
     },
 
     mounted() {
+        this.imageFailureHandler = event => this.markImageFailed(event.detail.artworkId)
+        window.addEventListener('owa:image-failed', this.imageFailureHandler)
         this.is_mobile = this.isMobile();
         this.show_tab = !this.is_mobile;
 
@@ -231,6 +234,12 @@ export default {
 
         locationName(locationId) {
             return this.locations?.[locationId]?.name || locationId
+        },
+
+        markImageFailed(artworkId) {
+            if (!artworkId || !this.map || !this.previousActiveMarker) return
+            if (this.previousActiveArtworkId !== artworkId) return
+            this.map.setFeatureState(this.previousActiveMarker, { image_failed: true })
         },
 
         initializeMapWhenReady() {
@@ -541,6 +550,8 @@ export default {
                             'case',
                             ['boolean', ['feature-state', 'active'], false],
                             '#FF4F00',
+                            ['boolean', ['feature-state', 'image_failed'], false],
+                            '#9a9a9a',
                             ['to-boolean', ['get', 'image']],
                             'white',
                             '#9a9a9a'
@@ -613,8 +624,9 @@ export default {
                 
                 this.previousActiveMarker = { 
                     source: feature.source, 
-                    id: feature.id 
+                    id: feature.id
                 };
+                this.previousActiveArtworkId = feature.properties.artwork_id;
             });
         },
 
@@ -626,7 +638,8 @@ export default {
                 const title = this.escapeHtml(artwork.title || 'Artwork')
                 const artist = this.escapeHtml(artwork.artist || 'Unknown artist')
                 const imageUrl = this.escapeHtml(artwork.image)
-                html += `<div style='text-align:center;'><img class='artwork-image' src="${imageUrl}" alt="${title} by ${artist}" loading="lazy" referrerpolicy="no-referrer" onerror="window.__owaImageFailed(this)"></div>`
+                const artworkId = this.escapeHtml(artwork.artwork_id)
+                html += `<div style='text-align:center;'><img class='artwork-image' data-artwork-id="${artworkId}" src="${imageUrl}" alt="${title} by ${artist}" loading="lazy" referrerpolicy="no-referrer" onerror="window.__owaImageFailed(this)"></div>`
             } else{
                 html += `<div style='text-align:center;'><div class="image-not-found">no image found</div></div>`
             }
@@ -722,6 +735,7 @@ export default {
             clearTimeout(this.debounceTimeout);
         }
         if (this.map) this.map.remove();
+        if (this.imageFailureHandler) window.removeEventListener('owa:image-failed', this.imageFailureHandler);
         this.map = null;
     }
 }

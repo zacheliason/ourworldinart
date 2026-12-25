@@ -7,6 +7,9 @@ window.__owaImageFailed = (img) => {
   fallback.className = 'image-not-found'
   fallback.textContent = 'no image found'
   img.replaceWith(fallback)
+  window.dispatchEvent(new CustomEvent('owa:image-failed', {
+    detail: { artworkId: img.dataset.artworkId },
+  }))
 }
 
 createApp(App).mount('#app')
