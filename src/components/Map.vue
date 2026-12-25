@@ -550,6 +550,8 @@ export default {
                             'case',
                             ['boolean', ['feature-state', 'active'], false],
                             '#FF4F00',
+                            ['==', ['get', 'on_view'], true],
+                            '#FF4F00',
                             ['boolean', ['feature-state', 'image_failed'], false],
                             '#9a9a9a',
                             ['any',
