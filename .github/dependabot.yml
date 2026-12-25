@@ -11,6 +11,10 @@ updates:
         update-types:
           - minor
           - patch
+    ignore:
+      - dependency-name: '@vitejs/plugin-vue'
+        versions:
+          - '>=4.0.0'
   - package-ecosystem: github-actions
     directory: /
     schedule:
