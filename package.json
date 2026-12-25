@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@vitejs/plugin-vue": "^3.2.0",
+    "@vitejs/plugin-vue": "^6.1.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "prettier": "^3.10.3",
