@@ -6,7 +6,7 @@
     "build": "vite build",
     "preview": "vite preview --port 4173",
     "refresh": "node scripts/refresh.mjs",
-    "build:registry": "node scripts/build-registry.mjs",
+    "migrate:data": "python3 scripts/migrate_data.py",
     "lint": "eslint --ext .js,.mjs scripts src/main.js vite.config.js",
     "format": "prettier --write .",
     "format:check": "prettier --check ."

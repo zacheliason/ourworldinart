@@ -2,7 +2,7 @@
 
 An interactive map of artworks and their published museum locations, built with Vue 3, Vite, Mapbox GL JS, and static JSON data.
 
-[Live map](https://zacheliason.github.io/ourworldinart/)
+[Live map](https://ourworldinart.github.io/)
 
 ## Why it exists
 
@@ -11,8 +11,9 @@ I built this because I kept wishing I knew where to find paintings by Marc Chaga
 ## How it works
 
 - Vue 3 renders the interface and Mapbox GL JS renders the map.
-- `public/*.json` is the current static collection used by the site.
-- `scripts/refresh.mjs` creates monthly snapshots in `snapshots/` and appends detected changes to `moves.jsonl`.
+- `public/data.json` is the single atomic runtime dataset used by the site.
+- `data/registry.json` and `data/locations.json` are the canonical refresh inputs.
+- `scripts/refresh.mjs` creates monthly snapshots in `data/history/` and appends detected changes to `data/moves.jsonl`.
 - GitHub Actions runs the build on pull requests and refreshes data monthly.
 
 ## Data and licences
@@ -38,10 +39,12 @@ Deployments are performed by a dispatch from this source repository to the separ
 ## Project structure
 
 - `src/components/Map.vue`: map, filters, and artwork popup.
-- `public/artworks.json`, `public/locations.json`: current legacy data.
-- `data/artworks.registry.json`: stable refresh inputs and source IDs.
+- `public/data.json`: atomic runtime dataset containing metadata, locations, artworks, and recent moves.
+- `data/registry.json`: stable artwork records and source IDs.
+- `data/locations.json`: stable location records.
 - `scripts/refresh.mjs`: monthly snapshot and movement pipeline.
-- `snapshots/`, `moves.jsonl`: location history.
+- `scripts/migrate_data.py`: one-time migration from the original static files.
+- `data/history/`, `data/moves.jsonl`: location history.
 - `.github/workflows/`: build, refresh, link check, and Pages deployment automation.
 
 ## Licence
