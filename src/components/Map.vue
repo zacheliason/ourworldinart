@@ -1,8 +1,5 @@
 <template> 
     <div ref="mapContainer" class="map-container"></div>
-    <a class="last-updated" :class="{ 'popup-open': current_popup }" href="#about" v-if="meta.last_updated">
-        Data current as of {{ formatDate(meta.last_updated) }}
-    </a>
     <div id='popup' v-if="current_popup !== ''">
         <div @click='() => current_popup=""' class="x"></div>
         <div id='pop' v-html="current_popup"></div>
@@ -561,6 +558,70 @@ export default {
                         'circle-radius': clusterSize
                     }
                 });
+
+                map.addSource('moved-lines', {
+                    type: 'geojson',
+                    data: this.movedLinesGeojson(),
+                });
+                map.addSource('moved-labels', {
+                    type: 'geojson',
+                    data: this.movedLabelsGeojson(),
+                });
+                map.addLayer({
+                    id: 'moved-paths',
+                    type: 'line',
+                    source: 'moved-lines',
+                    layout: {
+                        'line-cap': 'round',
+                        'line-join': 'round',
+                    },
+                    paint: {
+                        'line-color': '#FF4F00',
+                        'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3, 1.5],
+                        'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
+                        'line-blur': ['case', ['boolean', ['feature-state', 'hover'], false], 0, 0.8],
+                    },
+                });
+                map.addLayer({
+                    id: 'moved-endpoints',
+                    type: 'circle',
+                    source: 'moved-labels',
+                    paint: {
+                        'circle-color': '#FF4F00',
+                        'circle-radius': ['case', ['boolean', ['feature-state', 'hover'], false], 5, 2.5],
+                        'circle-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
+                    },
+                });
+                map.addLayer({
+                    id: 'moved-dates',
+                    type: 'symbol',
+                    source: 'moved-labels',
+                    layout: {
+                        'text-field': ['get', 'date'],
+                        'text-font': ['DIN Offc Pro Medium'],
+                        'text-size': 11,
+                        'text-anchor': 'top',
+                        'text-offset': [0, 1.15],
+                    },
+                    paint: {
+                        'text-color': '#FF4F00',
+                        'text-halo-color': '#222',
+                        'text-halo-width': 1,
+                        'text-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 1, 0],
+                    },
+                });
+
+                map.on('mouseenter', 'moved-paths', event => {
+                    map.getCanvas().style.cursor = 'pointer';
+                    const moveId = event.features?.[0]?.properties?.move_id;
+                    if (moveId) this.setMovedHover(moveId, true);
+                });
+                map.on('mouseleave', 'moved-paths', event => {
+                    map.getCanvas().style.cursor = '';
+                    const moveId = event.features?.[0]?.properties?.move_id;
+                    if (moveId) this.setMovedHover(moveId, false);
+                });
+                this.updateMovedLayer();
             });
 
             // Optimize event handlers
@@ -594,6 +655,76 @@ export default {
             });
 
             this.map = map;
+        },
+
+        movedLinesGeojson() {
+            return {
+                type: 'FeatureCollection',
+                features: this.showMoved ? this.moves.map((move, index) => {
+                    const from = this.locations?.[move.from_location_id];
+                    const to = this.locations?.[move.to_location_id];
+                    if (!from || !to) return null;
+                    const dx = to.longitude - from.longitude;
+                    const dy = to.latitude - from.latitude;
+                    const distance = Math.max(Math.hypot(dx, dy), 0.01);
+                    const bend = Math.min(distance * 0.18, 2);
+                    const control = [
+                        (from.longitude + to.longitude) / 2 - (dy / distance) * bend,
+                        (from.latitude + to.latitude) / 2 + (dx / distance) * bend,
+                    ];
+                    const coordinates = Array.from({ length: 21 }, (_, step) => {
+                        const t = step / 20;
+                        return [
+                            (1 - t) ** 2 * from.longitude + 2 * (1 - t) * t * control[0] + t ** 2 * to.longitude,
+                            (1 - t) ** 2 * from.latitude + 2 * (1 - t) * t * control[1] + t ** 2 * to.latitude,
+                        ];
+                    });
+                    return {
+                        type: 'Feature',
+                        id: index,
+                        properties: { move_id: String(index) },
+                        geometry: { type: 'LineString', coordinates },
+                    };
+                }).filter(Boolean) : [],
+            };
+        },
+
+        movedLabelsGeojson() {
+            return {
+                type: 'FeatureCollection',
+                features: this.showMoved ? this.moves.flatMap((move, index) => {
+                    const from = this.locations?.[move.from_location_id];
+                    const to = this.locations?.[move.to_location_id];
+                    if (!from || !to) return [];
+                    const date = this.formatDate(move.datetime);
+                    return [
+                        {
+                            type: 'Feature',
+                            id: `${index}-from`,
+                            properties: { move_id: String(index), date },
+                            geometry: { type: 'Point', coordinates: [from.longitude, from.latitude] },
+                        },
+                        {
+                            type: 'Feature',
+                            id: `${index}-to`,
+                            properties: { move_id: String(index), date },
+                            geometry: { type: 'Point', coordinates: [to.longitude, to.latitude] },
+                        },
+                    ];
+                }) : [],
+            };
+        },
+
+        updateMovedLayer() {
+            if (!this.map) return;
+            this.map.getSource('moved-lines')?.setData(this.movedLinesGeojson());
+            this.map.getSource('moved-labels')?.setData(this.movedLabelsGeojson());
+        },
+
+        setMovedHover(moveId, hover) {
+            this.map?.setFeatureState({ source: 'moved-lines', id: Number(moveId) }, { hover });
+            this.map?.setFeatureState({ source: 'moved-labels', id: `${moveId}-from` }, { hover });
+            this.map?.setFeatureState({ source: 'moved-labels', id: `${moveId}-to` }, { hover });
         },
 
         handlePointClick(e) {
@@ -726,6 +857,9 @@ export default {
     },
 
     watch: {
+        showMoved() {
+            this.updateMovedLayer();
+        },
         // Update the artistSearchQuery watcher to use debounce
         artistSearchQuery(newValue) {
             if (!this.is_mobile) {
