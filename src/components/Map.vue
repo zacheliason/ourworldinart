@@ -554,10 +554,7 @@ export default {
                             '#FF4F00',
                             ['boolean', ['feature-state', 'image_failed'], false],
                             '#9a9a9a',
-                            ['any',
-                                ['==', ['get', 'image_status'], 'available'],
-                                ['all', ['!', ['has', 'image_status']], ['to-boolean', ['get', 'image']]]
-                            ],
+                            ['==', ['get', 'image_status'], 'available'],
                             'white',
                             '#9a9a9a'
                         ],

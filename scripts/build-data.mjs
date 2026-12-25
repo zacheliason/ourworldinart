@@ -42,6 +42,7 @@ const runtime = {
       : current?.location_id || record.location_id
     return {
       ...record,
+      image_status: record.image_status || (record.image ? 'unchecked' : 'missing'),
       location_id: effectiveLocationId,
       ...(reviewIsNewer && review?.checked_at ? { last_verified: review.checked_at } : current?.datetime ? { last_verified: current.datetime } : {}),
       ...(reviewIsNewer && review?.source ? { location_source: review.source } : current?.source ? { location_source: current.source } : {}),
