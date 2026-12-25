@@ -52,8 +52,8 @@
     "location_id": "legacy-location:7",
     "latitude": 47.3708369,
     "longitude": 8.5488348,
-    "name": "Kunsthaus Z\u00fcrich, Z\u00fcrich, Switzerland",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Kunsthaus Zürich, Zürich, Switzerland",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:8": {
     "location_id": "legacy-location:8",
@@ -122,7 +122,7 @@
     "location_id": "legacy-location:17",
     "latitude": 40.615444,
     "longitude": -74.415775,
-    "name": "City of Plainfield, NJ \u00b036\u203256\u2033N",
+    "name": "City of Plainfield, NJ °36′56″N",
     "header": ""
   },
   "legacy-location:18": {
@@ -283,7 +283,7 @@
     "location_id": "legacy-location:40",
     "latitude": 37.783889,
     "longitude": -122.501111,
-    "name": "California Palace of the Legion of Honor/M. H. de Young Memorial Museum, San Francisco, CA \u00b047\u203202\u2033N",
+    "name": "California Palace of the Legion of Honor/M. H. de Young Memorial Museum, San Francisco, CA °47′02″N",
     "header": ""
   },
   "legacy-location:41": {
@@ -304,7 +304,7 @@
     "location_id": "legacy-location:43",
     "latitude": 38.897,
     "longitude": -77.022689,
-    "name": "Smithsonian American Art Museum, Washington, DC   \u00b053\u203249\u2033N",
+    "name": "Smithsonian American Art Museum, Washington, DC   °53′49″N",
     "header": ""
   },
   "legacy-location:44": {
@@ -346,7 +346,7 @@
     "location_id": "legacy-location:49",
     "latitude": 21.3037991,
     "longitude": -157.84870139999998,
-    "name": "Honolulu Museum of Art, Honolulu, Hawai\u02bbi",
+    "name": "Honolulu Museum of Art, Honolulu, Hawaiʻi",
     "header": "Honolulu, United States"
   },
   "legacy-location:50": {
@@ -871,7 +871,7 @@
     "location_id": "legacy-location:124",
     "latitude": 33.941037,
     "longitude": -83.370126,
-    "name": "Georgia Museum of Art, University of Georgia, Athens, GA \u00b056\u203228\u2033N",
+    "name": "Georgia Museum of Art, University of Georgia, Athens, GA °56′28″N",
     "header": ""
   },
   "legacy-location:125": {
@@ -934,14 +934,14 @@
     "location_id": "legacy-location:133",
     "latitude": 45.7671097,
     "longitude": 4.8336191,
-    "name": "Mus\u00e9e des Beaux-Arts de Lyon",
+    "name": "Musée des Beaux-Arts de Lyon",
     "header": "Lyon, France"
   },
   "legacy-location:134": {
     "location_id": "legacy-location:134",
     "latitude": 48.900432,
     "longitude": 2.27182,
-    "name": "Mus\u00e9e Roybet-Fould",
+    "name": "Musée Roybet-Fould",
     "header": "Courbevoie, France"
   },
   "legacy-location:135": {
@@ -955,7 +955,7 @@
     "location_id": "legacy-location:136",
     "latitude": 41.3896262,
     "longitude": 2.1633895,
-    "name": "Galer\u00eda Barbi\u00e9 Barcelona",
+    "name": "Galería Barbié Barcelona",
     "header": "Barcelona, Spain"
   },
   "legacy-location:137": {
@@ -969,7 +969,7 @@
     "location_id": "legacy-location:138",
     "latitude": 48.8603259,
     "longitude": 2.3524515,
-    "name": "Mus\u00e9e National d'Art Moderne",
+    "name": "Musée National d'Art Moderne",
     "header": "Paris, France"
   },
   "legacy-location:139": {
@@ -983,7 +983,7 @@
     "location_id": "legacy-location:140",
     "latitude": 47.3214246,
     "longitude": 5.0423975,
-    "name": "Mus\u00e9e des Beaux-Arts de Dijon",
+    "name": "Musée des Beaux-Arts de Dijon",
     "header": "Dijon, France"
   },
   "legacy-location:141": {
@@ -997,7 +997,7 @@
     "location_id": "legacy-location:142",
     "latitude": 49.4447915,
     "longitude": 1.0945961,
-    "name": "Mus\u00e9e des Beaux-Arts de Rouen",
+    "name": "Musée des Beaux-Arts de Rouen",
     "header": "Rouen, France"
   },
   "legacy-location:143": {
@@ -1032,7 +1032,7 @@
     "location_id": "legacy-location:147",
     "latitude": 52.0955802,
     "longitude": 5.8174162,
-    "name": "Kr\u00f6ller-M\u00fcller Museum",
+    "name": "Kröller-Müller Museum",
     "header": "Otterlo, Netherlands"
   },
   "legacy-location:148": {
@@ -1081,7 +1081,7 @@
     "location_id": "legacy-location:154",
     "latitude": 48.8643421,
     "longitude": 2.2978208,
-    "name": "Mus\u00e9e d'Art Moderne de la Ville de Paris",
+    "name": "Musée d'Art Moderne de la Ville de Paris",
     "header": "Paris, France"
   },
   "legacy-location:155": {
@@ -1109,7 +1109,7 @@
     "location_id": "legacy-location:158",
     "latitude": 43.292169,
     "longitude": 5.378202,
-    "name": "Mus\u00e9e Cantini",
+    "name": "Musée Cantini",
     "header": "Marseille, France"
   },
   "legacy-location:159": {
@@ -1123,15 +1123,15 @@
     "location_id": "legacy-location:160",
     "latitude": 43.9469953,
     "longitude": 4.8034028,
-    "name": "Mus\u00e9e Calvet, Mus\u00e9e des Beaux-Arts et d'Arch\u00e9ologie d'Avignon",
+    "name": "Musée Calvet, Musée des Beaux-Arts et d'Archéologie d'Avignon",
     "header": "Avignon, France"
   },
   "legacy-location:161": {
     "location_id": "legacy-location:161",
     "latitude": 46.1977309,
     "longitude": 6.1508991,
-    "name": "Mus\u00e9e de Petit Palais Geneve",
-    "header": "Gen\u00e8ve, Switzerland"
+    "name": "Musée de Petit Palais Geneve",
+    "header": "Genève, Switzerland"
   },
   "legacy-location:162": {
     "location_id": "legacy-location:162",
@@ -1144,7 +1144,7 @@
     "location_id": "legacy-location:163",
     "latitude": 40.4079123,
     "longitude": -3.6945569,
-    "name": "Museo Nacional Centro de Arte Reina Sof\u00eda",
+    "name": "Museo Nacional Centro de Arte Reina Sofía",
     "header": "Madrid, Spain"
   },
   "legacy-location:164": {
@@ -1152,7 +1152,7 @@
     "latitude": 49.2301777,
     "longitude": 6.9997153,
     "name": "Saarland Museum",
-    "header": "Saarbr\u00fccken, Germany"
+    "header": "Saarbrücken, Germany"
   },
   "legacy-location:165": {
     "location_id": "legacy-location:165",
@@ -1172,14 +1172,14 @@
     "location_id": "legacy-location:167",
     "latitude": 40.420392,
     "longitude": -3.701774699999999,
-    "name": "Fundaci\u00f3n Telef\u00f3nica",
+    "name": "Fundación Telefónica",
     "header": "Madrid, Spain"
   },
   "legacy-location:168": {
     "location_id": "legacy-location:168",
     "latitude": 45.7671097,
     "longitude": 4.8336191,
-    "name": "Mus\u00e9e des beaux-arts de Lyon",
+    "name": "Musée des beaux-arts de Lyon",
     "header": "Lyon, France"
   },
   "legacy-location:169": {
@@ -1257,14 +1257,14 @@
     "latitude": 48.1483311,
     "longitude": 11.5699755,
     "name": "Alte Pinakothek, Munich, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:180": {
     "location_id": "legacy-location:180",
     "latitude": 49.4484179,
     "longitude": 11.0752469,
     "name": "Germanisches Nationalmuseum, Nuremberg, Germany",
-    "header": "N\u00fcrnberg, Germany"
+    "header": "Nürnberg, Germany"
   },
   "legacy-location:181": {
     "location_id": "legacy-location:181",
@@ -1298,7 +1298,7 @@
     "location_id": "legacy-location:185",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "St\u00e4del, Frankfurt am Main, Germany",
+    "name": "Städel, Frankfurt am Main, Germany",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:186": {
@@ -1306,7 +1306,7 @@
     "latitude": 48.1469831,
     "longitude": 11.5630631,
     "name": "Bavarian State Painting Collections, Munich, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:187": {
     "location_id": "legacy-location:187",
@@ -1326,7 +1326,7 @@
     "location_id": "legacy-location:189",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie, Berlin, Germany",
+    "name": "Gemäldegalerie, Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:190": {
@@ -1354,7 +1354,7 @@
     "location_id": "legacy-location:193",
     "latitude": 43.4920757,
     "longitude": -1.4721566,
-    "name": "Mus\u00e9e Bonnat, Bayonne, France",
+    "name": "Musée Bonnat, Bayonne, France",
     "header": "Bayonne, France"
   },
   "legacy-location:194": {
@@ -1382,14 +1382,14 @@
     "location_id": "legacy-location:197",
     "latitude": 49.1940216,
     "longitude": 2.4851984,
-    "name": "Mus\u00e9e Cond\u00e9, Chantilly, France",
+    "name": "Musée Condé, Chantilly, France",
     "header": "Chantilly, France"
   },
   "legacy-location:198": {
     "location_id": "legacy-location:198",
     "latitude": 48.1095975,
     "longitude": -1.6748047,
-    "name": "Mus\u00e9e des Beaux-Arts de Rennes, Rennes, France",
+    "name": "Musée des Beaux-Arts de Rennes, Rennes, France",
     "header": "Rennes, France"
   },
   "legacy-location:199": {
@@ -1410,7 +1410,7 @@
     "location_id": "legacy-location:201",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "St\u00e4delsches Kunstinstitut und St\u00e4dtische Galerie (St\u00e4del),  Frankfurt am Main, Germany",
+    "name": "Städelsches Kunstinstitut und Städtische Galerie (Städel),  Frankfurt am Main, Germany",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:202": {
@@ -1438,14 +1438,14 @@
     "location_id": "legacy-location:205",
     "latitude": 48.8672227,
     "longitude": 2.3389067,
-    "name": "Biblioth\u00e8que nationale de France (BnF), Paris, France",
+    "name": "Bibliothèque nationale de France (BnF), Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:206": {
     "location_id": "legacy-location:206",
     "latitude": 51.0533882,
     "longitude": 13.734706699999998,
-    "name": "Gem\u00e4ldegalerie Alte Meister, Dresden, Germany",
+    "name": "Gemäldegalerie Alte Meister, Dresden, Germany",
     "header": "Dresden, Germany"
   },
   "legacy-location:207": {
@@ -1453,7 +1453,7 @@
     "latitude": 50.9375087,
     "longitude": 6.9582751,
     "name": "Wallraf-Richartz Museum, Cologne, Germany",
-    "header": "K\u00f6ln, Germany"
+    "header": "Köln, Germany"
   },
   "legacy-location:208": {
     "location_id": "legacy-location:208",
@@ -1537,13 +1537,13 @@
     "latitude": 48.1445716,
     "longitude": 11.5664739,
     "name": "Staatliche Graphische Sammlung, Munich, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:220": {
     "location_id": "legacy-location:220",
     "latitude": 48.8568556,
     "longitude": 2.333782,
-    "name": "\u00c9cole nationale sup\u00e9rieure des Beaux-Arts (ENSBA), Paris, France",
+    "name": "École nationale supérieure des Beaux-Arts (ENSBA), Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:221": {
@@ -1592,8 +1592,8 @@
     "location_id": "legacy-location:227",
     "latitude": 48.1483311,
     "longitude": 11.5699755,
-    "name": "Alte Pinakothek, Munich, Germany, St\u00e4del, Frankfurt am Main, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "name": "Alte Pinakothek, Munich, Germany, Städel, Frankfurt am Main, Germany",
+    "header": "München, Germany"
   },
   "legacy-location:228": {
     "location_id": "legacy-location:228",
@@ -1683,35 +1683,35 @@
     "location_id": "legacy-location:240",
     "latitude": 47.9026567,
     "longitude": 1.909731,
-    "name": "Mus\u00e9e des Beaux-Arts d'Orl\u00e9ans, Orleans, France",
-    "header": "Orl\u00e9ans, France"
+    "name": "Musée des Beaux-Arts d'Orléans, Orleans, France",
+    "header": "Orléans, France"
   },
   "legacy-location:241": {
     "location_id": "legacy-location:241",
     "latitude": 44.837366,
     "longitude": -0.5805429999999999,
-    "name": "Mus\u00e9e des Beaux-Arts de Bordeaux, Bordeaux, France",
+    "name": "Musée des Beaux-Arts de Bordeaux, Bordeaux, France",
     "header": "Bordeaux, France"
   },
   "legacy-location:242": {
     "location_id": "legacy-location:242",
     "latitude": 47.4690286,
     "longitude": -0.5544074999999999,
-    "name": "Mus\u00e9e des Beaux-Arts d'Angers, Angers, France",
+    "name": "Musée des Beaux-Arts d'Angers, Angers, France",
     "header": "Angers, France"
   },
   "legacy-location:243": {
     "location_id": "legacy-location:243",
     "latitude": 43.6007949,
     "longitude": 1.4466789999999998,
-    "name": "Mus\u00e9e des Augustins, Toulouse, France",
+    "name": "Musée des Augustins, Toulouse, France",
     "header": "Toulouse, France"
   },
   "legacy-location:244": {
     "location_id": "legacy-location:244",
     "latitude": 48.8048649,
     "longitude": 2.1203554,
-    "name": "Ch\u00e2teau de Versailles, Versailles, France",
+    "name": "Château de Versailles, Versailles, France",
     "header": "Versailles, France"
   },
   "legacy-location:245": {
@@ -1725,7 +1725,7 @@
     "location_id": "legacy-location:246",
     "latitude": 43.6116531,
     "longitude": 3.8801111,
-    "name": "Mus\u00e9e Fabre, Montpellier, France",
+    "name": "Musée Fabre, Montpellier, France",
     "header": "Montpellier, France"
   },
   "legacy-location:247": {
@@ -1739,7 +1739,7 @@
     "location_id": "legacy-location:248",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Mus\u00e9e d'Orsay, Paris, France",
+    "name": "Musée d'Orsay, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:249": {
@@ -1774,7 +1774,7 @@
     "location_id": "legacy-location:253",
     "latitude": 48.8643421,
     "longitude": 2.2978208,
-    "name": "Mus\u00e9e d'Art Moderne de la Ville de Paris, Paris, France",
+    "name": "Musée d'Art Moderne de la Ville de Paris, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:254": {
@@ -1802,7 +1802,7 @@
     "location_id": "legacy-location:257",
     "latitude": 49.253046100000006,
     "longitude": 4.0307976,
-    "name": "Mus\u00e9e des Beaux-Arts de Reims, Reims, France",
+    "name": "Musée des Beaux-Arts de Reims, Reims, France",
     "header": "Reims, France"
   },
   "legacy-location:258": {
@@ -1817,7 +1817,7 @@
     "latitude": 45.4985219,
     "longitude": -73.5794001,
     "name": "Montreal Museum of Fine Arts (MMFA), Montreal, Canada",
-    "header": "Montr\u00e9al, Canada"
+    "header": "Montréal, Canada"
   },
   "legacy-location:260": {
     "location_id": "legacy-location:260",
@@ -1830,14 +1830,14 @@
     "location_id": "legacy-location:261",
     "latitude": 43.6001483,
     "longitude": 1.4421916,
-    "name": "Bemberg Foundation (H\u00f4tel d'Ass\u00e9zat), Toulouse, France",
+    "name": "Bemberg Foundation (Hôtel d'Assézat), Toulouse, France",
     "header": "Toulouse, France"
   },
   "legacy-location:262": {
     "location_id": "legacy-location:262",
     "latitude": 49.4447915,
     "longitude": 1.0945961,
-    "name": "Mus\u00e9e des Beaux-Arts de Rouen, Rouen, France",
+    "name": "Musée des Beaux-Arts de Rouen, Rouen, France",
     "header": "Rouen, France"
   },
   "legacy-location:263": {
@@ -1887,7 +1887,7 @@
     "latitude": 55.67298,
     "longitude": 12.572543,
     "name": "Ny Carlsberg Glyptotek, Copenhagen, Denmark",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:270": {
     "location_id": "legacy-location:270",
@@ -1900,7 +1900,7 @@
     "location_id": "legacy-location:271",
     "latitude": 45.7671097,
     "longitude": 4.8336191,
-    "name": "Mus\u00e9e des Beaux-Arts de Lyon, Lyon, France",
+    "name": "Musée des Beaux-Arts de Lyon, Lyon, France",
     "header": "Lyon, France"
   },
   "legacy-location:272": {
@@ -1942,15 +1942,15 @@
     "location_id": "legacy-location:277",
     "latitude": 4.596698,
     "longitude": -74.0733503,
-    "name": "Museo Botero, Bogot\u00e1, Colombia",
-    "header": "Bogot\u00e1, Colombia"
+    "name": "Museo Botero, Bogotá, Colombia",
+    "header": "Bogotá, Colombia"
   },
   "legacy-location:278": {
     "location_id": "legacy-location:278",
     "latitude": 47.3530452,
     "longitude": 8.561757499999999,
-    "name": "E.G. B\u00fchrle Foundation, Z\u00fcrich, Switzerland",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "E.G. Bührle Foundation, Zürich, Switzerland",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:279": {
     "location_id": "legacy-location:279",
@@ -1971,7 +1971,7 @@
     "latitude": 48.1498869,
     "longitude": 11.5711139,
     "name": "Neue Pinakothek, Munich, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:282": {
     "location_id": "legacy-location:282",
@@ -2047,14 +2047,14 @@
     "location_id": "legacy-location:292",
     "latitude": 48.8637884,
     "longitude": 2.3226724,
-    "name": "Mus\u00e9e de l'Orangerie, Paris, France",
+    "name": "Musée de l'Orangerie, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:293": {
     "location_id": "legacy-location:293",
     "latitude": 45.194928,
     "longitude": 5.7323129,
-    "name": "Mus\u00e9e de Grenoble, Grenoble, France",
+    "name": "Musée de Grenoble, Grenoble, France",
     "header": "Grenoble, France"
   },
   "legacy-location:294": {
@@ -2068,7 +2068,7 @@
     "location_id": "legacy-location:295",
     "latitude": 46.5179789,
     "longitude": 6.6254456,
-    "name": "Mus\u00e9e Cantonal des Beaux-Arts, Lausanne, Switzerland",
+    "name": "Musée Cantonal des Beaux-Arts, Lausanne, Switzerland",
     "header": "Lausanne, Switzerland"
   },
   "legacy-location:296": {
@@ -2103,8 +2103,8 @@
     "location_id": "legacy-location:300",
     "latitude": 52.4090067,
     "longitude": 16.9296664,
-    "name": "National Museum, Pozna\u0144, Poland",
-    "header": "Pozna\u0144, Poland"
+    "name": "National Museum, Poznań, Poland",
+    "header": "Poznań, Poland"
   },
   "legacy-location:301": {
     "location_id": "legacy-location:301",
@@ -2125,7 +2125,7 @@
     "latitude": 55.6888127,
     "longitude": 12.5783303,
     "name": "National Gallery of Denmark (Statens Museum for Kunst), Copenhagen, Denmark",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:304": {
     "location_id": "legacy-location:304",
@@ -2166,7 +2166,7 @@
     "location_id": "legacy-location:309",
     "latitude": 48.6934869,
     "longitude": 6.1824013,
-    "name": "Mus\u00e9e des Beaux-Arts de Nancy, Nancy, France",
+    "name": "Musée des Beaux-Arts de Nancy, Nancy, France",
     "header": "Nancy, France"
   },
   "legacy-location:310": {
@@ -2215,8 +2215,8 @@
     "location_id": "legacy-location:316",
     "latitude": 51.2166377,
     "longitude": 6.7739904,
-    "name": "Kunstsammlung Nordrhein-Westfalen, D\u00fcsseldorf, Germany",
-    "header": "D\u00fcsseldorf, Germany"
+    "name": "Kunstsammlung Nordrhein-Westfalen, Düsseldorf, Germany",
+    "header": "Düsseldorf, Germany"
   },
   "legacy-location:317": {
     "location_id": "legacy-location:317",
@@ -2236,7 +2236,7 @@
     "location_id": "legacy-location:319",
     "latitude": 43.9460023,
     "longitude": 4.8069707,
-    "name": "Mus\u00e9e Angladon, Avignon, France",
+    "name": "Musée Angladon, Avignon, France",
     "header": "Avignon, France"
   },
   "legacy-location:320": {
@@ -2264,14 +2264,14 @@
     "location_id": "legacy-location:323",
     "latitude": 50.6376189,
     "longitude": 3.1502014,
-    "name": "Lille M\u00e9tropole Museum of Modern, Contemporary and Outsider Art (LaM), Lille, France",
+    "name": "Lille Métropole Museum of Modern, Contemporary and Outsider Art (LaM), Lille, France",
     "header": "Villeneuve-d'Ascq, France"
   },
   "legacy-location:324": {
     "location_id": "legacy-location:324",
     "latitude": 48.8598775,
     "longitude": 2.362285,
-    "name": "Mus\u00e9e Picasso, Paris, France",
+    "name": "Musée Picasso, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:325": {
@@ -2321,7 +2321,7 @@
     "latitude": 50.940854,
     "longitude": 6.960230999999999,
     "name": "Museum Ludwig, Cologne, Germany",
-    "header": "K\u00f6ln, Germany"
+    "header": "Köln, Germany"
   },
   "legacy-location:332": {
     "location_id": "legacy-location:332",
@@ -2376,7 +2376,7 @@
     "location_id": "legacy-location:339",
     "latitude": 48.875553,
     "longitude": 2.310422,
-    "name": "Mus\u00e9e Jacquemart-Andr\u00e9, Paris, France",
+    "name": "Musée Jacquemart-André, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:340": {
@@ -2432,7 +2432,7 @@
     "location_id": "legacy-location:347",
     "latitude": 50.7811134,
     "longitude": 6.1017432,
-    "name": "Ludwig Forum f\u00fcr Internationale Kunst, Aachen, Germany",
+    "name": "Ludwig Forum für Internationale Kunst, Aachen, Germany",
     "header": "Aachen, Germany"
   },
   "legacy-location:348": {
@@ -2474,14 +2474,14 @@
     "location_id": "legacy-location:353",
     "latitude": 46.8512842,
     "longitude": 9.5323132,
-    "name": "B\u00fcndner Kunstmuseum, Chur, Switzerland",
+    "name": "Bündner Kunstmuseum, Chur, Switzerland",
     "header": "Chur, Switzerland"
   },
   "legacy-location:354": {
     "location_id": "legacy-location:354",
     "latitude": -23.5878333,
     "longitude": -46.655652200000006,
-    "name": "S\u00e3o Paulo Museum of Modern Art (MAM), S\u00e3o Paulo, Brazil",
+    "name": "São Paulo Museum of Modern Art (MAM), São Paulo, Brazil",
     "header": "Brazil"
   },
   "legacy-location:355": {
@@ -2489,7 +2489,7 @@
     "latitude": 55.689993,
     "longitude": 12.577393100000002,
     "name": "Hirschsprung Collection, Copenhagen, Denmark",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:356": {
     "location_id": "legacy-location:356",
@@ -2530,7 +2530,7 @@
     "location_id": "legacy-location:361",
     "latitude": 43.7651533,
     "longitude": 11.2500081,
-    "name": "Palazzo Pitti, Florence,\u00a0Italy",
+    "name": "Palazzo Pitti, Florence, Italy",
     "header": "Firenze, Italy"
   },
   "legacy-location:362": {
@@ -2670,8 +2670,8 @@
     "location_id": "legacy-location:381",
     "latitude": 51.2349695,
     "longitude": 6.7729576,
-    "name": "Museum Kunstpalast, D\u00fcsseldorf, Germany",
-    "header": "D\u00fcsseldorf, Germany"
+    "name": "Museum Kunstpalast, Düsseldorf, Germany",
+    "header": "Düsseldorf, Germany"
   },
   "legacy-location:382": {
     "location_id": "legacy-location:382",
@@ -2762,7 +2762,7 @@
     "latitude": 19.4406926,
     "longitude": -99.2047001,
     "name": "Museo Soumaya",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:395": {
     "location_id": "legacy-location:395",
@@ -2888,7 +2888,7 @@
     "latitude": 48.1466825,
     "longitude": 11.5639972,
     "name": "Lenbachhaus, Munich, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:413": {
     "location_id": "legacy-location:413",
@@ -2915,42 +2915,42 @@
     "location_id": "legacy-location:416",
     "latitude": 43.3046188,
     "longitude": 5.393891099999999,
-    "name": "Mus\u00e9e des Beaux-Arts de Marseille",
+    "name": "Musée des Beaux-Arts de Marseille",
     "header": "Marseille, France"
   },
   "legacy-location:417": {
     "location_id": "legacy-location:417",
     "latitude": 48.8568556,
     "longitude": 2.333782,
-    "name": "Beaux-Arts de Paris, l'\u00e9cole nationale sup\u00e9rieure",
+    "name": "Beaux-Arts de Paris, l'école nationale supérieure",
     "header": "Paris, France"
   },
   "legacy-location:418": {
     "location_id": "legacy-location:418",
     "latitude": 48.8568556,
     "longitude": 2.333782,
-    "name": "Beaux-Arts de Paris, l'\u00e9cole nationale sup\u00e9rieure. Paris",
+    "name": "Beaux-Arts de Paris, l'école nationale supérieure. Paris",
     "header": "Paris, France"
   },
   "legacy-location:419": {
     "location_id": "legacy-location:419",
     "latitude": 45.7767831,
     "longitude": 3.0889387,
-    "name": "Clermont-Ferrand.Place Michel de l'H\u00f4pital",
+    "name": "Clermont-Ferrand.Place Michel de l'Hôpital",
     "header": "Clermont-Ferrand, France"
   },
   "legacy-location:420": {
     "location_id": "legacy-location:420",
     "latitude": 43.3046188,
     "longitude": 5.393891099999999,
-    "name": "Marseille. Mus\u00e9e des Beaux-Arts",
+    "name": "Marseille. Musée des Beaux-Arts",
     "header": "Marseille, France"
   },
   "legacy-location:421": {
     "location_id": "legacy-location:421",
     "latitude": 47.5856413,
     "longitude": 1.331354,
-    "name": "Blois ; Mus\u00e9e du ch\u00e2teau de Blois",
+    "name": "Blois ; Musée du château de Blois",
     "header": "Blois, France"
   },
   "legacy-location:422": {
@@ -2964,21 +2964,21 @@
     "location_id": "legacy-location:423",
     "latitude": 43.2991627,
     "longitude": 5.3646873,
-    "name": "Cath\u00e9drale Notre-Dame-de-la-Major. Marseille",
+    "name": "Cathédrale Notre-Dame-de-la-Major. Marseille",
     "header": "Marseille, France"
   },
   "legacy-location:424": {
     "location_id": "legacy-location:424",
     "latitude": 43.3046188,
     "longitude": 5.393891099999999,
-    "name": "Marseille.  Mus\u00e9e des Beaux-Arts",
+    "name": "Marseille.  Musée des Beaux-Arts",
     "header": "Marseille, France"
   },
   "legacy-location:425": {
     "location_id": "legacy-location:425",
     "latitude": 43.3046188,
     "longitude": 5.393891099999999,
-    "name": "Marseille ; Mus\u00e9e des Beaux-Arts",
+    "name": "Marseille ; Musée des Beaux-Arts",
     "header": "Marseille, France"
   },
   "legacy-location:426": {
@@ -2999,7 +2999,7 @@
     "location_id": "legacy-location:428",
     "latitude": 43.289391,
     "longitude": 5.3666162,
-    "name": "Marseille.  Place Joseph \u00c9tienne",
+    "name": "Marseille.  Place Joseph Étienne",
     "header": "Marseille, France"
   },
   "legacy-location:429": {
@@ -3013,8 +3013,8 @@
     "location_id": "legacy-location:430",
     "latitude": 44.16252,
     "longitude": 4.620075,
-    "name": "Bagnols-sur-C\u00e8ze",
-    "header": "Bagnols-sur-C\u00e8ze, France"
+    "name": "Bagnols-sur-Cèze",
+    "header": "Bagnols-sur-Cèze, France"
   },
   "legacy-location:431": {
     "location_id": "legacy-location:431",
@@ -3027,8 +3027,8 @@
     "location_id": "legacy-location:432",
     "latitude": 43.834089,
     "longitude": 4.361453,
-    "name": "Square du 11 novembre.  N\u00eemes",
-    "header": "N\u00eemes, France"
+    "name": "Square du 11 novembre.  Nîmes",
+    "header": "Nîmes, France"
   },
   "legacy-location:433": {
     "location_id": "legacy-location:433",
@@ -3048,7 +3048,7 @@
     "location_id": "legacy-location:435",
     "latitude": 48.8553072,
     "longitude": 2.3158354,
-    "name": "Mus\u00e9e Rodin, Paris, France",
+    "name": "Musée Rodin, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:436": {
@@ -3062,7 +3062,7 @@
     "location_id": "legacy-location:437",
     "latitude": 47.3214246,
     "longitude": 5.0423975,
-    "name": "Mus\u00e9e des Beaux-Arts de Dijon, Dijon, France",
+    "name": "Musée des Beaux-Arts de Dijon, Dijon, France",
     "header": "Dijon, France"
   },
   "legacy-location:438": {
@@ -3084,7 +3084,7 @@
     "latitude": 19.426003200000004,
     "longitude": -99.1862786,
     "name": "Museo Nacional de Antropologia (MNA), Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:441": {
     "location_id": "legacy-location:441",
@@ -3118,14 +3118,14 @@
     "location_id": "legacy-location:445",
     "latitude": 47.0895708,
     "longitude": 5.4892148,
-    "name": "Mus\u00e9e des Beaux-Arts de Dole, Dole, France",
+    "name": "Musée des Beaux-Arts de Dole, Dole, France",
     "header": "Dole, France"
   },
   "legacy-location:446": {
     "location_id": "legacy-location:446",
     "latitude": 40.1019821,
     "longitude": -88.2313482,
-    "name": "Krannert Art Museum (University of Illinois at Urbana\u2013Champaign), Champaign, IL, US",
+    "name": "Krannert Art Museum (University of Illinois at Urbana–Champaign), Champaign, IL, US",
     "header": "Champaign, United States"
   },
   "legacy-location:447": {
@@ -3153,8 +3153,8 @@
     "location_id": "legacy-location:450",
     "latitude": 46.30723700000001,
     "longitude": 4.832872,
-    "name": "Mus\u00e9e des Ursulines de M\u00e2con, M\u00e2con, France",
-    "header": "M\u00e2con, France"
+    "name": "Musée des Ursulines de Mâcon, Mâcon, France",
+    "header": "Mâcon, France"
   },
   "legacy-location:451": {
     "location_id": "legacy-location:451",
@@ -3174,14 +3174,14 @@
     "location_id": "legacy-location:453",
     "latitude": 44.0169238,
     "longitude": 1.3515167,
-    "name": "Mus\u00e9e Ingres, Montauban, France",
+    "name": "Musée Ingres, Montauban, France",
     "header": "Montauban, France"
   },
   "legacy-location:454": {
     "location_id": "legacy-location:454",
     "latitude": 37.3858247,
     "longitude": -5.9931068,
-    "name": "Seville Cathedral (Santa Mar\u00eda de la Sede), Seville, Spain",
+    "name": "Seville Cathedral (Santa María de la Sede), Seville, Spain",
     "header": "Sevilla, Spain"
   },
   "legacy-location:455": {
@@ -3209,7 +3209,7 @@
     "location_id": "legacy-location:458",
     "latitude": 40.4369187,
     "longitude": -3.6857512,
-    "name": "Museo L\u00e1zaro Galdiano, Madrid, Spain",
+    "name": "Museo Lázaro Galdiano, Madrid, Spain",
     "header": "Madrid, Spain"
   },
   "legacy-location:459": {
@@ -3307,7 +3307,7 @@
     "location_id": "legacy-location:472",
     "latitude": 48.8592613,
     "longitude": 2.2672282,
-    "name": "Mus\u00e9e Marmottan Monet, Paris, France",
+    "name": "Musée Marmottan Monet, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:473": {
@@ -3357,7 +3357,7 @@
     "latitude": 19.5263827,
     "longitude": -96.9244206,
     "name": "Pinacoteca Diego Rivera, Veracruz, Mexico",
-    "header": "Xalapa-Enr\u00edquez, Mexico"
+    "header": "Xalapa-Enríquez, Mexico"
   },
   "legacy-location:480": {
     "location_id": "legacy-location:480",
@@ -3545,8 +3545,8 @@
     "location_id": "legacy-location:506",
     "latitude": 47.2400411,
     "longitude": 6.0229985,
-    "name": "Mus\u00e9e des Beaux-Arts, Besan\u00e7on",
-    "header": "Besan\u00e7on, France"
+    "name": "Musée des Beaux-Arts, Besançon",
+    "header": "Besançon, France"
   },
   "legacy-location:507": {
     "location_id": "legacy-location:507",
@@ -3601,8 +3601,8 @@
     "location_id": "legacy-location:514",
     "latitude": 52.4090067,
     "longitude": 16.9296664,
-    "name": "National Museum, Pozna\u0144",
-    "header": "Pozna\u0144, Poland"
+    "name": "National Museum, Poznań",
+    "header": "Poznań, Poland"
   },
   "legacy-location:515": {
     "location_id": "legacy-location:515",
@@ -3643,14 +3643,14 @@
     "location_id": "legacy-location:520",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie, Berlin",
+    "name": "Gemäldegalerie, Berlin",
     "header": "Berlin, Germany"
   },
   "legacy-location:521": {
     "location_id": "legacy-location:521",
     "latitude": 50.2920421,
     "longitude": 2.7736662000000005,
-    "name": "Mus\u00e9e des Beaux Arts d'Arras, Arras, France",
+    "name": "Musée des Beaux Arts d'Arras, Arras, France",
     "header": "Arras, France"
   },
   "legacy-location:522": {
@@ -3664,7 +3664,7 @@
     "location_id": "legacy-location:523",
     "latitude": 48.581041,
     "longitude": 7.7524972,
-    "name": "Mus\u00e9e des Beaux-Arts de Strasbourg, Strasbourg, France",
+    "name": "Musée des Beaux-Arts de Strasbourg, Strasbourg, France",
     "header": "Strasbourg, France"
   },
   "legacy-location:524": {
@@ -3678,7 +3678,7 @@
     "location_id": "legacy-location:525",
     "latitude": 48.8582019,
     "longitude": 2.3615056,
-    "name": "Mus\u00e9e Cognacq-Jay, Paris, France",
+    "name": "Musée Cognacq-Jay, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:526": {
@@ -3692,14 +3692,14 @@
     "location_id": "legacy-location:527",
     "latitude": 47.2195345,
     "longitude": -1.5474903,
-    "name": "Mus\u00e9e des Beaux-Arts de Nantes, Nantes, France",
+    "name": "Musée des Beaux-Arts de Nantes, Nantes, France",
     "header": "Nantes, France"
   },
   "legacy-location:528": {
     "location_id": "legacy-location:528",
     "latitude": 51.0460426,
     "longitude": 2.3825452,
-    "name": "Mus\u00e9e des Beaux-Arts de Dunkerque, Dunkerque, France",
+    "name": "Musée des Beaux-Arts de Dunkerque, Dunkerque, France",
     "header": "Dunkerque, France"
   },
   "legacy-location:529": {
@@ -3741,7 +3741,7 @@
     "location_id": "legacy-location:534",
     "latitude": 50.72559270000001,
     "longitude": 1.6173396000000002,
-    "name": "Ch\u00e2teau-mus\u00e9e de Boulogne-sur-Mer, Boulogne-sur-Mer, France",
+    "name": "Château-musée de Boulogne-sur-Mer, Boulogne-sur-Mer, France",
     "header": "Boulogne-sur-Mer, France"
   },
   "legacy-location:535": {
@@ -3755,8 +3755,8 @@
     "location_id": "legacy-location:536",
     "latitude": 46.199284,
     "longitude": 6.1515081,
-    "name": "Mus\u00e9e d'Art et d'Histoire, Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "name": "Musée d'Art et d'Histoire, Geneva, Switzerland",
+    "header": "Genève, Switzerland"
   },
   "legacy-location:537": {
     "location_id": "legacy-location:537",
@@ -3769,7 +3769,7 @@
     "location_id": "legacy-location:538",
     "latitude": 52.0955802,
     "longitude": 5.8174162,
-    "name": "Kr\u00f6ller-M\u00fcller Museum, Otterlo, Netherlands",
+    "name": "Kröller-Müller Museum, Otterlo, Netherlands",
     "header": "Otterlo, Netherlands"
   },
   "legacy-location:539": {
@@ -3797,7 +3797,7 @@
     "location_id": "legacy-location:542",
     "latitude": 49.2063056,
     "longitude": 2.5863546,
-    "name": "Mus\u00e9e d'Art et d'Arch\u00e9ologie de Senlis, Senlis, France",
+    "name": "Musée d'Art et d'Archéologie de Senlis, Senlis, France",
     "header": "Senlis, France"
   },
   "legacy-location:543": {
@@ -3839,7 +3839,7 @@
     "location_id": "legacy-location:548",
     "latitude": 47.4901179,
     "longitude": 4.3343493,
-    "name": "Mus\u00e9e Municipal de Semur-en-Auxois, Semur-en-Auxois, France",
+    "name": "Musée Municipal de Semur-en-Auxois, Semur-en-Auxois, France",
     "header": "Semur-en-Auxois, France"
   },
   "legacy-location:549": {
@@ -3853,7 +3853,7 @@
     "location_id": "legacy-location:550",
     "latitude": 49.4849943,
     "longitude": 0.102668,
-    "name": "Mus\u00e9e Malraux (MuMa), Le Havre, France",
+    "name": "Musée Malraux (MuMa), Le Havre, France",
     "header": "Le Havre, France"
   },
   "legacy-location:551": {
@@ -3902,7 +3902,7 @@
     "location_id": "legacy-location:557",
     "latitude": 50.3744374,
     "longitude": 3.0756493,
-    "name": "Mus\u00e9e de la Chartreuse de Douai, Douai, France",
+    "name": "Musée de la Chartreuse de Douai, Douai, France",
     "header": "Douai, France"
   },
   "legacy-location:558": {
@@ -3958,7 +3958,7 @@
     "location_id": "legacy-location:565",
     "latitude": 49.9243623,
     "longitude": 1.0704652,
-    "name": "Ch\u00e2teau de Dieppe, Dieppe, France",
+    "name": "Château de Dieppe, Dieppe, France",
     "header": "Dieppe, France"
   },
   "legacy-location:566": {
@@ -4014,7 +4014,7 @@
     "location_id": "legacy-location:573",
     "latitude": 40.7492258,
     "longitude": -73.9813971,
-    "name": "Morgan Library and Museum \u2013 New York",
+    "name": "Morgan Library and Museum – New York",
     "header": "New York, United States"
   },
   "legacy-location:574": {
@@ -4056,14 +4056,14 @@
     "location_id": "legacy-location:579",
     "latitude": 40.7663639,
     "longitude": -73.9537935,
-    "name": "Sotheby's \u2013 New York City",
+    "name": "Sotheby's – New York City",
     "header": "New York, United States"
   },
   "legacy-location:580": {
     "location_id": "legacy-location:580",
     "latitude": 39.296425,
     "longitude": -76.61649849999999,
-    "name": "Walters Art Museum \u2013 Baltimore, US",
+    "name": "Walters Art Museum – Baltimore, US",
     "header": "Baltimore, United States"
   },
   "legacy-location:581": {
@@ -4105,7 +4105,7 @@
     "location_id": "legacy-location:586",
     "latitude": 45.5501518,
     "longitude": 11.5467243,
-    "name": "Galleria d'Italia \u2013 Palazzo Leoni Montanari, Vicenza",
+    "name": "Galleria d'Italia – Palazzo Leoni Montanari, Vicenza",
     "header": "Vicenza, Italy"
   },
   "legacy-location:587": {
@@ -4154,7 +4154,7 @@
     "location_id": "legacy-location:593",
     "latitude": 45.194928,
     "longitude": 5.7323129,
-    "name": "Mus\u00e9e de Grenoble, France",
+    "name": "Musée de Grenoble, France",
     "header": "Grenoble, France"
   },
   "legacy-location:594": {
@@ -4239,7 +4239,7 @@
     "latitude": 45.4985219,
     "longitude": -73.5794001,
     "name": "Montreal Museum of Fine Arts, Canada",
-    "header": "Montr\u00e9al, Canada"
+    "header": "Montréal, Canada"
   },
   "legacy-location:606": {
     "location_id": "legacy-location:606",
@@ -4252,21 +4252,21 @@
     "location_id": "legacy-location:607",
     "latitude": 48.8582019,
     "longitude": 2.3615056,
-    "name": "Mus\u00e9e Cognacq-Jay, Paris",
+    "name": "Musée Cognacq-Jay, Paris",
     "header": "Paris, France"
   },
   "legacy-location:608": {
     "location_id": "legacy-location:608",
     "latitude": 43.6001483,
     "longitude": 1.4421916,
-    "name": "Fondation Bemberg \u2013 Toulouse, France",
+    "name": "Fondation Bemberg – Toulouse, France",
     "header": "Toulouse, France"
   },
   "legacy-location:609": {
     "location_id": "legacy-location:609",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie de Berl\u00edn and Prussian Cultural Heritage Foundation",
+    "name": "Gemäldegalerie de Berlín and Prussian Cultural Heritage Foundation",
     "header": "Berlin, Germany"
   },
   "legacy-location:610": {
@@ -4406,14 +4406,14 @@
     "location_id": "legacy-location:629",
     "latitude": 51.0533882,
     "longitude": 13.734706699999998,
-    "name": "Gem\u00e4ldegalerie Alte Meister, Germany",
+    "name": "Gemäldegalerie Alte Meister, Germany",
     "header": "Dresden, Germany"
   },
   "legacy-location:630": {
     "location_id": "legacy-location:630",
     "latitude": 43.1839423,
     "longitude": 3.0035998,
-    "name": "Mus\u00e9e d'art et d'histoire de Narbonne \u2013 France",
+    "name": "Musée d'art et d'histoire de Narbonne – France",
     "header": "Narbonne, France"
   },
   "legacy-location:631": {
@@ -4497,7 +4497,7 @@
     "location_id": "legacy-location:642",
     "latitude": 51.0533882,
     "longitude": 13.734706699999998,
-    "name": "Gem\u00e4ldegalerie Alte Meister",
+    "name": "Gemäldegalerie Alte Meister",
     "header": "Dresden, Germany"
   },
   "legacy-location:643": {
@@ -4575,7 +4575,7 @@
     "latitude": 55.6888127,
     "longitude": 12.5783303,
     "name": "Statens Museum for Kunst, Dinamarca",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:654": {
     "location_id": "legacy-location:654",
@@ -4610,7 +4610,7 @@
     "latitude": 48.1483311,
     "longitude": 11.5699755,
     "name": "Munich Old Pinacoteca",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:659": {
     "location_id": "legacy-location:659",
@@ -4700,7 +4700,7 @@
     "location_id": "legacy-location:671",
     "latitude": 48.8606111,
     "longitude": 2.337644,
-    "name": "Mus\u00e9e du Louvre, Paris, France",
+    "name": "Musée du Louvre, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:672": {
@@ -4756,7 +4756,7 @@
     "location_id": "legacy-location:679",
     "latitude": 48.875553,
     "longitude": 2.310422,
-    "name": "Mus\u00e9e Jacquemart Andr\u00e9, Paris, France",
+    "name": "Musée Jacquemart André, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:680": {
@@ -4798,7 +4798,7 @@
     "location_id": "legacy-location:685",
     "latitude": 48.8582019,
     "longitude": 2.3615056,
-    "name": "Collections of the Mus\u00e9e Cognacq-Jay",
+    "name": "Collections of the Musée Cognacq-Jay",
     "header": "Paris, France"
   },
   "legacy-location:686": {
@@ -4840,7 +4840,7 @@
     "location_id": "legacy-location:691",
     "latitude": 48.3850479,
     "longitude": -4.4901687,
-    "name": "Mus\u00e9e des beaux-arts de Brest \u2013 France",
+    "name": "Musée des beaux-arts de Brest – France",
     "header": "Brest, France"
   },
   "legacy-location:692": {
@@ -4854,7 +4854,7 @@
     "location_id": "legacy-location:693",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "St\u00e4del Museum, Germany",
+    "name": "Städel Museum, Germany",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:694": {
@@ -4882,7 +4882,7 @@
     "location_id": "legacy-location:697",
     "latitude": 48.5797792,
     "longitude": 7.750800099999999,
-    "name": "Mus\u00e9es de la Ville de Strasbourg",
+    "name": "Musées de la Ville de Strasbourg",
     "header": "Strasbourg, France"
   },
   "legacy-location:698": {
@@ -5099,14 +5099,14 @@
     "location_id": "legacy-location:728",
     "latitude": 44.837366,
     "longitude": -0.5805429999999999,
-    "name": "Mus\u00e9e des Beaux-Arts de Bordeaux",
+    "name": "Musée des Beaux-Arts de Bordeaux",
     "header": "Bordeaux, France"
   },
   "legacy-location:729": {
     "location_id": "legacy-location:729",
     "latitude": 50.7232604,
     "longitude": 3.161833,
-    "name": "MUba Eug\u00e8ne-Leroy",
+    "name": "MUba Eugène-Leroy",
     "header": "Tourcoing, France"
   },
   "legacy-location:730": {
@@ -5155,7 +5155,7 @@
     "location_id": "legacy-location:736",
     "latitude": 47.4690286,
     "longitude": -0.5544074999999999,
-    "name": "Mus\u00e9e des Beaux-Arts d'Angers",
+    "name": "Musée des Beaux-Arts d'Angers",
     "header": "Angers, France"
   },
   "legacy-location:737": {
@@ -5176,7 +5176,7 @@
     "location_id": "legacy-location:739",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Mus\u00e9e d'Orsay",
+    "name": "Musée d'Orsay",
     "header": "Paris, France"
   },
   "legacy-location:740": {
@@ -5212,7 +5212,7 @@
     "latitude": 51.2349695,
     "longitude": 6.7729576,
     "name": "Museum Kunst Palast",
-    "header": "D\u00fcsseldorf, Germany"
+    "header": "Düsseldorf, Germany"
   },
   "legacy-location:745": {
     "location_id": "legacy-location:745",
@@ -5239,7 +5239,7 @@
     "location_id": "legacy-location:748",
     "latitude": 50.0439752,
     "longitude": 10.2362253,
-    "name": "Museum Georg Sch\u00e4fer, Schweinfurt, Germany",
+    "name": "Museum Georg Schäfer, Schweinfurt, Germany",
     "header": "Schweinfurt, Germany"
   },
   "legacy-location:749": {
@@ -5268,20 +5268,20 @@
     "latitude": 48.1498869,
     "longitude": 11.5711139,
     "name": "Bavarian State Painting Collections, Munich, Germany, Neue Pinakothek, Munich, Germany",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:753": {
     "location_id": "legacy-location:753",
     "latitude": 48.1498869,
     "longitude": 11.5711139,
     "name": "Neue Pinakothek",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:754": {
     "location_id": "legacy-location:754",
     "latitude": 51.3423425,
     "longitude": 12.3755975,
-    "name": "Museum der bildenden K\u00fcnste",
+    "name": "Museum der bildenden Künste",
     "header": "Leipzig, Germany"
   },
   "legacy-location:755": {
@@ -5295,7 +5295,7 @@
     "location_id": "legacy-location:756",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "St\u00e4del",
+    "name": "Städel",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:757": {
@@ -5331,14 +5331,14 @@
     "latitude": 53.870389,
     "longitude": 10.68962,
     "name": "Behnhaus",
-    "header": "L\u00fcbeck, Germany"
+    "header": "Lübeck, Germany"
   },
   "legacy-location:762": {
     "location_id": "legacy-location:762",
     "latitude": 50.9375087,
     "longitude": 6.9582751,
     "name": "Wallraf-Richartz Museum",
-    "header": "K\u00f6ln, Germany"
+    "header": "Köln, Germany"
   },
   "legacy-location:763": {
     "location_id": "legacy-location:763",
@@ -5386,7 +5386,7 @@
     "location_id": "legacy-location:769",
     "latitude": 50.0439752,
     "longitude": 10.2362253,
-    "name": "Museum Georg Sch\u00e4fer",
+    "name": "Museum Georg Schäfer",
     "header": "Schweinfurt, Germany"
   },
   "legacy-location:770": {
@@ -5408,7 +5408,7 @@
     "latitude": 49.4484179,
     "longitude": 11.0752469,
     "name": "Germanisches Nationalmuseum",
-    "header": "N\u00fcrnberg, Germany"
+    "header": "Nürnberg, Germany"
   },
   "legacy-location:773": {
     "location_id": "legacy-location:773",
@@ -5435,8 +5435,8 @@
     "location_id": "legacy-location:776",
     "latitude": 45.4985219,
     "longitude": -73.5794001,
-    "name": "Mus\u00e9e des Beaux-Arts",
-    "header": "Montr\u00e9al, Canada"
+    "name": "Musée des Beaux-Arts",
+    "header": "Montréal, Canada"
   },
   "legacy-location:777": {
     "location_id": "legacy-location:777",
@@ -5449,7 +5449,7 @@
     "location_id": "legacy-location:778",
     "latitude": 51.5166607,
     "longitude": 7.463029799999999,
-    "name": "Museum f\u00fcr Kunst und Kulturgeschichte",
+    "name": "Museum für Kunst und Kulturgeschichte",
     "header": "Dortmund, Germany"
   },
   "legacy-location:779": {
@@ -5463,7 +5463,7 @@
     "location_id": "legacy-location:780",
     "latitude": 43.9469953,
     "longitude": 4.8034028,
-    "name": "Mus\u00e9e Calvet, Avignon, France",
+    "name": "Musée Calvet, Avignon, France",
     "header": "Avignon, France"
   },
   "legacy-location:781": {
@@ -5519,15 +5519,15 @@
     "location_id": "legacy-location:788",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Mus\u00e9e d'Orsay, Paris",
+    "name": "Musée d'Orsay, Paris",
     "header": "Paris, France"
   },
   "legacy-location:789": {
     "location_id": "legacy-location:789",
     "latitude": 62.0277597,
     "longitude": 24.5744525,
-    "name": "G\u00f6sta Serlachius Fine Arts Foundation, M\u00e4ntt\u00e4, Finland",
-    "header": "M\u00e4ntt\u00e4, Finland"
+    "name": "Gösta Serlachius Fine Arts Foundation, Mänttä, Finland",
+    "header": "Mänttä, Finland"
   },
   "legacy-location:790": {
     "location_id": "legacy-location:790",
@@ -5540,8 +5540,8 @@
     "location_id": "legacy-location:791",
     "latitude": 47.3530452,
     "longitude": 8.561757499999999,
-    "name": "Foundation E.G. B\u00fchrle, Z\u00fcrich",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Foundation E.G. Bührle, Zürich",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:792": {
     "location_id": "legacy-location:792",
@@ -5555,13 +5555,13 @@
     "latitude": 55.67298,
     "longitude": 12.572543,
     "name": "Ny Carlsberg Glyptotek, Copenhagen",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:794": {
     "location_id": "legacy-location:794",
     "latitude": 48.8592613,
     "longitude": 2.2672282,
-    "name": "Mus\u00e9e Marmottan Monet, Paris",
+    "name": "Musée Marmottan Monet, Paris",
     "header": "Paris, France"
   },
   "legacy-location:795": {
@@ -5624,7 +5624,7 @@
     "location_id": "legacy-location:803",
     "latitude": 47.3947523,
     "longitude": 0.6941017,
-    "name": "Mus\u00e9e des Beaux-Arts de Tours",
+    "name": "Musée des Beaux-Arts de Tours",
     "header": "Tours, France"
   },
   "legacy-location:804": {
@@ -5660,7 +5660,7 @@
     "latitude": 44.4393668,
     "longitude": 26.095874,
     "name": "National Museum of Art of Romania, Bucharest",
-    "header": "Bucure\u0219ti, Romania"
+    "header": "București, Romania"
   },
   "legacy-location:809": {
     "location_id": "legacy-location:809",
@@ -5673,7 +5673,7 @@
     "location_id": "legacy-location:810",
     "latitude": 48.8553072,
     "longitude": 2.3158354,
-    "name": "Mus\u00e9e Rodin, Paris",
+    "name": "Musée Rodin, Paris",
     "header": "Paris, France"
   },
   "legacy-location:811": {
@@ -5694,14 +5694,14 @@
     "location_id": "legacy-location:813",
     "latitude": 30.043688,
     "longitude": 31.2246792,
-    "name": "Mus\u00e9e de Guezireh, Le Caire",
+    "name": "Musée de Guezireh, Le Caire",
     "header": "Egypt"
   },
   "legacy-location:814": {
     "location_id": "legacy-location:814",
     "latitude": -23.561414,
     "longitude": -46.6558819,
-    "name": "S\u00e3o Paulo Museum of Art",
+    "name": "São Paulo Museum of Art",
     "header": "Brazil"
   },
   "legacy-location:815": {
@@ -5792,8 +5792,8 @@
     "location_id": "legacy-location:827",
     "latitude": 47.3530452,
     "longitude": 8.561757499999999,
-    "name": "Sammlung E.G. B\u00fchrle, Z\u00fcrich",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Sammlung E.G. Bührle, Zürich",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:828": {
     "location_id": "legacy-location:828",
@@ -5806,7 +5806,7 @@
     "location_id": "legacy-location:829",
     "latitude": 50.602666,
     "longitude": 3.3857762,
-    "name": "Mus\u00e9e des Beaux-Arts Tournai",
+    "name": "Musée des Beaux-Arts Tournai",
     "header": "Tournai, Belgium"
   },
   "legacy-location:830": {
@@ -5876,7 +5876,7 @@
     "location_id": "legacy-location:839",
     "latitude": 49.095025,
     "longitude": 1.4849281,
-    "name": "Mus\u00e9e Alphonse-Georges-Poulain",
+    "name": "Musée Alphonse-Georges-Poulain",
     "header": "Vernon, France"
   },
   "legacy-location:840": {
@@ -5891,7 +5891,7 @@
     "latitude": 45.4985219,
     "longitude": -73.5794001,
     "name": "Montreal Museum of Fine Arts",
-    "header": "Montr\u00e9al, Canada"
+    "header": "Montréal, Canada"
   },
   "legacy-location:842": {
     "location_id": "legacy-location:842",
@@ -5932,8 +5932,8 @@
     "location_id": "legacy-location:847",
     "latitude": 47.3708369,
     "longitude": 8.5488348,
-    "name": "Kunsthaus Z\u00fcrich",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Kunsthaus Zürich",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:848": {
     "location_id": "legacy-location:848",
@@ -5981,7 +5981,7 @@
     "location_id": "legacy-location:854",
     "latitude": 49.4849943,
     "longitude": 0.102668,
-    "name": "Museum of modern art Andr\u00e9 Malraux - MuMa",
+    "name": "Museum of modern art André Malraux - MuMa",
     "header": "Le Havre, France"
   },
   "legacy-location:855": {
@@ -6009,7 +6009,7 @@
     "location_id": "legacy-location:858",
     "latitude": 49.4222222,
     "longitude": 0.2305556,
-    "name": "Mus\u00e9e Eug\u00e8ne Boudin, Honfleur",
+    "name": "Musée Eugène Boudin, Honfleur",
     "header": "Honfleur, France"
   },
   "legacy-location:859": {
@@ -6051,8 +6051,8 @@
     "location_id": "legacy-location:864",
     "latitude": 4.596698,
     "longitude": -74.0733503,
-    "name": "Botero Museum, Bogot\u00e1",
-    "header": "Bogot\u00e1, Colombia"
+    "name": "Botero Museum, Bogotá",
+    "header": "Bogotá, Colombia"
   },
   "legacy-location:865": {
     "location_id": "legacy-location:865",
@@ -6079,7 +6079,7 @@
     "location_id": "legacy-location:868",
     "latitude": 52.0955802,
     "longitude": 5.8174162,
-    "name": "Kr\u00f6ller-M\u00fcller Museum, Otterlo",
+    "name": "Kröller-Müller Museum, Otterlo",
     "header": "Otterlo, Netherlands"
   },
   "legacy-location:869": {
@@ -6114,8 +6114,8 @@
     "location_id": "legacy-location:873",
     "latitude": 50.9375087,
     "longitude": 6.9582751,
-    "name": "Wallraf\u2013Richartz Museum",
-    "header": "K\u00f6ln, Germany"
+    "name": "Wallraf–Richartz Museum",
+    "header": "Köln, Germany"
   },
   "legacy-location:874": {
     "location_id": "legacy-location:874",
@@ -6149,14 +6149,14 @@
     "location_id": "legacy-location:878",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "St\u00e4del Museum, Frankfurt",
+    "name": "Städel Museum, Frankfurt",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:879": {
     "location_id": "legacy-location:879",
     "latitude": 48.8614056,
     "longitude": 2.3587005,
-    "name": "Mus\u00e9e de la Chasse et de la Nature, Paris",
+    "name": "Musée de la Chasse et de la Nature, Paris",
     "header": "Paris, France"
   },
   "legacy-location:880": {
@@ -6170,7 +6170,7 @@
     "location_id": "legacy-location:881",
     "latitude": 48.8606111,
     "longitude": 2.337644,
-    "name": "Mus\u00e9e du Louvre, Paris",
+    "name": "Musée du Louvre, Paris",
     "header": "Paris, France"
   },
   "legacy-location:882": {
@@ -6261,7 +6261,7 @@
     "location_id": "legacy-location:894",
     "latitude": 48.8592613,
     "longitude": 2.2672282,
-    "name": "Mus\u00e9e Marmottan, Paris",
+    "name": "Musée Marmottan, Paris",
     "header": "Paris, France"
   },
   "legacy-location:895": {
@@ -6317,7 +6317,7 @@
     "location_id": "legacy-location:902",
     "latitude": 43.6956097,
     "longitude": 7.258894799999999,
-    "name": "Mus\u00e9e Massena, Nice",
+    "name": "Musée Massena, Nice",
     "header": "Nice, France"
   },
   "legacy-location:903": {
@@ -6331,8 +6331,8 @@
     "location_id": "legacy-location:904",
     "latitude": 46.30723700000001,
     "longitude": 4.832872,
-    "name": "Mus\u00e9e des Ursulines, Macon",
-    "header": "M\u00e2con, France"
+    "name": "Musée des Ursulines, Macon",
+    "header": "Mâcon, France"
   },
   "legacy-location:905": {
     "location_id": "legacy-location:905",
@@ -6345,7 +6345,7 @@
     "location_id": "legacy-location:906",
     "latitude": 48.1915308,
     "longitude": 16.380914,
-    "name": "\u00d6sterreichische Galerie Belvedere",
+    "name": "Österreichische Galerie Belvedere",
     "header": "Wien, Austria"
   },
   "legacy-location:907": {
@@ -6359,8 +6359,8 @@
     "location_id": "legacy-location:908",
     "latitude": 46.199284,
     "longitude": 6.1515081,
-    "name": "Mus\u00e9e d'Art et d'Histoire (Geneva)",
-    "header": "Gen\u00e8ve, Switzerland"
+    "name": "Musée d'Art et d'Histoire (Geneva)",
+    "header": "Genève, Switzerland"
   },
   "legacy-location:909": {
     "location_id": "legacy-location:909",
@@ -6401,7 +6401,7 @@
     "location_id": "legacy-location:914",
     "latitude": 48.8637884,
     "longitude": 2.3226724,
-    "name": "Mus\u00e9e de l'Orangerie, Paris",
+    "name": "Musée de l'Orangerie, Paris",
     "header": "Paris, France"
   },
   "legacy-location:915": {
@@ -6451,7 +6451,7 @@
     "latitude": 56.9499097,
     "longitude": 24.104645,
     "name": "Art Museum Riga Bourse",
-    "header": "R\u012bga, Latvia"
+    "header": "Rīga, Latvia"
   },
   "legacy-location:922": {
     "location_id": "legacy-location:922",
@@ -6730,8 +6730,8 @@
     "location_id": "legacy-location:961",
     "latitude": 49.2301777,
     "longitude": 6.9997153,
-    "name": "Saarland Museum, Saarbr\u00fccken",
-    "header": "Saarbr\u00fccken, Germany"
+    "name": "Saarland Museum, Saarbrücken",
+    "header": "Saarbrücken, Germany"
   },
   "legacy-location:962": {
     "location_id": "legacy-location:962",
@@ -6751,7 +6751,7 @@
     "location_id": "legacy-location:964",
     "latitude": 49.0510822,
     "longitude": 2.0996815,
-    "name": "Mus\u00e9e Tavet-Delacour, Pontoise",
+    "name": "Musée Tavet-Delacour, Pontoise",
     "header": "Pontoise, France"
   },
   "legacy-location:965": {
@@ -6759,7 +6759,7 @@
     "latitude": 48.1498869,
     "longitude": 11.5711139,
     "name": "Neue Pinakothek, Munich",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:966": {
     "location_id": "legacy-location:966",
@@ -6807,8 +6807,8 @@
     "location_id": "legacy-location:972",
     "latitude": 46.9915578,
     "longitude": 6.935375700000001,
-    "name": "Mus\u00e9e d'Art et d'Histoire (Neuch\u00e2tel)",
-    "header": "Neuch\u00e2tel, Switzerland"
+    "name": "Musée d'Art et d'Histoire (Neuchâtel)",
+    "header": "Neuchâtel, Switzerland"
   },
   "legacy-location:973": {
     "location_id": "legacy-location:973",
@@ -6828,14 +6828,14 @@
     "location_id": "legacy-location:975",
     "latitude": 50.6274431,
     "longitude": 5.5775842,
-    "name": "Mus\u00e9e d'Art Moderne, Li\u00e8ge",
-    "header": "Li\u00e8ge, Belgium"
+    "name": "Musée d'Art Moderne, Liège",
+    "header": "Liège, Belgium"
   },
   "legacy-location:976": {
     "location_id": "legacy-location:976",
     "latitude": 48.8592613,
     "longitude": 2.2672282,
-    "name": "Mus\u00e9e d'Orsay, Paris, France, Mus\u00e9e Marmottan Monet, Paris, France",
+    "name": "Musée d'Orsay, Paris, France, Musée Marmottan Monet, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:977": {
@@ -6961,7 +6961,7 @@
     "location_id": "legacy-location:994",
     "latitude": 48.9321459,
     "longitude": 2.3560385,
-    "name": "Mus\u00e9e d'Art et d'Histoire de Saint-Denis, Saint-Denis, France",
+    "name": "Musée d'Art et d'Histoire de Saint-Denis, Saint-Denis, France",
     "header": "Saint-Denis, France"
   },
   "legacy-location:995": {
@@ -7053,7 +7053,7 @@
     "latitude": 50.9370694,
     "longitude": 6.948257,
     "name": "Neumarkt Galerie, Cologne, Germany",
-    "header": "K\u00f6ln, Germany"
+    "header": "Köln, Germany"
   },
   "legacy-location:1008": {
     "location_id": "legacy-location:1008",
@@ -7171,8 +7171,8 @@
     "location_id": "legacy-location:1024",
     "latitude": 51.9455372,
     "longitude": 7.598714299999998,
-    "name": "Lake Aasee waterfront, M\u00fcnster, Germany",
-    "header": "M\u00fcnster, Germany"
+    "name": "Lake Aasee waterfront, Münster, Germany",
+    "header": "Münster, Germany"
   },
   "legacy-location:1025": {
     "location_id": "legacy-location:1025",
@@ -7255,7 +7255,7 @@
     "location_id": "legacy-location:1036",
     "latitude": 52.0955802,
     "longitude": 5.8174162,
-    "name": "Rijksmuseum Kr\u00f6ller-M\u00fcller, Otterlo, Netherlands",
+    "name": "Rijksmuseum Kröller-Müller, Otterlo, Netherlands",
     "header": "Otterlo, Netherlands"
   },
   "legacy-location:1037": {
@@ -7410,7 +7410,7 @@
     "latitude": 19.4236241,
     "longitude": -99.1796952,
     "name": "Museo de Arte Moderno, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1059": {
     "location_id": "legacy-location:1059",
@@ -7424,48 +7424,48 @@
     "latitude": 19.4352,
     "longitude": -99.1412,
     "name": "Palacio de Bellas Artes, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1061": {
     "location_id": "legacy-location:1061",
     "latitude": 19.4328868,
     "longitude": -99.1313531,
     "name": "Palacio Nacional, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1062": {
     "location_id": "legacy-location:1062",
     "latitude": 19.436341,
     "longitude": -99.1308634,
     "name": "San Ildefonso College, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1063": {
     "location_id": "legacy-location:1063",
     "latitude": 19.265989,
     "longitude": -99.1261179,
     "name": "Dolores Olmedo Collection, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1064": {
     "location_id": "legacy-location:1064",
     "latitude": 19.422840600000004,
     "longitude": -99.1402404,
     "name": "Secretariat of Public Education Main Headquarters, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1065": {
     "location_id": "legacy-location:1065",
     "latitude": 19.436172,
     "longitude": -99.1468564,
     "name": "Museo Mural Diego Rivera, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1066": {
     "location_id": "legacy-location:1066",
     "latitude": 18.9212759,
     "longitude": -99.2331894,
-    "name": "Palace of Cort\u00e9s, Cuernavaca, Mexico",
+    "name": "Palace of Cortés, Cuernavaca, Mexico",
     "header": "Cuernavaca, Mexico"
   },
   "legacy-location:1067": {
@@ -7487,35 +7487,35 @@
     "latitude": 19.4362023,
     "longitude": -99.1393955,
     "name": "Museo Nacional de Arte (MUNAL), Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1070": {
     "location_id": "legacy-location:1070",
     "latitude": 19.265989,
     "longitude": -99.1261179,
     "name": "Dolores Olmedo Collection, Mexico City",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1071": {
     "location_id": "legacy-location:1071",
     "latitude": 19.3492989,
     "longitude": -99.1902979,
     "name": "Museo de Arte Carrillo Gil, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1072": {
     "location_id": "legacy-location:1072",
     "latitude": 19.4337824,
     "longitude": -99.1390513,
     "name": "Fomento Cultural Banamex, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1073": {
     "location_id": "legacy-location:1073",
     "latitude": 19.4362023,
     "longitude": -99.1393955,
     "name": "Museo Nacional de Arte, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1074": {
     "location_id": "legacy-location:1074",
@@ -7584,7 +7584,7 @@
     "location_id": "legacy-location:1083",
     "latitude": 40.42378790000001,
     "longitude": -3.6902451999999992,
-    "name": "Biblioteca Nacional de Espa\u00f1a, Madrid",
+    "name": "Biblioteca Nacional de España, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:1084": {
@@ -7689,7 +7689,7 @@
     "location_id": "legacy-location:1098",
     "latitude": 37.38519,
     "longitude": -5.9901199,
-    "name": "Centro de Investigaci\u00f3n Diego Vel\u00e1zquez, Fundaci\u00f3n Focus-Abengoa Sevilla",
+    "name": "Centro de Investigación Diego Velázquez, Fundación Focus-Abengoa Sevilla",
     "header": "Sevilla, Spain"
   },
   "legacy-location:1099": {
@@ -7703,7 +7703,7 @@
     "location_id": "legacy-location:1100",
     "latitude": 40.4791422,
     "longitude": -3.6868325,
-    "name": "Colecci\u00f3n Villar-Mir, Madrid",
+    "name": "Colección Villar-Mir, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:1101": {
@@ -7731,7 +7731,7 @@
     "location_id": "legacy-location:1104",
     "latitude": -23.561414,
     "longitude": -46.6558819,
-    "name": "S\u00e3o Paulo Museum of Art, S\u00e3o Paulo",
+    "name": "São Paulo Museum of Art, São Paulo",
     "header": "Brazil"
   },
   "legacy-location:1105": {
@@ -7746,20 +7746,20 @@
     "latitude": 19.4406926,
     "longitude": -99.2047001,
     "name": "Museo Soumaya, Mexico City",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1107": {
     "location_id": "legacy-location:1107",
     "latitude": 48.1483311,
     "longitude": 11.5699755,
     "name": "Alte Pinakothek, Munich",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:1108": {
     "location_id": "legacy-location:1108",
     "latitude": 40.4839519,
     "longitude": -3.7040211,
-    "name": "Colecci\u00f3n Pay\u00e1, Madrid",
+    "name": "Colección Payá, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:1109": {
@@ -7773,7 +7773,7 @@
     "location_id": "legacy-location:1110",
     "latitude": 41.8986606,
     "longitude": 12.4869516,
-    "name": "Colecci\u00f3n Pallavicini, Rome",
+    "name": "Colección Pallavicini, Rome",
     "header": "Roma, Italy"
   },
   "legacy-location:1111": {
@@ -7787,15 +7787,15 @@
     "location_id": "legacy-location:1112",
     "latitude": 37.38519,
     "longitude": -5.9901199,
-    "name": "Centro de Investigaciones Diego Vel\u00e1zquez, Fundaci\u00f3n Focus-Abengoa, Seville",
+    "name": "Centro de Investigaciones Diego Velázquez, Fundación Focus-Abengoa, Seville",
     "header": "Sevilla, Spain"
   },
   "legacy-location:1113": {
     "location_id": "legacy-location:1113",
     "latitude": 43.5414685,
     "longitude": -5.6622129,
-    "name": "Earlier in the Jovellanos Institute, Gij\u00f3n",
-    "header": "Gij\u00f3n, Spain"
+    "name": "Earlier in the Jovellanos Institute, Gijón",
+    "header": "Gijón, Spain"
   },
   "legacy-location:1114": {
     "location_id": "legacy-location:1114",
@@ -7808,7 +7808,7 @@
     "location_id": "legacy-location:1115",
     "latitude": 51.0533882,
     "longitude": 13.734706699999998,
-    "name": "Gem\u00e4ldegalerie Alte Meister, Dresden",
+    "name": "Gemäldegalerie Alte Meister, Dresden",
     "header": "Dresden, Germany"
   },
   "legacy-location:1116": {
@@ -7871,7 +7871,7 @@
     "location_id": "legacy-location:1124",
     "latitude": 48.8779074,
     "longitude": 2.3344737,
-    "name": "Mus\u00e9e National Gustave Moreau, Paris, France",
+    "name": "Musée National Gustave Moreau, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:1125": {
@@ -7927,7 +7927,7 @@
     "location_id": "legacy-location:1132",
     "latitude": 50.602666,
     "longitude": 3.3857762,
-    "name": "Mus\u00e9e des Beaux-Arts Tournai, Tournai, Belgium",
+    "name": "Musée des Beaux-Arts Tournai, Tournai, Belgium",
     "header": "Tournai, Belgium"
   },
   "legacy-location:1133": {
@@ -7962,7 +7962,7 @@
     "location_id": "legacy-location:1137",
     "latitude": 52.5208104,
     "longitude": 13.3983529,
-    "name": "Gem\u00e4ldegalerie, Berlin, Germany, Alte Nationalgalerie, Berlin, Germany",
+    "name": "Gemäldegalerie, Berlin, Germany, Alte Nationalgalerie, Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:1138": {
@@ -8011,8 +8011,8 @@
     "location_id": "legacy-location:1144",
     "latitude": 53.870389,
     "longitude": 10.68962,
-    "name": "Behnhaus, L\u00fcbeck, Germany",
-    "header": "L\u00fcbeck, Germany"
+    "name": "Behnhaus, Lübeck, Germany",
+    "header": "Lübeck, Germany"
   },
   "legacy-location:1145": {
     "location_id": "legacy-location:1145",
@@ -8460,7 +8460,7 @@
     "latitude": 38.0374,
     "longitude": -4.05598,
     "name": "Santa Maria la Mayor, Andujar, Spain",
-    "header": "And\u00fajar, Spain"
+    "header": "Andújar, Spain"
   },
   "legacy-location:1209": {
     "location_id": "legacy-location:1209",
@@ -8620,7 +8620,7 @@
     "location_id": "legacy-location:1231",
     "latitude": 49.8906634,
     "longitude": 2.2946932,
-    "name": "Mus\u00e9e de Picardie, Amiens, France",
+    "name": "Musée de Picardie, Amiens, France",
     "header": "Amiens, France"
   },
   "legacy-location:1232": {
@@ -8669,14 +8669,14 @@
     "location_id": "legacy-location:1238",
     "latitude": 42.5183182,
     "longitude": -7.516962500000001,
-    "name": "College of Nosa Se\u00f1ora da Antiga, Monforte de Lemos",
+    "name": "College of Nosa Señora da Antiga, Monforte de Lemos",
     "header": "Monforte de Lemos, Spain"
   },
   "legacy-location:1239": {
     "location_id": "legacy-location:1239",
     "latitude": 40.4369187,
     "longitude": -3.6857512,
-    "name": "L\u00e1zaro Galdiano Museum, Madrid",
+    "name": "Lázaro Galdiano Museum, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:1240": {
@@ -8697,14 +8697,14 @@
     "location_id": "legacy-location:1242",
     "latitude": 40.42378790000001,
     "longitude": -3.6902451999999992,
-    "name": "Biblioteca Nacional de Espa\u00f1a, Madrid, Spain",
+    "name": "Biblioteca Nacional de España, Madrid, Spain",
     "header": "Madrid, Spain"
   },
   "legacy-location:1243": {
     "location_id": "legacy-location:1243",
     "latitude": 42.5183182,
     "longitude": -7.516962500000001,
-    "name": "College of Nosa Se\u00f1ora da Antiga, Monforte de Lemos, Spain",
+    "name": "College of Nosa Señora da Antiga, Monforte de Lemos, Spain",
     "header": "Monforte de Lemos, Spain"
   },
   "legacy-location:1244": {
@@ -8760,7 +8760,7 @@
     "location_id": "legacy-location:1251",
     "latitude": 39.8566992,
     "longitude": -4.0283221,
-    "name": "Toledo Cathedral, Toledo, Spain, Iglesia de Santo Tom\u00e9, Toledo, Spain",
+    "name": "Toledo Cathedral, Toledo, Spain, Iglesia de Santo Tomé, Toledo, Spain",
     "header": "Toledo, Spain"
   },
   "legacy-location:1252": {
@@ -8775,7 +8775,7 @@
     "latitude": 44.4393668,
     "longitude": 26.095874,
     "name": "National Museum of Art of Romania, Bucharest, Romania",
-    "header": "Bucure\u0219ti, Romania"
+    "header": "București, Romania"
   },
   "legacy-location:1254": {
     "location_id": "legacy-location:1254",
@@ -8823,7 +8823,7 @@
     "location_id": "legacy-location:1260",
     "latitude": 52.4669201,
     "longitude": 13.2747741,
-    "name": "Br\u00fccke Museum, Berlin, Germany",
+    "name": "Brücke Museum, Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:1261": {
@@ -8837,7 +8837,7 @@
     "location_id": "legacy-location:1262",
     "latitude": 42.3741448,
     "longitude": -71.113784,
-    "name": "Busch\u2013Reisinger Museum (Harvard Art Museums), Cambridge, MA, US",
+    "name": "Busch–Reisinger Museum (Harvard Art Museums), Cambridge, MA, US",
     "header": "Cambridge, United States"
   },
   "legacy-location:1263": {
@@ -8872,7 +8872,7 @@
     "location_id": "legacy-location:1267",
     "latitude": 48.8814198,
     "longitude": 2.3335672,
-    "name": "Mus\u00e9e de la Vie Romantique, Paris, France",
+    "name": "Musée de la Vie Romantique, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:1268": {
@@ -8900,7 +8900,7 @@
     "location_id": "legacy-location:1271",
     "latitude": 48.8544557,
     "longitude": 2.3355825,
-    "name": "Mus\u00e9e national Eug\u00e8ne Delacroix, Paris, France",
+    "name": "Musée national Eugène Delacroix, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:1272": {
@@ -8949,8 +8949,8 @@
     "location_id": "legacy-location:1278",
     "latitude": 42.788963,
     "longitude": 0.592943,
-    "name": "Bagn\u00e8res-de-Luchon",
-    "header": "Bagn\u00e8res-de-Luchon, France"
+    "name": "Bagnères-de-Luchon",
+    "header": "Bagnères-de-Luchon, France"
   },
   "legacy-location:1279": {
     "location_id": "legacy-location:1279",
@@ -8963,7 +8963,7 @@
     "location_id": "legacy-location:1280",
     "latitude": 48.8443437,
     "longitude": 2.3562432,
-    "name": "Mus\u00e9um d'Histoire. Paris",
+    "name": "Muséum d'Histoire. Paris",
     "header": "Paris, France"
   },
   "legacy-location:1281": {
@@ -8991,14 +8991,14 @@
     "location_id": "legacy-location:1284",
     "latitude": 48.8719697,
     "longitude": 2.3316014,
-    "name": "Op\u00e9ra de Paris (Palais Garnier)",
+    "name": "Opéra de Paris (Palais Garnier)",
     "header": "Paris, France"
   },
   "legacy-location:1285": {
     "location_id": "legacy-location:1285",
     "latitude": 45.7671097,
     "longitude": 4.8336191,
-    "name": "Lyon, mus\u00e9e des Beaux-Arts",
+    "name": "Lyon, musée des Beaux-Arts",
     "header": "Lyon, France"
   },
   "legacy-location:1286": {
@@ -9012,28 +9012,28 @@
     "location_id": "legacy-location:1287",
     "latitude": 47.3214246,
     "longitude": 5.0423975,
-    "name": "Dijon; Mus\u00e9e des Beaux-Arts",
+    "name": "Dijon; Musée des Beaux-Arts",
     "header": "Dijon, France"
   },
   "legacy-location:1288": {
     "location_id": "legacy-location:1288",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Mus\u00e9e d'Orsay Paris",
+    "name": "Musée d'Orsay Paris",
     "header": "Paris, France"
   },
   "legacy-location:1289": {
     "location_id": "legacy-location:1289",
     "latitude": 48.8557933,
     "longitude": 2.3125934,
-    "name": "Paris, Mus\u00e9e de l'Arm\u00e9e",
+    "name": "Paris, Musée de l'Armée",
     "header": "Paris, France"
   },
   "legacy-location:1290": {
     "location_id": "legacy-location:1290",
     "latitude": 48.8568556,
     "longitude": 2.333782,
-    "name": "Paris, \u00c9cole Nationale Sup\u00e9reure des Beaux-arts",
+    "name": "Paris, École Nationale Supéreure des Beaux-arts",
     "header": "Paris, France"
   },
   "legacy-location:1291": {
@@ -9047,7 +9047,7 @@
     "location_id": "legacy-location:1292",
     "latitude": 48.8568556,
     "longitude": 2.333782,
-    "name": "Beaux-arts de Paris, l'\u00e9cole nationale sup\u00e9rieure",
+    "name": "Beaux-arts de Paris, l'école nationale supérieure",
     "header": "Paris, France"
   },
   "legacy-location:1293": {
@@ -9061,7 +9061,7 @@
     "location_id": "legacy-location:1294",
     "latitude": 47.6158089,
     "longitude": 1.5169188999999998,
-    "name": "Ch\u00e2teau de Chambord",
+    "name": "Château de Chambord",
     "header": "Chambord, France"
   },
   "legacy-location:1295": {
@@ -9076,69 +9076,69 @@
     "latitude": 45.439695,
     "longitude": 4.3871779,
     "name": "Saint Etienne",
-    "header": "Saint-\u00c9tienne, France"
+    "header": "Saint-Étienne, France"
   },
   "legacy-location:1297": {
     "location_id": "legacy-location:1297",
     "latitude": 48.8553072,
     "longitude": 2.3158354,
-    "name": "Paris; mus\u00e9e Rodin",
+    "name": "Paris; musée Rodin",
     "header": "Paris, France"
   },
   "legacy-location:1298": {
     "location_id": "legacy-location:1298",
     "latitude": 48.8747246,
     "longitude": 2.1770031,
-    "name": "Rueil-Malmaison Mus\u00e9e national des ch\u00e2teaux de Malmaison et de Bois-Pr\u00e9au",
+    "name": "Rueil-Malmaison Musée national des châteaux de Malmaison et de Bois-Préau",
     "header": "Rueil-Malmaison, France"
   },
   "legacy-location:1299": {
     "location_id": "legacy-location:1299",
     "latitude": 48.8489749,
     "longitude": 2.3451788,
-    "name": "Coll\u00e8ge de France",
+    "name": "Collège de France",
     "header": "Paris, France"
   },
   "legacy-location:1300": {
     "location_id": "legacy-location:1300",
     "latitude": 48.8489749,
     "longitude": 2.3451788,
-    "name": "Coll\u00e8ge de France Paris",
+    "name": "Collège de France Paris",
     "header": "Paris, France"
   },
   "legacy-location:1301": {
     "location_id": "legacy-location:1301",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "mus\u00e9e d'Orsay, Paris",
+    "name": "musée d'Orsay, Paris",
     "header": "Paris, France"
   },
   "legacy-location:1302": {
     "location_id": "legacy-location:1302",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Paris, mus\u00e9e d'Orsay",
+    "name": "Paris, musée d'Orsay",
     "header": "Paris, France"
   },
   "legacy-location:1303": {
     "location_id": "legacy-location:1303",
     "latitude": 48.8585238,
     "longitude": 2.3193166,
-    "name": "\u00c9glise Sainte Clotilde",
+    "name": "Église Sainte Clotilde",
     "header": "Paris, France"
   },
   "legacy-location:1304": {
     "location_id": "legacy-location:1304",
     "latitude": 47.824021,
     "longitude": 2.845216,
-    "name": "Ch\u00e2tillon-Coligny",
-    "header": "Ch\u00e2tillon-Coligny, France"
+    "name": "Châtillon-Coligny",
+    "header": "Châtillon-Coligny, France"
   },
   "legacy-location:1305": {
     "location_id": "legacy-location:1305",
     "latitude": 48.8048649,
     "longitude": 2.1203554,
-    "name": "Versailles, ch\u00e2teaux de Versailles et de Trianon",
+    "name": "Versailles, châteaux de Versailles et de Trianon",
     "header": "Versailles, France"
   },
   "legacy-location:1306": {
@@ -9152,7 +9152,7 @@
     "location_id": "legacy-location:1307",
     "latitude": 49.1940216,
     "longitude": 2.4851984,
-    "name": "Chantilly; mus\u00e9e Cond\u00e9",
+    "name": "Chantilly; musée Condé",
     "header": "Chantilly, France"
   },
   "legacy-location:1308": {
@@ -9173,15 +9173,15 @@
     "location_id": "legacy-location:1310",
     "latitude": 47.4690286,
     "longitude": -0.5544074999999999,
-    "name": "Angers; mus\u00e9e des beaux-arts",
+    "name": "Angers; musée des beaux-arts",
     "header": "Angers, France"
   },
   "legacy-location:1311": {
     "location_id": "legacy-location:1311",
     "latitude": 46.7797426,
     "longitude": 4.8548468,
-    "name": "Chalons-sur-Sa\u00f4ne place du Port-Villiers",
-    "header": "Chalon-sur-Sa\u00f4ne, France"
+    "name": "Chalons-sur-Saône place du Port-Villiers",
+    "header": "Chalon-sur-Saône, France"
   },
   "legacy-location:1312": {
     "location_id": "legacy-location:1312",
@@ -9194,42 +9194,42 @@
     "location_id": "legacy-location:1313",
     "latitude": 48.863390300000006,
     "longitude": 2.3451211,
-    "name": "\u00c9glise Saint-Eustache Paris",
+    "name": "Église Saint-Eustache Paris",
     "header": "Paris, France"
   },
   "legacy-location:1314": {
     "location_id": "legacy-location:1314",
     "latitude": 48.8544675,
     "longitude": 2.3614508,
-    "name": "\u00c9glise Saint Paul-Saint Louis. Paris",
+    "name": "Église Saint Paul-Saint Louis. Paris",
     "header": "Paris, France"
   },
   "legacy-location:1315": {
     "location_id": "legacy-location:1315",
     "latitude": 48.8772871,
     "longitude": 2.3313627,
-    "name": "\u00c9glise de la Trinit\u00e9, Paris",
+    "name": "Église de la Trinité, Paris",
     "header": "Paris, France"
   },
   "legacy-location:1316": {
     "location_id": "legacy-location:1316",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Paris; mus\u00e9e d'Orsay",
+    "name": "Paris; musée d'Orsay",
     "header": "Paris, France"
   },
   "legacy-location:1317": {
     "location_id": "legacy-location:1317",
     "latitude": 48.861472,
     "longitude": 2.3934725,
-    "name": "P\u00e8re-Lachaise cemetery",
+    "name": "Père-Lachaise cemetery",
     "header": "Paris, France"
   },
   "legacy-location:1318": {
     "location_id": "legacy-location:1318",
     "latitude": 48.856529,
     "longitude": 2.3127059,
-    "name": "Paris, H\u00f4tel des Invalides",
+    "name": "Paris, Hôtel des Invalides",
     "header": "Paris, France"
   },
   "legacy-location:1319": {
@@ -9250,8 +9250,8 @@
     "location_id": "legacy-location:1321",
     "latitude": 46.1992454,
     "longitude": 6.137657400000001,
-    "name": "Mus\u00e9e d'Art Moderne et Contemporain (MAMCO), Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "name": "Musée d'Art Moderne et Contemporain (MAMCO), Geneva, Switzerland",
+    "header": "Genève, Switzerland"
   },
   "legacy-location:1322": {
     "location_id": "legacy-location:1322",
@@ -9264,22 +9264,22 @@
     "location_id": "legacy-location:1323",
     "latitude": 49.5179472,
     "longitude": 3.1547341,
-    "name": "Ch\u00e2teau de Bl\u00e9rancourt, Bl\u00e9rancourt, France",
-    "header": "Bl\u00e9rancourt, France"
+    "name": "Château de Blérancourt, Blérancourt, France",
+    "header": "Blérancourt, France"
   },
   "legacy-location:1324": {
     "location_id": "legacy-location:1324",
     "latitude": 43.5254443,
     "longitude": 5.452670599999999,
-    "name": "Mus\u00e9e Granet, Aix-en-Provence, France",
+    "name": "Musée Granet, Aix-en-Provence, France",
     "header": "Aix-en-Provence, France"
   },
   "legacy-location:1325": {
     "location_id": "legacy-location:1325",
     "latitude": 45.431549100000005,
     "longitude": 4.386889399999999,
-    "name": "Mus\u00e9e d'art et d'industrie de Saint-\u00c9tienne, Saint-\u00c9tienne, France",
-    "header": "Saint-\u00c9tienne, France"
+    "name": "Musée d'art et d'industrie de Saint-Étienne, Saint-Étienne, France",
+    "header": "Saint-Étienne, France"
   },
   "legacy-location:1326": {
     "location_id": "legacy-location:1326",
@@ -9376,7 +9376,7 @@
     "location_id": "legacy-location:1339",
     "latitude": 47.4690286,
     "longitude": -0.5544074999999999,
-    "name": "Mus\u00e9e des Beaux Arts d'Angers",
+    "name": "Musée des Beaux Arts d'Angers",
     "header": "Angers, France"
   },
   "legacy-location:1340": {
@@ -9398,7 +9398,7 @@
     "latitude": 48.1483311,
     "longitude": 11.5699755,
     "name": "Alte Pinakothek (Munich)",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:1343": {
     "location_id": "legacy-location:1343",
@@ -9411,7 +9411,7 @@
     "location_id": "legacy-location:1344",
     "latitude": 48.875553,
     "longitude": 2.310422,
-    "name": "Mus\u00e9e Jacquemart-Andr\u00e9 (Paris)",
+    "name": "Musée Jacquemart-André (Paris)",
     "header": "Paris, France"
   },
   "legacy-location:1345": {
@@ -9425,7 +9425,7 @@
     "location_id": "legacy-location:1346",
     "latitude": 48.8577236,
     "longitude": 2.3365638,
-    "name": "Acad\u00e9mie des Beaux-Arts (Paris)",
+    "name": "Académie des Beaux-Arts (Paris)",
     "header": "Paris, France"
   },
   "legacy-location:1347": {
@@ -9474,15 +9474,15 @@
     "location_id": "legacy-location:1353",
     "latitude": 43.3033704,
     "longitude": 5.3927803,
-    "name": "Mus\u00e9e Grobet-Labadi\u00e9 (Marseilles)",
+    "name": "Musée Grobet-Labadié (Marseilles)",
     "header": "Marseille, France"
   },
   "legacy-location:1354": {
     "location_id": "legacy-location:1354",
     "latitude": 50.9375087,
     "longitude": 6.9582751,
-    "name": "Wallraf\u2013Richartz Museum (Cologne)",
-    "header": "K\u00f6ln, Germany"
+    "name": "Wallraf–Richartz Museum (Cologne)",
+    "header": "Köln, Germany"
   },
   "legacy-location:1355": {
     "location_id": "legacy-location:1355",
@@ -9531,7 +9531,7 @@
     "latitude": 46.202071,
     "longitude": 6.14652,
     "name": "Musee Barbier-Mueller, Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "header": "Genève, Switzerland"
   },
   "legacy-location:1362": {
     "location_id": "legacy-location:1362",
@@ -9545,7 +9545,7 @@
     "latitude": 55.969549,
     "longitude": 12.542784,
     "name": "Louisiana Museum of Modern Art, Humlebaek, Denmark",
-    "header": "Humleb\u00e6k, Denmark"
+    "header": "Humlebæk, Denmark"
   },
   "legacy-location:1364": {
     "location_id": "legacy-location:1364",
@@ -9572,7 +9572,7 @@
     "location_id": "legacy-location:1367",
     "latitude": 48.8603259,
     "longitude": 2.3524515,
-    "name": "Mus\u00e9e National d'Art Moderne, Paris, France",
+    "name": "Musée National d'Art Moderne, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:1368": {
@@ -9600,7 +9600,7 @@
     "location_id": "legacy-location:1371",
     "latitude": 41.6546755,
     "longitude": -0.8783299,
-    "name": "Museo Cam\u00f3n Aznar, Zaragoza",
+    "name": "Museo Camón Aznar, Zaragoza",
     "header": "Zaragoza, Spain"
   },
   "legacy-location:1372": {
@@ -9642,7 +9642,7 @@
     "location_id": "legacy-location:1377",
     "latitude": 40.1887402,
     "longitude": -3.6791851,
-    "name": "Church of Nuestra Se\u00f1ora de la Asunci\u00f3n, Valdemoro",
+    "name": "Church of Nuestra Señora de la Asunción, Valdemoro",
     "header": "Valdemoro, Spain"
   },
   "legacy-location:1378": {
@@ -9684,14 +9684,14 @@
     "location_id": "legacy-location:1383",
     "latitude": 47.2400411,
     "longitude": 6.0229985,
-    "name": "Mus\u00e9e des Beaux-Arts et d'Arch\u00e9ologie de Besan\u00e7on, Besancon",
-    "header": "Besan\u00e7on, France"
+    "name": "Musée des Beaux-Arts et d'Archéologie de Besançon, Besancon",
+    "header": "Besançon, France"
   },
   "legacy-location:1384": {
     "location_id": "legacy-location:1384",
     "latitude": 44.2035656,
     "longitude": 0.6160511,
-    "name": "Mus\u00e9e des Beaux-Arts d'Agen, Agen",
+    "name": "Musée des Beaux-Arts d'Agen, Agen",
     "header": "Agen, France"
   },
   "legacy-location:1385": {
@@ -9719,29 +9719,29 @@
     "location_id": "legacy-location:1388",
     "latitude": 39.4790039,
     "longitude": -0.3711751,
-    "name": "Museu de Belles Arts de Val\u00e8ncia",
-    "header": "Val\u00e8ncia, Spain"
+    "name": "Museu de Belles Arts de València",
+    "header": "València, Spain"
   },
   "legacy-location:1389": {
     "location_id": "legacy-location:1389",
     "latitude": 40.424005,
     "longitude": -3.6992456,
-    "name": "Escuelas P\u00edas de San Ant\u00f3n, Madrid, Spain",
+    "name": "Escuelas Pías de San Antón, Madrid, Spain",
     "header": "Madrid, Spain"
   },
   "legacy-location:1390": {
     "location_id": "legacy-location:1390",
     "latitude": 40.4374843,
     "longitude": -3.7154385,
-    "name": "Mus\u00e9e Calasancio, Madrid",
+    "name": "Musée Calasancio, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:1391": {
     "location_id": "legacy-location:1391",
     "latitude": 19.6370229,
     "longitude": -99.2363888,
-    "name": "Monastery of Santa Mar\u00eda de Guadalupe",
-    "header": "Cuautitl\u00e1n Izcalli, Mexico"
+    "name": "Monastery of Santa María de Guadalupe",
+    "header": "Cuautitlán Izcalli, Mexico"
   },
   "legacy-location:1392": {
     "location_id": "legacy-location:1392",
@@ -9804,7 +9804,7 @@
     "latitude": 41.7330564,
     "longitude": -0.8124380999999999,
     "name": "Charterhouse of Aula Dei",
-    "header": "Pe\u00f1aflor de G\u00e1llego, Spain"
+    "header": "Peñaflor de Gállego, Spain"
   },
   "legacy-location:1401": {
     "location_id": "legacy-location:1401",
@@ -9859,7 +9859,7 @@
     "location_id": "legacy-location:1408",
     "latitude": 48.581041,
     "longitude": 7.7524972,
-    "name": "Mus\u00e9e des Beaux-Arts de Strasbourg",
+    "name": "Musée des Beaux-Arts de Strasbourg",
     "header": "Strasbourg, France"
   },
   "legacy-location:1409": {
@@ -9950,7 +9950,7 @@
     "location_id": "legacy-location:1421",
     "latitude": 41.651154,
     "longitude": -4.7312067,
-    "name": "Royal Monastery of San Joaqu\u00edn and Santa Ana, Valladolid",
+    "name": "Royal Monastery of San Joaquín and Santa Ana, Valladolid",
     "header": "Valladolid, Spain"
   },
   "legacy-location:1422": {
@@ -9971,14 +9971,14 @@
     "location_id": "legacy-location:1424",
     "latitude": 44.2035656,
     "longitude": 0.6160511,
-    "name": "Mus\u00e9e des Beaux-Arts d'Agen, Agen, France",
+    "name": "Musée des Beaux-Arts d'Agen, Agen, France",
     "header": "Agen, France"
   },
   "legacy-location:1425": {
     "location_id": "legacy-location:1425",
     "latitude": 43.4920757,
     "longitude": -1.4721566,
-    "name": "Mus\u00e9e Bonnat, Bayonne",
+    "name": "Musée Bonnat, Bayonne",
     "header": "Bayonne, France"
   },
   "legacy-location:1426": {
@@ -10000,20 +10000,20 @@
     "latitude": 39.4752858,
     "longitude": -0.3754667,
     "name": "Valencia Cathedral",
-    "header": "Val\u00e8ncia, Spain"
+    "header": "València, Spain"
   },
   "legacy-location:1429": {
     "location_id": "legacy-location:1429",
     "latitude": 39.4752858,
     "longitude": -0.3754667,
     "name": "Valencia Cathedral, Valencia, Spain",
-    "header": "Val\u00e8ncia, Spain"
+    "header": "València, Spain"
   },
   "legacy-location:1430": {
     "location_id": "legacy-location:1430",
     "latitude": 47.5112557,
     "longitude": 8.7316548,
-    "name": "Am R\u00f6merholz, Winterthur",
+    "name": "Am Römerholz, Winterthur",
     "header": "Winterthur, Switzerland"
   },
   "legacy-location:1431": {
@@ -10048,15 +10048,15 @@
     "location_id": "legacy-location:1435",
     "latitude": 40.424005,
     "longitude": -3.6992456,
-    "name": "Escuelas P\u00edas de San Ant\u00f3n, Madrid",
+    "name": "Escuelas Pías de San Antón, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:1436": {
     "location_id": "legacy-location:1436",
     "latitude": 36.5333026,
     "longitude": -6.2953692,
-    "name": "Oratorio Santa Cueva, C\u00e1diz",
-    "header": "C\u00e1diz, Spain"
+    "name": "Oratorio Santa Cueva, Cádiz",
+    "header": "Cádiz, Spain"
   },
   "legacy-location:1437": {
     "location_id": "legacy-location:1437",
@@ -10104,7 +10104,7 @@
     "location_id": "legacy-location:1443",
     "latitude": 50.6304812,
     "longitude": 3.0627928,
-    "name": "Mus\u00e9e des Beaux-Arts, Lille",
+    "name": "Musée des Beaux-Arts, Lille",
     "header": "Lille, France"
   },
   "legacy-location:1444": {
@@ -10146,7 +10146,7 @@
     "location_id": "legacy-location:1449",
     "latitude": 51.3166904,
     "longitude": 9.4046343,
-    "name": "Schloss Wilhelmsh\u00f6he, Kassel, Germany",
+    "name": "Schloss Wilhelmshöhe, Kassel, Germany",
     "header": "Kassel, Germany"
   },
   "legacy-location:1450": {
@@ -10413,28 +10413,28 @@
     "latitude": 19.3469017,
     "longitude": -99.0996649,
     "name": "Maria Felix Collection, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1488": {
     "location_id": "legacy-location:1488",
     "latitude": 19.4455515,
     "longitude": -99.2096312,
-    "name": "Banco de M\u00e9xico Collection, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "name": "Banco de México Collection, Mexico City, Mexico",
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1489": {
     "location_id": "legacy-location:1489",
     "latitude": 19.3551806,
     "longitude": -99.1624636,
     "name": "Frida Kahlo Museum, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1490": {
     "location_id": "legacy-location:1490",
     "latitude": 19.4274497,
     "longitude": -99.2117054,
-    "name": "Balbina Azc\u00e1rraga Collection, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "name": "Balbina Azcárraga Collection, Mexico City, Mexico",
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1491": {
     "location_id": "legacy-location:1491",
@@ -10483,7 +10483,7 @@
     "latitude": 19.4344609,
     "longitude": -99.1306827,
     "name": "Samuel Fastlicht Collection, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:1498": {
     "location_id": "legacy-location:1498",
@@ -10587,8 +10587,8 @@
     "location_id": "legacy-location:1512",
     "latitude": 47.3853061,
     "longitude": 8.5535068,
-    "name": "Thomas Ammann Fine Art, Z\u00fcrich, Switzerland",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Thomas Ammann Fine Art, Zürich, Switzerland",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:1513": {
     "location_id": "legacy-location:1513",
@@ -10615,7 +10615,7 @@
     "location_id": "legacy-location:1516",
     "latitude": 46.9866083,
     "longitude": 3.1548825,
-    "name": "Mus\u00e9e de la Fa\u00efence et des Beaux-Arts, Nevers, France",
+    "name": "Musée de la Faïence et des Beaux-Arts, Nevers, France",
     "header": "Nevers, France"
   },
   "legacy-location:1517": {
@@ -10629,8 +10629,8 @@
     "location_id": "legacy-location:1518",
     "latitude": 51.2277503,
     "longitude": 6.806883099999999,
-    "name": "Konrad Fischer Galerie, D\u00fcsseldorf, Germany",
-    "header": "D\u00fcsseldorf, Germany"
+    "name": "Konrad Fischer Galerie, Düsseldorf, Germany",
+    "header": "Düsseldorf, Germany"
   },
   "legacy-location:1519": {
     "location_id": "legacy-location:1519",
@@ -10671,14 +10671,14 @@
     "location_id": "legacy-location:1524",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "St\u00e4delsches Kunstinstitut",
+    "name": "Städelsches Kunstinstitut",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:1525": {
     "location_id": "legacy-location:1525",
     "latitude": 52.5067888,
     "longitude": 13.3549891,
-    "name": "Stiftung Preu\u00dfischer Kulturbesitz",
+    "name": "Stiftung Preußischer Kulturbesitz",
     "header": "Berlin, Germany"
   },
   "legacy-location:1526": {
@@ -10707,14 +10707,14 @@
     "latitude": 48.139972,
     "longitude": 11.575858,
     "name": "Kunsthalle",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:1530": {
     "location_id": "legacy-location:1530",
     "latitude": 47.9479298,
     "longitude": 11.1032858,
     "name": "Diessen",
-    "header": "Die\u00dfen am Ammersee, Germany"
+    "header": "Dießen am Ammersee, Germany"
   },
   "legacy-location:1531": {
     "location_id": "legacy-location:1531",
@@ -10735,7 +10735,7 @@
     "latitude": 41.9021667,
     "longitude": 12.4539367,
     "name": "St. Peter's Basilica, Vatican",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:1534": {
     "location_id": "legacy-location:1534",
@@ -10749,14 +10749,14 @@
     "latitude": 41.9021667,
     "longitude": 12.4539367,
     "name": "St. Peter's Basilica, Vatican City",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:1536": {
     "location_id": "legacy-location:1536",
     "latitude": 48.1463019,
     "longitude": 11.5656464,
     "name": "Glyptothek, Munich",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:1537": {
     "location_id": "legacy-location:1537",
@@ -10791,13 +10791,13 @@
     "latitude": 55.6888127,
     "longitude": 12.5783303,
     "name": "Statens Museum for Kunst, Copenhagen",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:1542": {
     "location_id": "legacy-location:1542",
     "latitude": 44.835559200000006,
     "longitude": -0.5749556,
-    "name": "Mus\u00e9e d'Aquitaine, Bordeaux",
+    "name": "Musée d'Aquitaine, Bordeaux",
     "header": "Bordeaux, France"
   },
   "legacy-location:1543": {
@@ -10825,7 +10825,7 @@
     "location_id": "legacy-location:1546",
     "latitude": 41.8959072,
     "longitude": 12.4793644,
-    "name": "Church of the Ges\u00f9, Rome",
+    "name": "Church of the Gesù, Rome",
     "header": "Roma, Italy"
   },
   "legacy-location:1547": {
@@ -10867,7 +10867,7 @@
     "location_id": "legacy-location:1552",
     "latitude": 48.8032235,
     "longitude": 2.1216899,
-    "name": "Mus\u00e9e National de Versailles, Versailles",
+    "name": "Musée National de Versailles, Versailles",
     "header": "Versailles, France"
   },
   "legacy-location:1553": {
@@ -11162,7 +11162,7 @@
     "latitude": 41.9022225,
     "longitude": 12.4567283,
     "name": "St. Peter's Square, Vatican City",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:1595": {
     "location_id": "legacy-location:1595",
@@ -11322,7 +11322,7 @@
     "location_id": "legacy-location:1617",
     "latitude": 44.0626144,
     "longitude": 12.5669794,
-    "name": "Museo della citt\u00e0 di Rimini, Rimini, Italy",
+    "name": "Museo della città di Rimini, Rimini, Italy",
     "header": "Rimini, Italy"
   },
   "legacy-location:1618": {
@@ -11336,8 +11336,8 @@
     "location_id": "legacy-location:1619",
     "latitude": 47.2400411,
     "longitude": 6.0229985,
-    "name": "Mus\u00e9e des Beaux-Arts et d'arch\u00e9ologie de Besan\u00e7on, Besan\u00e7on, France",
-    "header": "Besan\u00e7on, France"
+    "name": "Musée des Beaux-Arts et d'archéologie de Besançon, Besançon, France",
+    "header": "Besançon, France"
   },
   "legacy-location:1620": {
     "location_id": "legacy-location:1620",
@@ -11350,8 +11350,8 @@
     "location_id": "legacy-location:1621",
     "latitude": 52.4090067,
     "longitude": 16.9296664,
-    "name": "Oil on canvas, National Museum of Pozna\u0144",
-    "header": "Pozna\u0144, Poland"
+    "name": "Oil on canvas, National Museum of Poznań",
+    "header": "Poznań, Poland"
   },
   "legacy-location:1622": {
     "location_id": "legacy-location:1622",
@@ -11434,7 +11434,7 @@
     "location_id": "legacy-location:1633",
     "latitude": -23.561414,
     "longitude": -46.6558819,
-    "name": "S\u00e3o Paulo Museum of Art, S\u00e3o Paulo, Brazil",
+    "name": "São Paulo Museum of Art, São Paulo, Brazil",
     "header": "Brazil"
   },
   "legacy-location:1634": {
@@ -11456,7 +11456,7 @@
     "latitude": 46.1977309,
     "longitude": 6.1508991,
     "name": "Petit Palais, Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "header": "Genève, Switzerland"
   },
   "legacy-location:1637": {
     "location_id": "legacy-location:1637",
@@ -11532,7 +11532,7 @@
     "location_id": "legacy-location:1647",
     "latitude": 48.8570669,
     "longitude": 2.3628579,
-    "name": "Mus\u00e9e de la Ville de Paris, Mus\u00e9e Carnavalet, Paris",
+    "name": "Musée de la Ville de Paris, Musée Carnavalet, Paris",
     "header": "Paris, France"
   },
   "legacy-location:1648": {
@@ -11602,8 +11602,8 @@
     "location_id": "legacy-location:1657",
     "latitude": 44.221484,
     "longitude": 12.0363786,
-    "name": "Pinacoteca Civica di Forl\u00ec (Forl\u00ec)",
-    "header": "Forl\u00ec, Italy"
+    "name": "Pinacoteca Civica di Forlì (Forlì)",
+    "header": "Forlì, Italy"
   },
   "legacy-location:1658": {
     "location_id": "legacy-location:1658",
@@ -11701,7 +11701,7 @@
     "latitude": 41.9057336,
     "longitude": 12.4523066,
     "name": "Pinacoteca Vaticana, Vatican",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:1672": {
     "location_id": "legacy-location:1672",
@@ -11735,7 +11735,7 @@
     "location_id": "legacy-location:1676",
     "latitude": 35.8965707,
     "longitude": 14.5114074,
-    "name": "MU\u017bA (Valletta)",
+    "name": "MUŻA (Valletta)",
     "header": "Valletta, Malta"
   },
   "legacy-location:1677": {
@@ -11812,14 +11812,14 @@
     "location_id": "legacy-location:1687",
     "latitude": 47.362292,
     "longitude": 8.555193,
-    "name": "Swiss Institute for Art Research, Z\u00fcrich, Switzerland",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Swiss Institute for Art Research, Zürich, Switzerland",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:1688": {
     "location_id": "legacy-location:1688",
     "latitude": 48.2062609,
     "longitude": 16.3668953,
-    "name": "Austrian National Library (\u00d6NB), Vienna, Austria",
+    "name": "Austrian National Library (ÖNB), Vienna, Austria",
     "header": "Wien, Austria"
   },
   "legacy-location:1689": {
@@ -11840,42 +11840,42 @@
     "location_id": "legacy-location:1691",
     "latitude": 47.105062,
     "longitude": 6.147640399999999,
-    "name": "Mus\u00e9e Courbet, Ornans, France",
+    "name": "Musée Courbet, Ornans, France",
     "header": "Ors, France"
   },
   "legacy-location:1692": {
     "location_id": "legacy-location:1692",
     "latitude": 46.812205,
     "longitude": -71.207741,
-    "name": "Mus\u00e9e des Ursulines de Qu\u00e9bec, Quebec City, Canada",
-    "header": "Qu\u00e9bec, Canada"
+    "name": "Musée des Ursulines de Québec, Quebec City, Canada",
+    "header": "Québec, Canada"
   },
   "legacy-location:1693": {
     "location_id": "legacy-location:1693",
     "latitude": 46.9915578,
     "longitude": 6.935375700000001,
     "name": "Musee d'Art et d'Histoire, Neuchatel, Switzerland",
-    "header": "Neuch\u00e2tel, Switzerland"
+    "header": "Neuchâtel, Switzerland"
   },
   "legacy-location:1694": {
     "location_id": "legacy-location:1694",
     "latitude": 49.4222222,
     "longitude": 0.2305556,
-    "name": "Mus\u00e9e Eug\u00e8ne Boudin, Honfleur, France",
+    "name": "Musée Eugène Boudin, Honfleur, France",
     "header": "Honfleur, France"
   },
   "legacy-location:1695": {
     "location_id": "legacy-location:1695",
     "latitude": 46.4614899,
     "longitude": 6.8452851,
-    "name": "Mus\u00e9e Jenisch, Vevey, Switzerland",
+    "name": "Musée Jenisch, Vevey, Switzerland",
     "header": "Vevey, Switzerland"
   },
   "legacy-location:1696": {
     "location_id": "legacy-location:1696",
     "latitude": 46.676049,
     "longitude": 5.553414200000001,
-    "name": "Mus\u00e9e des Beaux-Arts de Lons-le-Saunier, Lons-le-Saunier, France",
+    "name": "Musée des Beaux-Arts de Lons-le-Saunier, Lons-le-Saunier, France",
     "header": "Lons-le-Saunier, France"
   },
   "legacy-location:1697": {
@@ -12043,15 +12043,15 @@
     "location_id": "legacy-location:1720",
     "latitude": 48.8598775,
     "longitude": 2.362285,
-    "name": "Mus\u00e9e Picasso, Paris",
+    "name": "Musée Picasso, Paris",
     "header": "Paris, France"
   },
   "legacy-location:1721": {
     "location_id": "legacy-location:1721",
     "latitude": 47.2400411,
     "longitude": 6.0229985,
-    "name": "Mus\u00e9e de Besan\u00e7on, Besan\u00e7on",
-    "header": "Besan\u00e7on, France"
+    "name": "Musée de Besançon, Besançon",
+    "header": "Besançon, France"
   },
   "legacy-location:1722": {
     "location_id": "legacy-location:1722",
@@ -12072,14 +12072,14 @@
     "latitude": 50.1060926,
     "longitude": 3.5410683,
     "name": "Matisse Museum (Le Cateau), Le Cateau-Cambresis, France",
-    "header": "Le Cateau-Cambr\u00e9sis, France"
+    "header": "Le Cateau-Cambrésis, France"
   },
   "legacy-location:1725": {
     "location_id": "legacy-location:1725",
     "latitude": 50.1060926,
     "longitude": 3.5410683,
-    "name": "Matisse Museum (Le Cateau), Le Cateau-Cambr\u00e9sis",
-    "header": "Le Cateau-Cambr\u00e9sis, France"
+    "name": "Matisse Museum (Le Cateau), Le Cateau-Cambrésis",
+    "header": "Le Cateau-Cambrésis, France"
   },
   "legacy-location:1726": {
     "location_id": "legacy-location:1726",
@@ -12093,7 +12093,7 @@
     "latitude": 48.1471559,
     "longitude": 11.5723021,
     "name": "Pinakothek der Moderne, Munich",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:1728": {
     "location_id": "legacy-location:1728",
@@ -12127,7 +12127,7 @@
     "location_id": "legacy-location:1732",
     "latitude": 43.7193629,
     "longitude": 7.2762108,
-    "name": "Mus\u00e9e Matisse, Nice, France",
+    "name": "Musée Matisse, Nice, France",
     "header": "Nice, France"
   },
   "legacy-location:1733": {
@@ -12169,14 +12169,14 @@
     "location_id": "legacy-location:1738",
     "latitude": 50.1060926,
     "longitude": 3.5410683,
-    "name": "Mus\u00e9e Matisse, Le Cateau-Cambr\u00e9sis",
-    "header": "Le Cateau-Cambr\u00e9sis, France"
+    "name": "Musée Matisse, Le Cateau-Cambrésis",
+    "header": "Le Cateau-Cambrésis, France"
   },
   "legacy-location:1739": {
     "location_id": "legacy-location:1739",
     "latitude": 47.1005593,
     "longitude": 6.8295799,
-    "name": "Mus\u00e9e des Beaux-Arts de La Chaux-de-Fonds, La Chaux-de-Fonds, Switzerland",
+    "name": "Musée des Beaux-Arts de La Chaux-de-Fonds, La Chaux-de-Fonds, Switzerland",
     "header": "La Chaux-de-Fonds, Switzerland"
   },
   "legacy-location:1740": {
@@ -12197,7 +12197,7 @@
     "location_id": "legacy-location:1742",
     "latitude": 51.2525485,
     "longitude": 6.6981731,
-    "name": "Alex V\u00f6mel Gallery, D\u00fcsseldorf, Germany",
+    "name": "Alex Vömel Gallery, Düsseldorf, Germany",
     "header": "Meerbusch, Germany"
   },
   "legacy-location:1743": {
@@ -12246,22 +12246,22 @@
     "location_id": "legacy-location:1749",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie, Berlin, Germany, Staatliche Museen zu Berlin, Berlin, Germany",
+    "name": "Gemäldegalerie, Berlin, Germany, Staatliche Museen zu Berlin, Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:1750": {
     "location_id": "legacy-location:1750",
     "latitude": 50.357631,
     "longitude": 3.530721,
-    "name": "Mus\u00e9e des Beaux-Arts de Valenciennes, Valenciennes, France",
+    "name": "Musée des Beaux-Arts de Valenciennes, Valenciennes, France",
     "header": "Valenciennes, France"
   },
   "legacy-location:1751": {
     "location_id": "legacy-location:1751",
     "latitude": 49.4192921,
     "longitude": 2.8311798,
-    "name": "Ch\u00e2teau de Compi\u00e8gne, Compi\u00e8gne, France",
-    "header": "Compi\u00e8gne, France"
+    "name": "Château de Compiègne, Compiègne, France",
+    "header": "Compiègne, France"
   },
   "legacy-location:1752": {
     "location_id": "legacy-location:1752",
@@ -12288,7 +12288,7 @@
     "location_id": "legacy-location:1755",
     "latitude": 50.1033282,
     "longitude": 8.6738243,
-    "name": "St\u00e4delsches Kunstinstitut, Frankfurt am Main",
+    "name": "Städelsches Kunstinstitut, Frankfurt am Main",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:1756": {
@@ -12498,7 +12498,7 @@
     "location_id": "legacy-location:1785",
     "latitude": 64.54007539999999,
     "longitude": 40.518008,
-    "name": "Art \u0421ulture of Russian North Museum, Arkhangelsk, Russia",
+    "name": "Art Сulture of Russian North Museum, Arkhangelsk, Russia",
     "header": "Arkhangel'sk, Russia"
   },
   "legacy-location:1786": {
@@ -12513,7 +12513,7 @@
     "latitude": 41.3027455,
     "longitude": 69.2777892,
     "name": "Museum of Arts of Uzbekistan, Tashkent, Uzbekistan",
-    "header": "\u0422\u043eshkent, Uzbekistan"
+    "header": "Тоshkent, Uzbekistan"
   },
   "legacy-location:1788": {
     "location_id": "legacy-location:1788",
@@ -12576,7 +12576,7 @@
     "latitude": 39.9318121,
     "longitude": 32.801824800000006,
     "name": "Presidential Palace, Ankara, Turkey",
-    "header": "T\u00fcrkiye"
+    "header": "Türkiye"
   },
   "legacy-location:1797": {
     "location_id": "legacy-location:1797",
@@ -12708,8 +12708,8 @@
     "location_id": "legacy-location:1815",
     "latitude": 53.0111911,
     "longitude": 18.6085472,
-    "name": "Toru\u0144 Muzeum, Torun, Poland",
-    "header": "Toru\u0144, Poland"
+    "name": "Toruń Muzeum, Torun, Poland",
+    "header": "Toruń, Poland"
   },
   "legacy-location:1816": {
     "location_id": "legacy-location:1816",
@@ -12750,14 +12750,14 @@
     "location_id": "legacy-location:1821",
     "latitude": 48.8708001,
     "longitude": 2.166848,
-    "name": "Ch\u00e2teau de Malmaison, Rueil-Malmaison, France",
+    "name": "Château de Malmaison, Rueil-Malmaison, France",
     "header": "Rueil-Malmaison, France"
   },
   "legacy-location:1822": {
     "location_id": "legacy-location:1822",
     "latitude": 49.6373893,
     "longitude": -1.6228758,
-    "name": "Mus\u00e9e Thomas-Henry, Cherbourg, France",
+    "name": "Musée Thomas-Henry, Cherbourg, France",
     "header": "Cherbourg-en-Cotentin, France"
   },
   "legacy-location:1823": {
@@ -12771,7 +12771,7 @@
     "location_id": "legacy-location:1824",
     "latitude": 43.3046188,
     "longitude": 5.393891099999999,
-    "name": "Mus\u00e9e des beaux-arts de Marseille, Marseille, France",
+    "name": "Musée des beaux-arts de Marseille, Marseille, France",
     "header": "Marseille, France"
   },
   "legacy-location:1825": {
@@ -12862,8 +12862,8 @@
     "location_id": "legacy-location:1837",
     "latitude": 43.344233,
     "longitude": 3.215795,
-    "name": "B\u00e9ziers",
-    "header": "B\u00e9ziers, France"
+    "name": "Béziers",
+    "header": "Béziers, France"
   },
   "legacy-location:1838": {
     "location_id": "legacy-location:1838",
@@ -12925,15 +12925,15 @@
     "location_id": "legacy-location:1846",
     "latitude": 43.123866,
     "longitude": 2.094659,
-    "name": "Belv\u00e8ze-du-Raz\u00e8s",
-    "header": "Belv\u00e8ze-du-Raz\u00e8s, France"
+    "name": "Belvèze-du-Razès",
+    "header": "Belvèze-du-Razès, France"
   },
   "legacy-location:1847": {
     "location_id": "legacy-location:1847",
     "latitude": 48.9570032,
     "longitude": 2.3208147,
-    "name": "\u00c9pinay-sur-Seine",
-    "header": "\u00c9pinay-sur-Seine, France"
+    "name": "Épinay-sur-Seine",
+    "header": "Épinay-sur-Seine, France"
   },
   "legacy-location:1848": {
     "location_id": "legacy-location:1848",
@@ -12953,21 +12953,21 @@
     "location_id": "legacy-location:1850",
     "latitude": 43.4079391,
     "longitude": 3.7007529,
-    "name": "S\u00e8te",
-    "header": "S\u00e8te, France"
+    "name": "Sète",
+    "header": "Sète, France"
   },
   "legacy-location:1851": {
     "location_id": "legacy-location:1851",
     "latitude": 43.3495722,
     "longitude": 3.2145314,
-    "name": "B\u00e9ziers' Cimeti\u00e8re Vieux",
-    "header": "B\u00e9ziers, France"
+    "name": "Béziers' Cimetière Vieux",
+    "header": "Béziers, France"
   },
   "legacy-location:1852": {
     "location_id": "legacy-location:1852",
     "latitude": 43.2947834,
     "longitude": -0.3755744,
-    "name": "Ch\u00e2teau de Pau, Pau, France",
+    "name": "Château de Pau, Pau, France",
     "header": "Pau, France"
   },
   "legacy-location:1853": {
@@ -12981,28 +12981,28 @@
     "location_id": "legacy-location:1854",
     "latitude": 50.6274431,
     "longitude": 5.5775842,
-    "name": "Mus\u00e9e des Beaux-Arts de Li\u00e8ge (BAL), Li\u00e8ge, Belgium",
-    "header": "Li\u00e8ge, Belgium"
+    "name": "Musée des Beaux-Arts de Liège (BAL), Liège, Belgium",
+    "header": "Liège, Belgium"
   },
   "legacy-location:1855": {
     "location_id": "legacy-location:1855",
     "latitude": 48.8557933,
     "longitude": 2.3125934,
-    "name": "Mus\u00e9e de l'Arm\u00e9e, Paris, France",
+    "name": "Musée de l'Armée, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:1856": {
     "location_id": "legacy-location:1856",
     "latitude": 46.9450248,
     "longitude": 4.299121599999999,
-    "name": "Cath\u00e9drale Saint-Lazare d'Autun, Autun, France",
+    "name": "Cathédrale Saint-Lazare d'Autun, Autun, France",
     "header": "Autun, France"
   },
   "legacy-location:1857": {
     "location_id": "legacy-location:1857",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Louvre, Paris, France, Mus\u00e9e d'Orsay, Paris, France",
+    "name": "Louvre, Paris, France, Musée d'Orsay, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:1858": {
@@ -13030,14 +13030,14 @@
     "location_id": "legacy-location:1861",
     "latitude": 48.8126067,
     "longitude": 2.4224129,
-    "name": "Mus\u00e9e Fragonard d'Alfort, Paris, France",
+    "name": "Musée Fragonard d'Alfort, Paris, France",
     "header": "Maisons-Alfort, France"
   },
   "legacy-location:1862": {
     "location_id": "legacy-location:1862",
     "latitude": 43.3033704,
     "longitude": 5.3927803,
-    "name": "Mus\u00e9e Grobet-Labadi\u00e9, Marseille, France",
+    "name": "Musée Grobet-Labadié, Marseille, France",
     "header": "Marseille, France"
   },
   "legacy-location:1863": {
@@ -13072,29 +13072,29 @@
     "location_id": "legacy-location:1867",
     "latitude": 59.939831700000006,
     "longitude": 30.3145597,
-    "name": "Hermitage Museum, Saint Petersburg, Russia, Mus\u00e9e Cond\u00e9, Chantilly, France",
+    "name": "Hermitage Museum, Saint Petersburg, Russia, Musée Condé, Chantilly, France",
     "header": "Sankt-Peterburg, Russia"
   },
   "legacy-location:1868": {
     "location_id": "legacy-location:1868",
     "latitude": 48.2998157,
     "longitude": 4.0814258,
-    "name": "Mus\u00e9e d'art moderne de Troyes",
+    "name": "Musée d'art moderne de Troyes",
     "header": "Troyes, France"
   },
   "legacy-location:1869": {
     "location_id": "legacy-location:1869",
     "latitude": 48.8643421,
     "longitude": 2.2978208,
-    "name": "Mus\u00e9e d'Art Moderne de Paris",
+    "name": "Musée d'Art Moderne de Paris",
     "header": "Paris, France"
   },
   "legacy-location:1870": {
     "location_id": "legacy-location:1870",
     "latitude": 50.9389852,
     "longitude": 6.954330000000001,
-    "name": "K\u00f6ln St\u00e4dtische Museen im \u00dcberblick",
-    "header": "K\u00f6ln, Germany"
+    "name": "Köln Städtische Museen im Überblick",
+    "header": "Köln, Germany"
   },
   "legacy-location:1871": {
     "location_id": "legacy-location:1871",
@@ -13128,7 +13128,7 @@
     "location_id": "legacy-location:1875",
     "latitude": 48.860642,
     "longitude": 2.352245,
-    "name": "Mus\u00e9e National d'Art Moderne, Centre Georges Pompidou",
+    "name": "Musée National d'Art Moderne, Centre Georges Pompidou",
     "header": "Paris, France"
   },
   "legacy-location:1876": {
@@ -13142,14 +13142,14 @@
     "location_id": "legacy-location:1877",
     "latitude": 45.4985219,
     "longitude": -73.5794001,
-    "name": "Mus\u00e9e des beaux-arts de Montr\u00e9al",
-    "header": "Montr\u00e9al, Canada"
+    "name": "Musée des beaux-arts de Montréal",
+    "header": "Montréal, Canada"
   },
   "legacy-location:1878": {
     "location_id": "legacy-location:1878",
     "latitude": 47.2195345,
     "longitude": -1.5474903,
-    "name": "Mus\u00e9e des Beaux-Arts de Nantes",
+    "name": "Musée des Beaux-Arts de Nantes",
     "header": "Nantes, France"
   },
   "legacy-location:1879": {
@@ -13171,14 +13171,14 @@
     "latitude": 55.6888127,
     "longitude": 12.5783303,
     "name": "Statens Museum for Kunst",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:1882": {
     "location_id": "legacy-location:1882",
     "latitude": 47.374387,
     "longitude": 8.5354484,
-    "name": "Daros Collection, Z\u00fcrich, Switzerland",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Daros Collection, Zürich, Switzerland",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:1883": {
     "location_id": "legacy-location:1883",
@@ -13198,7 +13198,7 @@
     "location_id": "legacy-location:1885",
     "latitude": 40.7502223,
     "longitude": -74.0048159,
-    "name": "Tony\u00a0Shafrazi Gallery, New York City, NY, US",
+    "name": "Tony Shafrazi Gallery, New York City, NY, US",
     "header": "New York, United States"
   },
   "legacy-location:1886": {
@@ -13212,14 +13212,14 @@
     "location_id": "legacy-location:1887",
     "latitude": 41.3686304,
     "longitude": 2.1598509,
-    "name": "Joan Mir\u00f3 Foundation, Barcelona, Spain",
+    "name": "Joan Miró Foundation, Barcelona, Spain",
     "header": "Barcelona, Spain"
   },
   "legacy-location:1888": {
     "location_id": "legacy-location:1888",
     "latitude": 40.4079123,
     "longitude": -3.6945569,
-    "name": "Museo Nacional Centro de Arte Reina Sof\u00eda (MNCARS), Madrid, Spain",
+    "name": "Museo Nacional Centro de Arte Reina Sofía (MNCARS), Madrid, Spain",
     "header": "Madrid, Spain"
   },
   "legacy-location:1889": {
@@ -13233,15 +13233,15 @@
     "location_id": "legacy-location:1890",
     "latitude": 39.4790039,
     "longitude": -0.3711751,
-    "name": "Museu de Belles Arts de Val\u00e8ncia, Valencia, Spain",
-    "header": "Val\u00e8ncia, Spain"
+    "name": "Museu de Belles Arts de València, Valencia, Spain",
+    "header": "València, Spain"
   },
   "legacy-location:1891": {
     "location_id": "legacy-location:1891",
     "latitude": 41.2213174,
     "longitude": 1.7292971,
-    "name": "Biblioteca Museu V\u00edctor Balaguer, Vilanova i la Geltr\u00fa, Spain",
-    "header": "Vilanova i la Geltr\u00fa, Spain"
+    "name": "Biblioteca Museu Víctor Balaguer, Vilanova i la Geltrú, Spain",
+    "header": "Vilanova i la Geltrú, Spain"
   },
   "legacy-location:1892": {
     "location_id": "legacy-location:1892",
@@ -13275,7 +13275,7 @@
     "location_id": "legacy-location:1896",
     "latitude": 52.6287277,
     "longitude": 1.2961591,
-    "name": "\u2013 Norfolk Museums Collections",
+    "name": "– Norfolk Museums Collections",
     "header": "United Kingdom"
   },
   "legacy-location:1897": {
@@ -13436,7 +13436,7 @@
     "location_id": "legacy-location:1919",
     "latitude": 40.8175598,
     "longitude": -96.704464,
-    "name": "Sheldon Museum of Art, University of Nebraska\u2013Lincoln",
+    "name": "Sheldon Museum of Art, University of Nebraska–Lincoln",
     "header": "Lincoln, United States"
   },
   "legacy-location:1920": {
@@ -13590,7 +13590,7 @@
     "location_id": "legacy-location:1941",
     "latitude": 48.8048649,
     "longitude": 2.1203554,
-    "name": "Mus\u00e9e National du Ch\u00e2teau de Versailles",
+    "name": "Musée National du Château de Versailles",
     "header": "Versailles, France"
   },
   "legacy-location:1942": {
@@ -14010,21 +14010,21 @@
     "location_id": "legacy-location:2001",
     "latitude": 46.0574316,
     "longitude": 14.5083309,
-    "name": "insurance company building, Ljubljana (1928\u20131939)",
+    "name": "insurance company building, Ljubljana (1928–1939)",
     "header": "Slovenia"
   },
   "legacy-location:2002": {
     "location_id": "legacy-location:2002",
     "latitude": 42.4859276,
     "longitude": 2.7485335,
-    "name": "Mus\u00e9e d'Art moderne de C\u00e9ret, Ceret, France",
-    "header": "C\u00e9ret, France"
+    "name": "Musée d'Art moderne de Céret, Ceret, France",
+    "header": "Céret, France"
   },
   "legacy-location:2003": {
     "location_id": "legacy-location:2003",
     "latitude": 59.88883070000001,
     "longitude": 10.5532851,
-    "name": "Henie Onstad Kunstsenter, H\u00f8vikodden, Norway",
+    "name": "Henie Onstad Kunstsenter, Høvikodden, Norway",
     "header": "Norway"
   },
   "legacy-location:2004": {
@@ -14143,8 +14143,8 @@
     "location_id": "legacy-location:2020",
     "latitude": 50.0646918,
     "longitude": 19.9400993,
-    "name": "Czartoryski Museum, Krak\u00f3w, Poland",
-    "header": "Krak\u00f3w, Poland"
+    "name": "Czartoryski Museum, Kraków, Poland",
+    "header": "Kraków, Poland"
   },
   "legacy-location:2021": {
     "location_id": "legacy-location:2021",
@@ -14199,28 +14199,28 @@
     "location_id": "legacy-location:2028",
     "latitude": 43.127456,
     "longitude": 5.749819,
-    "name": "L'\u00eele de Bendor near Bandol",
+    "name": "L'île de Bendor near Bandol",
     "header": "Bandol, France"
   },
   "legacy-location:2029": {
     "location_id": "legacy-location:2029",
     "latitude": 43.2819444,
     "longitude": 5.3869444,
-    "name": "Basilique du Sacr\u00e9-C\u0153ur de Marseille",
+    "name": "Basilique du Sacré-Cœur de Marseille",
     "header": "Marseille, France"
   },
   "legacy-location:2030": {
     "location_id": "legacy-location:2030",
     "latitude": 43.2988305,
     "longitude": 5.3860287,
-    "name": "Marseille. \u00c9glise Saint-Vincent-de-Paul (known as the \"\u00c9glise des R\u00e9form\u00e9s\")",
+    "name": "Marseille. Église Saint-Vincent-de-Paul (known as the \"Église des Réformés\")",
     "header": "Marseille, France"
   },
   "legacy-location:2031": {
     "location_id": "legacy-location:2031",
     "latitude": 43.292169,
     "longitude": 5.378202,
-    "name": "Mus\u00e9e Cantini Marseille",
+    "name": "Musée Cantini Marseille",
     "header": "Marseille, France"
   },
   "legacy-location:2032": {
@@ -14290,7 +14290,7 @@
     "location_id": "legacy-location:2041",
     "latitude": 43.3099582,
     "longitude": 5.4018331,
-    "name": "Marseille. \u00c9glise des Chartreux de Marseille (L\u2019\u00e9glise Sainte-Marie-Madeleine des Chartreux)",
+    "name": "Marseille. Église des Chartreux de Marseille (L’église Sainte-Marie-Madeleine des Chartreux)",
     "header": "Marseille, France"
   },
   "legacy-location:2042": {
@@ -14304,7 +14304,7 @@
     "location_id": "legacy-location:2043",
     "latitude": 43.2878929,
     "longitude": 5.3741153,
-    "name": "\u00c9glise_Saint-Philippe_de_Marseille",
+    "name": "Église_Saint-Philippe_de_Marseille",
     "header": "Marseille, France"
   },
   "legacy-location:2044": {
@@ -14318,8 +14318,8 @@
     "location_id": "legacy-location:2045",
     "latitude": 44.383724,
     "longitude": 4.989187,
-    "name": "Valr\u00e9as",
-    "header": "Valr\u00e9as, France"
+    "name": "Valréas",
+    "header": "Valréas, France"
   },
   "legacy-location:2046": {
     "location_id": "legacy-location:2046",
@@ -14347,7 +14347,7 @@
     "latitude": 50.9398051,
     "longitude": 6.9537738,
     "name": "Galerie Karsten Greve, Cologne",
-    "header": "K\u00f6ln, Germany"
+    "header": "Köln, Germany"
   },
   "legacy-location:2050": {
     "location_id": "legacy-location:2050",
@@ -14360,14 +14360,14 @@
     "location_id": "legacy-location:2051",
     "latitude": 48.1469831,
     "longitude": 11.5630631,
-    "name": "Bayerische Staatsgem\u00e4ldesammlungen",
-    "header": "M\u00fcnchen, Germany"
+    "name": "Bayerische Staatsgemäldesammlungen",
+    "header": "München, Germany"
   },
   "legacy-location:2052": {
     "location_id": "legacy-location:2052",
     "latitude": 48.8606111,
     "longitude": 2.337644,
-    "name": "Mus\u00e9e du Louvre (Paris, France)",
+    "name": "Musée du Louvre (Paris, France)",
     "header": "Paris, France"
   },
   "legacy-location:2053": {
@@ -14388,7 +14388,7 @@
     "location_id": "legacy-location:2055",
     "latitude": 49.4849943,
     "longitude": 0.102668,
-    "name": "Mus\u00e9e Malraux (Le Havre, France)",
+    "name": "Musée Malraux (Le Havre, France)",
     "header": "Le Havre, France"
   },
   "legacy-location:2056": {
@@ -14409,7 +14409,7 @@
     "location_id": "legacy-location:2058",
     "latitude": 48.8606111,
     "longitude": 2.337644,
-    "name": "Mus\u00e9e du Louvre",
+    "name": "Musée du Louvre",
     "header": "Paris, France"
   },
   "legacy-location:2059": {
@@ -14437,14 +14437,14 @@
     "location_id": "legacy-location:2062",
     "latitude": 45.7671097,
     "longitude": 4.8336191,
-    "name": "Mus\u00e9e des Beaux-Arts de Lyon (Lyon, France)",
+    "name": "Musée des Beaux-Arts de Lyon (Lyon, France)",
     "header": "Lyon, France"
   },
   "legacy-location:2063": {
     "location_id": "legacy-location:2063",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie (Berlin, Germany)",
+    "name": "Gemäldegalerie (Berlin, Germany)",
     "header": "Berlin, Germany"
   },
   "legacy-location:2064": {
@@ -14479,14 +14479,14 @@
     "location_id": "legacy-location:2068",
     "latitude": 50.2444994,
     "longitude": 11.3277634,
-    "name": "Fr\u00e4nkische Galerie, Kronach, Germany",
+    "name": "Fränkische Galerie, Kronach, Germany",
     "header": "Kronach, Germany"
   },
   "legacy-location:2069": {
     "location_id": "legacy-location:2069",
     "latitude": 51.8660881,
     "longitude": 12.642406,
-    "name": "Cranach-H\u00f6fe, Wittenberg, Germany",
+    "name": "Cranach-Höfe, Wittenberg, Germany",
     "header": "Wittenberg, Germany"
   },
   "legacy-location:2070": {
@@ -14507,21 +14507,21 @@
     "location_id": "legacy-location:2072",
     "latitude": 52.467358700000005,
     "longitude": 13.2614229,
-    "name": "Jagdschlo\u00df Grunewald, Berlin, Germany",
+    "name": "Jagdschloß Grunewald, Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:2073": {
     "location_id": "legacy-location:2073",
     "latitude": 50.0608913,
     "longitude": 19.9237599,
-    "name": "National Museum, Krak\u00f3w, Poland",
-    "header": "Krak\u00f3w, Poland"
+    "name": "National Museum, Kraków, Poland",
+    "header": "Kraków, Poland"
   },
   "legacy-location:2074": {
     "location_id": "legacy-location:2074",
     "latitude": 48.0798572,
     "longitude": 7.355491699999999,
-    "name": "Mus\u00e9e Unterlinden, Colmar, France",
+    "name": "Musée Unterlinden, Colmar, France",
     "header": "Colmar, France"
   },
   "legacy-location:2075": {
@@ -14570,7 +14570,7 @@
     "location_id": "legacy-location:2081",
     "latitude": 49.1203081,
     "longitude": 6.1757974,
-    "name": "Cath\u00e9drale Saint-\u00c9tienne de Metz, Metz, France",
+    "name": "Cathédrale Saint-Étienne de Metz, Metz, France",
     "header": "Metz, France"
   },
   "legacy-location:2082": {
@@ -14605,21 +14605,21 @@
     "location_id": "legacy-location:2086",
     "latitude": 48.8719697,
     "longitude": 2.3316014,
-    "name": "Palais Garnier (Op\u00e9ra Garnier), Paris, France",
+    "name": "Palais Garnier (Opéra Garnier), Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:2087": {
     "location_id": "legacy-location:2087",
     "latitude": 48.8610102,
     "longitude": 2.3556112,
-    "name": "Paris, Mus\u00e9e d'Art et d'Histoire du Juda\u00efsme",
+    "name": "Paris, Musée d'Art et d'Histoire du Judaïsme",
     "header": "Paris, France"
   },
   "legacy-location:2088": {
     "location_id": "legacy-location:2088",
     "latitude": 50.108139,
     "longitude": 8.673836699999999,
-    "name": "St\u00e4dtische B\u00fchnen Frankfurt, Foyer",
+    "name": "Städtische Bühnen Frankfurt, Foyer",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:2089": {
@@ -14647,8 +14647,8 @@
     "location_id": "legacy-location:2092",
     "latitude": 51.2166377,
     "longitude": 6.7739904,
-    "name": "D\u00fcsseldorf, Kunstsammlung Nordrhein-Westfalen",
-    "header": "D\u00fcsseldorf, Germany"
+    "name": "Düsseldorf, Kunstsammlung Nordrhein-Westfalen",
+    "header": "Düsseldorf, Germany"
   },
   "legacy-location:2093": {
     "location_id": "legacy-location:2093",
@@ -14675,7 +14675,7 @@
     "location_id": "legacy-location:2096",
     "latitude": 48.8610102,
     "longitude": 2.3556112,
-    "name": "Mus\u00e9e d'Art et d'Histoire du Juda\u00efsme, Paris, France",
+    "name": "Musée d'Art et d'Histoire du Judaïsme, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:2097": {
@@ -14724,7 +14724,7 @@
     "location_id": "legacy-location:2103",
     "latitude": 48.8603259,
     "longitude": 2.3524515,
-    "name": "Paris, Mus\u00e9e National d'Art Moderne",
+    "name": "Paris, Musée National d'Art Moderne",
     "header": "Paris, France"
   },
   "legacy-location:2104": {
@@ -14773,7 +14773,7 @@
     "location_id": "legacy-location:2110",
     "latitude": 50.1030925,
     "longitude": 8.6740583,
-    "name": "Frankfurt, St\u00e4del",
+    "name": "Frankfurt, Städel",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:2111": {
@@ -14850,7 +14850,7 @@
     "location_id": "legacy-location:2121",
     "latitude": 43.6945205,
     "longitude": 7.2488375,
-    "name": "Mus\u00e9e des Beaux-Arts de Nice (Jules Ch\u00e9ret), Nice, France",
+    "name": "Musée des Beaux-Arts de Nice (Jules Chéret), Nice, France",
     "header": "Nice, France"
   },
   "legacy-location:2122": {
@@ -14976,8 +14976,8 @@
     "location_id": "legacy-location:2139",
     "latitude": 50.05917,
     "longitude": 1.382472,
-    "name": "Le Tr\u00e9port",
-    "header": "Le Tr\u00e9port, France"
+    "name": "Le Tréport",
+    "header": "Le Tréport, France"
   },
   "legacy-location:2140": {
     "location_id": "legacy-location:2140",
@@ -14990,7 +14990,7 @@
     "location_id": "legacy-location:2141",
     "latitude": 49.025993,
     "longitude": -1.2844008999999998,
-    "name": "C\u00e9risy-la-Salle",
+    "name": "Cérisy-la-Salle",
     "header": "Cerisy-la-Salle, France"
   },
   "legacy-location:2142": {
@@ -15004,14 +15004,14 @@
     "location_id": "legacy-location:2143",
     "latitude": 43.421216,
     "longitude": -1.6099329999999998,
-    "name": "Gu\u00e9thary",
-    "header": "Gu\u00e9thary, France"
+    "name": "Guéthary",
+    "header": "Guéthary, France"
   },
   "legacy-location:2144": {
     "location_id": "legacy-location:2144",
     "latitude": 44.494203,
     "longitude": 3.5812692,
-    "name": "Loz\u00e8re",
+    "name": "Lozère",
     "header": "France"
   },
   "legacy-location:2145": {
@@ -15025,8 +15025,8 @@
     "location_id": "legacy-location:2146",
     "latitude": 44.801726,
     "longitude": 3.275227,
-    "name": "Saint-Ch\u00e9ly-d'Apcher",
-    "header": "Saint-Ch\u00e9ly-d'Apcher, France"
+    "name": "Saint-Chély-d'Apcher",
+    "header": "Saint-Chély-d'Apcher, France"
   },
   "legacy-location:2147": {
     "location_id": "legacy-location:2147",
@@ -15039,8 +15039,8 @@
     "location_id": "legacy-location:2148",
     "latitude": 46.278593,
     "longitude": 0.35923,
-    "name": "Sommi\u00e8res-du-Clain",
-    "header": "Sommi\u00e8res-du-Clain, France"
+    "name": "Sommières-du-Clain",
+    "header": "Sommières-du-Clain, France"
   },
   "legacy-location:2149": {
     "location_id": "legacy-location:2149",
@@ -15144,7 +15144,7 @@
     "location_id": "legacy-location:2163",
     "latitude": 39.4513206,
     "longitude": -5.3272431,
-    "name": "Guadalupe, C\u00e1ceres, Spain",
+    "name": "Guadalupe, Cáceres, Spain",
     "header": "Guadalupe, Spain"
   },
   "legacy-location:2164": {
@@ -15222,7 +15222,7 @@
     "latitude": 41.9021667,
     "longitude": 12.4539367,
     "name": "St. Peter's Basilica, Rome",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:2175": {
     "location_id": "legacy-location:2175",
@@ -15277,8 +15277,8 @@
     "location_id": "legacy-location:2182",
     "latitude": 38.0079897,
     "longitude": -3.3667641,
-    "name": "Sacred Chapel of El Salvador, \u00dabeda",
-    "header": "\u00dabeda, Spain"
+    "name": "Sacred Chapel of El Salvador, Úbeda",
+    "header": "Úbeda, Spain"
   },
   "legacy-location:2183": {
     "location_id": "legacy-location:2183",
@@ -15362,7 +15362,7 @@
     "latitude": 37.9353841,
     "longitude": 58.3750523,
     "name": "Turkmen Museum of Fine Arts, Ashgabat, Turkmenistan",
-    "header": "A\u015fgabat, Turkmenistan"
+    "header": "Aşgabat, Turkmenistan"
   },
   "legacy-location:2195": {
     "location_id": "legacy-location:2195",
@@ -15376,7 +15376,7 @@
     "latitude": 56.955829,
     "longitude": 24.1130754,
     "name": "Latvian National Museum of Art, Riga, Latvia",
-    "header": "R\u012bga, Latvia"
+    "header": "Rīga, Latvia"
   },
   "legacy-location:2197": {
     "location_id": "legacy-location:2197",
@@ -15544,7 +15544,7 @@
     "latitude": 46.1961789,
     "longitude": 6.1536532,
     "name": "M.T. Abraham Foundation, Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "header": "Genève, Switzerland"
   },
   "legacy-location:2221": {
     "location_id": "legacy-location:2221",
@@ -15607,7 +15607,7 @@
     "latitude": 41.0082376,
     "longitude": 28.9783589,
     "name": "Istanbul",
-    "header": "\u0130stanbul, T\u00fcrkiye"
+    "header": "İstanbul, Türkiye"
   },
   "legacy-location:2230": {
     "location_id": "legacy-location:2230",
@@ -15634,8 +15634,8 @@
     "location_id": "legacy-location:2233",
     "latitude": 41.7706584,
     "longitude": -3.6870462,
-    "name": "Gumiel de Iz\u00e1n",
-    "header": "Gumiel de Iz\u00e1n, Spain"
+    "name": "Gumiel de Izán",
+    "header": "Gumiel de Izán, Spain"
   },
   "legacy-location:2234": {
     "location_id": "legacy-location:2234",
@@ -15662,8 +15662,8 @@
     "location_id": "legacy-location:2237",
     "latitude": 43.8338727,
     "longitude": 4.3599997,
-    "name": "N\u00eemes",
-    "header": "N\u00eemes, France"
+    "name": "Nîmes",
+    "header": "Nîmes, France"
   },
   "legacy-location:2238": {
     "location_id": "legacy-location:2238",
@@ -15844,8 +15844,8 @@
     "location_id": "legacy-location:2263",
     "latitude": 43.4344545,
     "longitude": 6.7378809,
-    "name": "Fr\u00e9jus",
-    "header": "Fr\u00e9jus, France"
+    "name": "Fréjus",
+    "header": "Fréjus, France"
   },
   "legacy-location:2264": {
     "location_id": "legacy-location:2264",
@@ -16117,7 +16117,7 @@
     "location_id": "legacy-location:2302",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie",
+    "name": "Gemäldegalerie",
     "header": "Berlin, Germany"
   },
   "legacy-location:2303": {
@@ -16139,7 +16139,7 @@
     "latitude": 44.4393668,
     "longitude": 26.095874,
     "name": "National Museum of Art of Romania",
-    "header": "Bucure\u0219ti, Romania"
+    "header": "București, Romania"
   },
   "legacy-location:2306": {
     "location_id": "legacy-location:2306",
@@ -16236,7 +16236,7 @@
     "location_id": "legacy-location:2319",
     "latitude": 43.5807611,
     "longitude": 7.1282519,
-    "name": "Mus\u00e9e Picasso, Antibes, France",
+    "name": "Musée Picasso, Antibes, France",
     "header": "Antibes, France"
   },
   "legacy-location:2320": {
@@ -16306,14 +16306,14 @@
     "location_id": "legacy-location:2329",
     "latitude": 49.1940216,
     "longitude": 2.4851984,
-    "name": "Mus\u00e9e Cond\u00e9 in Chantilly",
+    "name": "Musée Condé in Chantilly",
     "header": "Chantilly, France"
   },
   "legacy-location:2330": {
     "location_id": "legacy-location:2330",
     "latitude": 48.856343,
     "longitude": 2.334208,
-    "name": "Acad\u00e9mie de M\u00e9decine.Paris",
+    "name": "Académie de Médecine.Paris",
     "header": "Paris, France"
   },
   "legacy-location:2331": {
@@ -16334,7 +16334,7 @@
     "location_id": "legacy-location:2333",
     "latitude": 49.1938467,
     "longitude": 2.4852034,
-    "name": "Ch\u00e2teau de Chantilly",
+    "name": "Château de Chantilly",
     "header": "Chantilly, France"
   },
   "legacy-location:2334": {
@@ -16369,7 +16369,7 @@
     "location_id": "legacy-location:2338",
     "latitude": 48.8643421,
     "longitude": 2.2978208,
-    "name": "Mus\u00e9e de France, Paris, France",
+    "name": "Musée de France, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:2339": {
@@ -16383,7 +16383,7 @@
     "location_id": "legacy-location:2340",
     "latitude": 48.8631146,
     "longitude": 2.3334945,
-    "name": "Mus\u00e9e des Arts D\u00e9coratifs, Paris, France",
+    "name": "Musée des Arts Décoratifs, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:2341": {
@@ -16397,7 +16397,7 @@
     "location_id": "legacy-location:2342",
     "latitude": 48.8928273,
     "longitude": 2.0872026,
-    "name": "Le Prieur\u00e9 (Mus\u00e9e d\u00e9partemental Maurice-Denis), Saint-Germain-en-Laye, France",
+    "name": "Le Prieuré (Musée départemental Maurice-Denis), Saint-Germain-en-Laye, France",
     "header": "Saint-Germain-en-Laye, France"
   },
   "legacy-location:2343": {
@@ -16426,7 +16426,7 @@
     "latitude": 48.1466825,
     "longitude": 11.5639972,
     "name": "Lenbachhaus, Munich",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:2347": {
     "location_id": "legacy-location:2347",
@@ -16446,8 +16446,8 @@
     "location_id": "legacy-location:2349",
     "latitude": 51.2166377,
     "longitude": 6.7739904,
-    "name": "Kunstsammlung Nordrhein-Westfalen, D\u00fcsseldorf",
-    "header": "D\u00fcsseldorf, Germany"
+    "name": "Kunstsammlung Nordrhein-Westfalen, Düsseldorf",
+    "header": "Düsseldorf, Germany"
   },
   "legacy-location:2350": {
     "location_id": "legacy-location:2350",
@@ -16489,13 +16489,13 @@
     "latitude": 50.940854,
     "longitude": 6.960230999999999,
     "name": "Museum Ludwig, Cologne",
-    "header": "K\u00f6ln, Germany"
+    "header": "Köln, Germany"
   },
   "legacy-location:2356": {
     "location_id": "legacy-location:2356",
     "latitude": 48.8603259,
     "longitude": 2.3524515,
-    "name": "Mus\u00e9e National d'Art Moderne, Paris",
+    "name": "Musée National d'Art Moderne, Paris",
     "header": "Paris, France"
   },
   "legacy-location:2357": {
@@ -16517,7 +16517,7 @@
     "latitude": 55.6888127,
     "longitude": 12.5783303,
     "name": "Danish National Gallery, Copenhagen",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:2360": {
     "location_id": "legacy-location:2360",
@@ -16538,21 +16538,21 @@
     "latitude": 55.689993,
     "longitude": 12.577393100000002,
     "name": "Hirschsprung Collection, Copenhagen",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:2363": {
     "location_id": "legacy-location:2363",
     "latitude": 55.6731302,
     "longitude": 12.5738212,
     "name": "Royal Danish Academy of Sciences and Letters, Copenhagen",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:2364": {
     "location_id": "legacy-location:2364",
     "latitude": 55.6888127,
     "longitude": 12.5783303,
     "name": "National Gallery of Denmark, Copenhagen",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:2365": {
     "location_id": "legacy-location:2365",
@@ -16635,8 +16635,8 @@
     "location_id": "legacy-location:2376",
     "latitude": 55.9349652,
     "longitude": 12.3012724,
-    "name": "Frederiksborg Museum, Hiller\u00f8d",
-    "header": "Hiller\u00f8d, Denmark"
+    "name": "Frederiksborg Museum, Hillerød",
+    "header": "Hillerød, Denmark"
   },
   "legacy-location:2377": {
     "location_id": "legacy-location:2377",
@@ -16649,7 +16649,7 @@
     "location_id": "legacy-location:2378",
     "latitude": 55.6046765,
     "longitude": 12.9870581,
-    "name": "Malm\u00f6 Art Museum, Malm\u00f6",
+    "name": "Malmö Art Museum, Malmö",
     "header": "Sweden"
   },
   "legacy-location:2379": {
@@ -16678,14 +16678,14 @@
     "latitude": 55.689993,
     "longitude": 12.577393100000002,
     "name": "Hirschsprung Collection",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:2383": {
     "location_id": "legacy-location:2383",
     "latitude": 55.67298,
     "longitude": 12.572543,
     "name": "Ny Carlsberg Glyptotek",
-    "header": "K\u00f8benhavn, Denmark"
+    "header": "København, Denmark"
   },
   "legacy-location:2384": {
     "location_id": "legacy-location:2384",
@@ -16706,7 +16706,7 @@
     "latitude": 48.1483311,
     "longitude": 11.5699755,
     "name": "Alte Pinakothek, Munich, Germany, Capitoline Museums, Rome, Italy",
-    "header": "M\u00fcnchen, Germany"
+    "header": "München, Germany"
   },
   "legacy-location:2387": {
     "location_id": "legacy-location:2387",
@@ -16824,7 +16824,7 @@
     "location_id": "legacy-location:2403",
     "latitude": 43.2947834,
     "longitude": -0.3755744,
-    "name": "Mus\u00e9e national du Ch\u00e2teau de Pau",
+    "name": "Musée national du Château de Pau",
     "header": "Pau, France"
   },
   "legacy-location:2404": {
@@ -16866,8 +16866,8 @@
     "location_id": "legacy-location:2409",
     "latitude": 51.7308614,
     "longitude": 9.398948,
-    "name": "F\u00fcrstenberg collections",
-    "header": "F\u00fcrstenberg, Germany"
+    "name": "Fürstenberg collections",
+    "header": "Fürstenberg, Germany"
   },
   "legacy-location:2410": {
     "location_id": "legacy-location:2410",
@@ -16978,14 +16978,14 @@
     "location_id": "legacy-location:2425",
     "latitude": 49.90042,
     "longitude": 8.69774,
-    "name": "Hessischer J\u00e4gerhof Foundation",
+    "name": "Hessischer Jägerhof Foundation",
     "header": "Darmstadt, Germany"
   },
   "legacy-location:2426": {
     "location_id": "legacy-location:2426",
     "latitude": 45.3599816,
     "longitude": 25.5426424,
-    "name": "Pele\u0219 Castle",
+    "name": "Peleș Castle",
     "header": "Sinaia, Romania"
   },
   "legacy-location:2427": {
@@ -17062,7 +17062,7 @@
     "location_id": "legacy-location:2437",
     "latitude": 48.860642,
     "longitude": 2.352245,
-    "name": "Centre Pompidou, Mus\u00e9e National d'Art Moderne",
+    "name": "Centre Pompidou, Musée National d'Art Moderne",
     "header": "Paris, France"
   },
   "legacy-location:2438": {
@@ -17139,7 +17139,7 @@
     "location_id": "legacy-location:2448",
     "latitude": 46.5794103,
     "longitude": 0.3481564,
-    "name": "Mus\u00e9e Sainte-Croix, Poitiers, France",
+    "name": "Musée Sainte-Croix, Poitiers, France",
     "header": "Poitiers, France"
   },
   "legacy-location:2449": {
@@ -17181,7 +17181,7 @@
     "location_id": "legacy-location:2454",
     "latitude": 49.411342,
     "longitude": 8.7029391,
-    "name": "Kurpf\u00e4lzisches Museum, Heidelberg, Germany",
+    "name": "Kurpfälzisches Museum, Heidelberg, Germany",
     "header": "Heidelberg, Germany"
   },
   "legacy-location:2455": {
@@ -17216,7 +17216,7 @@
     "location_id": "legacy-location:2459",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Staatliche Museen zu Berlin, Berlin, Germany, Gem\u00e4ldegalerie, Berlin, Germany",
+    "name": "Staatliche Museen zu Berlin, Berlin, Germany, Gemäldegalerie, Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:2460": {
@@ -17224,7 +17224,7 @@
     "latitude": 41.9057336,
     "longitude": 12.4523066,
     "name": "Vatican Museums, Vatican, Pinacoteca Vaticana, Vatican",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:2461": {
     "location_id": "legacy-location:2461",
@@ -17335,7 +17335,7 @@
     "location_id": "legacy-location:2476",
     "latitude": -43.5307499,
     "longitude": 172.63103569999998,
-    "name": "Christchurch Art Gallery Te Puna o Waiwhet\u016b, Christchurch, New Zealand",
+    "name": "Christchurch Art Gallery Te Puna o Waiwhetū, Christchurch, New Zealand",
     "header": "Christchurch, New Zealand"
   },
   "legacy-location:2477": {
@@ -17356,7 +17356,7 @@
     "location_id": "legacy-location:2479",
     "latitude": 48.8705989,
     "longitude": 2.3629742,
-    "name": "L'Alhambra-Th\u00e9\u00e2tre",
+    "name": "L'Alhambra-Théâtre",
     "header": "Paris, France"
   },
   "legacy-location:2480": {
@@ -17370,21 +17370,21 @@
     "location_id": "legacy-location:2481",
     "latitude": 48.1469831,
     "longitude": 11.5630631,
-    "name": "Bavarian State Painting Collections, Munich, Germany, Mus\u00e9e d'Art Moderne de la Ville de Paris, Paris, France",
-    "header": "M\u00fcnchen, Germany"
+    "name": "Bavarian State Painting Collections, Munich, Germany, Musée d'Art Moderne de la Ville de Paris, Paris, France",
+    "header": "München, Germany"
   },
   "legacy-location:2482": {
     "location_id": "legacy-location:2482",
     "latitude": 51.1929067,
     "longitude": 6.4334341,
     "name": "Abteiberg Museum, Moenchengladbach, Germany",
-    "header": "M\u00f6nchengladbach, Germany"
+    "header": "Mönchengladbach, Germany"
   },
   "legacy-location:2483": {
     "location_id": "legacy-location:2483",
     "latitude": 52.5283411,
     "longitude": 13.372137,
-    "name": "Hamburger Bahnhof (Museum f\u00fcr Gegenwart), Berlin, Germany",
+    "name": "Hamburger Bahnhof (Museum für Gegenwart), Berlin, Germany",
     "header": "Berlin, Germany"
   },
   "legacy-location:2484": {
@@ -17420,13 +17420,13 @@
     "latitude": 49.2584568,
     "longitude": 9.6813166,
     "name": "Museum Wuerth, Kuenzelsau, Germany",
-    "header": "K\u00fcnzelsau, Germany"
+    "header": "Künzelsau, Germany"
   },
   "legacy-location:2489": {
     "location_id": "legacy-location:2489",
     "latitude": 50.1118438,
     "longitude": 8.684819599999999,
-    "name": "Museum f\u00fcr Moderne Kunst (MMK), Frankfurt, Germany",
+    "name": "Museum für Moderne Kunst (MMK), Frankfurt, Germany",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:2490": {
@@ -17440,14 +17440,14 @@
     "location_id": "legacy-location:2491",
     "latitude": 40.4079123,
     "longitude": -3.6945569,
-    "name": "Museo Nacional Centro de Arte Reina Sof\u00eda, Madrid",
+    "name": "Museo Nacional Centro de Arte Reina Sofía, Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:2492": {
     "location_id": "legacy-location:2492",
     "latitude": 42.2677824,
     "longitude": 2.9592034,
-    "name": "Gala-Salvador Dal\u00ed Foundation",
+    "name": "Gala-Salvador Dalí Foundation",
     "header": "Figueres, Spain"
   },
   "legacy-location:2493": {
@@ -17461,7 +17461,7 @@
     "location_id": "legacy-location:2494",
     "latitude": 48.8865119,
     "longitude": 2.3398718,
-    "name": "Espace Dal\u00ed, Paris, France",
+    "name": "Espace Dalí, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:2495": {
@@ -17475,7 +17475,7 @@
     "location_id": "legacy-location:2496",
     "latitude": 42.2679879,
     "longitude": 2.9596627,
-    "name": "Dal\u00ed Theatre and Museum, Figueres, Spain",
+    "name": "Dalí Theatre and Museum, Figueres, Spain",
     "header": "Figueres, Spain"
   },
   "legacy-location:2497": {
@@ -17503,7 +17503,7 @@
     "location_id": "legacy-location:2500",
     "latitude": 42.2679879,
     "longitude": 2.9596627,
-    "name": "The Dal\u00ed Theatre and Museum, Figueres, Spain",
+    "name": "The Dalí Theatre and Museum, Figueres, Spain",
     "header": "Figueres, Spain"
   },
   "legacy-location:2501": {
@@ -17531,7 +17531,7 @@
     "location_id": "legacy-location:2504",
     "latitude": 50.1045578,
     "longitude": 8.6760896,
-    "name": "Museum f\u00fcr Kommunikation, Frankfurt, Germany",
+    "name": "Museum für Kommunikation, Frankfurt, Germany",
     "header": "Frankfurt am Main, Germany"
   },
   "legacy-location:2505": {
@@ -17567,7 +17567,7 @@
     "latitude": 46.2012846,
     "longitude": 6.1501777,
     "name": "G.E.D. Nahmad Collection, Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "header": "Genève, Switzerland"
   },
   "legacy-location:2510": {
     "location_id": "legacy-location:2510",
@@ -17594,7 +17594,7 @@
     "location_id": "legacy-location:2513",
     "latitude": 40.4079123,
     "longitude": -3.6945569,
-    "name": "Museo Nacional Centro de Arte Reina Sof\u00eda,  Madrid",
+    "name": "Museo Nacional Centro de Arte Reina Sofía,  Madrid",
     "header": "Madrid, Spain"
   },
   "legacy-location:2514": {
@@ -17616,7 +17616,7 @@
     "latitude": 34.9216678,
     "longitude": 139.1054662,
     "name": "Ikeda Museum of 20th-century Art, Shizuoka, Japan",
-    "header": "It\u014d, Japan"
+    "header": "Itō, Japan"
   },
   "legacy-location:2517": {
     "location_id": "legacy-location:2517",
@@ -18273,7 +18273,7 @@
     "location_id": "legacy-location:2610",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Berlin, Gem\u00e4ldegalerie",
+    "name": "Berlin, Gemäldegalerie",
     "header": "Berlin, Germany"
   },
   "legacy-location:2611": {
@@ -18302,7 +18302,7 @@
     "latitude": 41.9047722,
     "longitude": 12.4549549,
     "name": "Vatican Library (Biblioteca Apostolica Vaticana), Vatican",
-    "header": "Citt\u00e0 del Vaticano, Vatican City"
+    "header": "Città del Vaticano, Vatican City"
   },
   "legacy-location:2615": {
     "location_id": "legacy-location:2615",
@@ -18315,7 +18315,7 @@
     "location_id": "legacy-location:2616",
     "latitude": 51.0533882,
     "longitude": 13.734706699999998,
-    "name": "Dresden, Gem\u00e4ldegalerie",
+    "name": "Dresden, Gemäldegalerie",
     "header": "Dresden, Germany"
   },
   "legacy-location:2617": {
@@ -18329,7 +18329,7 @@
     "location_id": "legacy-location:2618",
     "latitude": 48.8606111,
     "longitude": 2.337644,
-    "name": "Paris, Mus\u00e9e du Louvre",
+    "name": "Paris, Musée du Louvre",
     "header": "Paris, France"
   },
   "legacy-location:2619": {
@@ -18455,7 +18455,7 @@
     "location_id": "legacy-location:2636",
     "latitude": 41.9219632,
     "longitude": 8.738935099999999,
-    "name": "Ajaccio, Mus\u00e9e Fesch",
+    "name": "Ajaccio, Musée Fesch",
     "header": "Ajaccio, France"
   },
   "legacy-location:2637": {
@@ -18483,7 +18483,7 @@
     "location_id": "legacy-location:2640",
     "latitude": 48.581041,
     "longitude": 7.7524972,
-    "name": "Strasbourg, Mus\u00e9e des Beaux-Arts",
+    "name": "Strasbourg, Musée des Beaux-Arts",
     "header": "Strasbourg, France"
   },
   "legacy-location:2641": {
@@ -18560,8 +18560,8 @@
     "location_id": "legacy-location:2651",
     "latitude": 50.0686697,
     "longitude": 22.2345896,
-    "name": "\u0141a\u0144cut Castle, \u0141a\u0144cut, Poland",
-    "header": "\u0141a\u0144cut, Poland"
+    "name": "Łańcut Castle, Łańcut, Poland",
+    "header": "Łańcut, Poland"
   },
   "legacy-location:2652": {
     "location_id": "legacy-location:2652",
@@ -18644,7 +18644,7 @@
     "location_id": "legacy-location:2663",
     "latitude": 51.485682,
     "longitude": -3.1768499,
-    "name": "Amgueddfa Cymru\u2014National Museum Wales, Department of Industry, Cardiff, Wales",
+    "name": "Amgueddfa Cymru—National Museum Wales, Department of Industry, Cardiff, Wales",
     "header": "United Kingdom"
   },
   "legacy-location:2664": {
@@ -18812,7 +18812,7 @@
     "location_id": "legacy-location:2687",
     "latitude": 47.3209371,
     "longitude": 5.0422566,
-    "name": "Mus\u00e9e Magnin, Dijon, France",
+    "name": "Musée Magnin, Dijon, France",
     "header": "Dijon, France"
   },
   "legacy-location:2688": {
@@ -18820,7 +18820,7 @@
     "latitude": 49.0237521,
     "longitude": 1.1508601,
     "name": "Evreux Museum, Evreux, France",
-    "header": "\u00c9vreux, France"
+    "header": "Évreux, France"
   },
   "legacy-location:2689": {
     "location_id": "legacy-location:2689",
@@ -19568,7 +19568,7 @@
     "location_id": "legacy-location:2795",
     "latitude": 48.8614715,
     "longitude": 2.287232700000001,
-    "name": "Les Amis de Th\u00e9odore Chass\u00e9riau edition, Paris",
+    "name": "Les Amis de Théodore Chassériau edition, Paris",
     "header": "Paris, France"
   },
   "legacy-location:2796": {
@@ -19582,7 +19582,7 @@
     "location_id": "legacy-location:2797",
     "latitude": 46.940419,
     "longitude": 7.442655699999999,
-    "name": "Zeitschrift f\u00fcr Kunst",
+    "name": "Zeitschrift für Kunst",
     "header": "Bern, Switzerland"
   },
   "legacy-location:2798": {
@@ -19590,7 +19590,7 @@
     "latitude": 45.4985219,
     "longitude": -73.5794001,
     "name": "Montreal Museum of Fine ArtsMontreal",
-    "header": "Montr\u00e9al, Canada"
+    "header": "Montréal, Canada"
   },
   "legacy-location:2799": {
     "location_id": "legacy-location:2799",
@@ -19709,7 +19709,7 @@
     "latitude": 19.4406926,
     "longitude": -99.2047001,
     "name": "Museo Soumaya, Mexico City, Mexico",
-    "header": "Ciudad de M\u00e9xico, Mexico"
+    "header": "Ciudad de México, Mexico"
   },
   "legacy-location:2816": {
     "location_id": "legacy-location:2816",
@@ -19827,7 +19827,7 @@
     "location_id": "legacy-location:2832",
     "latitude": 52.5090131,
     "longitude": 13.3660136,
-    "name": "Gem\u00e4ldegalerie (Berlin)",
+    "name": "Gemäldegalerie (Berlin)",
     "header": "Berlin, Germany"
   },
   "legacy-location:2833": {
@@ -19932,8 +19932,8 @@
     "location_id": "legacy-location:2847",
     "latitude": 47.2358188,
     "longitude": 6.0268193,
-    "name": "Mus\u00e9e du Temps de Besan\u00e7on, Besan\u00e7on, France",
-    "header": "Besan\u00e7on, France"
+    "name": "Musée du Temps de Besançon, Besançon, France",
+    "header": "Besançon, France"
   },
   "legacy-location:2848": {
     "location_id": "legacy-location:2848",
@@ -19946,7 +19946,7 @@
     "location_id": "legacy-location:2849",
     "latitude": 49.2991028,
     "longitude": 17.3925132,
-    "name": "National Museum, Krom\u011b\u0159\u00ed\u017e, Czech Republic",
+    "name": "National Museum, Kroměříž, Czech Republic",
     "header": "Czechia"
   },
   "legacy-location:2850": {
@@ -19981,7 +19981,7 @@
     "location_id": "legacy-location:2854",
     "latitude": 49.3004779,
     "longitude": 17.3935276,
-    "name": "Krom\u011b\u0159\u00ed\u017e Archbishop's Palace, Krom\u011b\u0159\u00ed\u017e, Czech Republic",
+    "name": "Kroměříž Archbishop's Palace, Kroměříž, Czech Republic",
     "header": "Czechia"
   },
   "legacy-location:2855": {
@@ -20051,21 +20051,21 @@
     "location_id": "legacy-location:2864",
     "latitude": 46.0784283,
     "longitude": 18.2256944,
-    "name": "Janus Pannonius Museum, P\u00e9cs (let\u00e9t)",
-    "header": "P\u00e9cs, Hungary"
+    "name": "Janus Pannonius Museum, Pécs (letét)",
+    "header": "Pécs, Hungary"
   },
   "legacy-location:2865": {
     "location_id": "legacy-location:2865",
     "latitude": 46.0784283,
     "longitude": 18.2256944,
-    "name": "Janus Pannonius Museum, P\u00e9cs",
-    "header": "P\u00e9cs, Hungary"
+    "name": "Janus Pannonius Museum, Pécs",
+    "header": "Pécs, Hungary"
   },
   "legacy-location:2866": {
     "location_id": "legacy-location:2866",
     "latitude": 48.095462,
     "longitude": 20.78549,
-    "name": "Ott\u00f3 Herman Museum, Miskolc",
+    "name": "Ottó Herman Museum, Miskolc",
     "header": "Miskolc, Hungary"
   },
   "legacy-location:2867": {
@@ -20079,7 +20079,7 @@
     "location_id": "legacy-location:2868",
     "latitude": 48.3274056,
     "longitude": 19.6682712,
-    "name": "N\u00f3gr\u00e1d Museum, Losonc",
+    "name": "Nógrád Museum, Losonc",
     "header": "Slovakia"
   },
   "legacy-location:2869": {
@@ -20100,7 +20100,7 @@
     "location_id": "legacy-location:2871",
     "latitude": 47.5122673,
     "longitude": 19.0732568,
-    "name": "Kov\u00e1cs G\u00e1bor Gy\u0171jtem\u00e9ny",
+    "name": "Kovács Gábor Gyűjtemény",
     "header": "Budapest, Hungary"
   },
   "legacy-location:2872": {
@@ -20149,15 +20149,15 @@
     "location_id": "legacy-location:2878",
     "latitude": 51.526308,
     "longitude": -0.1058481,
-    "name": "F.A.C. Gu\u00e9pin Estate, London, UK",
+    "name": "F.A.C. Guépin Estate, London, UK",
     "header": "United Kingdom"
   },
   "legacy-location:2879": {
     "location_id": "legacy-location:2879",
     "latitude": 47.3535039,
     "longitude": 8.560658,
-    "name": "Nathan Collection, Z\u00fcrich, Switzerland",
-    "header": "Z\u00fcrich, Switzerland"
+    "name": "Nathan Collection, Zürich, Switzerland",
+    "header": "Zürich, Switzerland"
   },
   "legacy-location:2880": {
     "location_id": "legacy-location:2880",
@@ -20171,7 +20171,7 @@
     "latitude": 44.4279428,
     "longitude": 26.0863859,
     "name": "National Museum of Contemporary Art (MNAC), Bucharest, Romania",
-    "header": "Bucure\u0219ti, Romania"
+    "header": "București, Romania"
   },
   "legacy-location:2882": {
     "location_id": "legacy-location:2882",
@@ -20192,7 +20192,7 @@
     "latitude": 46.1998461,
     "longitude": 6.1331051,
     "name": "Galerie Jan Krugier, Geneva, Switzerland",
-    "header": "Gen\u00e8ve, Switzerland"
+    "header": "Genève, Switzerland"
   },
   "legacy-location:2885": {
     "location_id": "legacy-location:2885",
@@ -20254,8 +20254,8 @@
     "location_id": "legacy-location:2893",
     "latitude": 45.5251388,
     "longitude": -73.575282,
-    "name": "Fran\u00e7ois Odermatt Collection, Montreal, Canada",
-    "header": "Montr\u00e9al, Canada"
+    "name": "François Odermatt Collection, Montreal, Canada",
+    "header": "Montréal, Canada"
   },
   "legacy-location:2894": {
     "location_id": "legacy-location:2894",
@@ -20268,7 +20268,7 @@
     "location_id": "legacy-location:2895",
     "latitude": 36.3845443,
     "longitude": 140.2582756,
-    "name": "Kasama Nichid\u014d Museum of Art, Kasama",
+    "name": "Kasama Nichidō Museum of Art, Kasama",
     "header": "Kasama, Japan"
   },
   "legacy-location:2896": {
@@ -20296,8 +20296,8 @@
     "location_id": "legacy-location:2899",
     "latitude": 50.9375087,
     "longitude": 6.9582751,
-    "name": "Wallraf\u2013Richartz Museum, Cologne",
-    "header": "K\u00f6ln, Germany"
+    "name": "Wallraf–Richartz Museum, Cologne",
+    "header": "Köln, Germany"
   },
   "legacy-location:2900": {
     "location_id": "legacy-location:2900",
@@ -20345,7 +20345,7 @@
     "location_id": "legacy-location:2906",
     "latitude": 34.444985,
     "longitude": 135.4532224,
-    "name": "Kubos\u014d Memorial Museum of Arts, Izumi",
+    "name": "Kubosō Memorial Museum of Arts, Izumi",
     "header": "Izumi, Japan"
   },
   "legacy-location:2907": {
@@ -20373,7 +20373,7 @@
     "location_id": "legacy-location:2910",
     "latitude": 47.1005593,
     "longitude": 6.8295799,
-    "name": "Mus\u00e9e des Beaux-Arts, La Chaux-de-Fonds",
+    "name": "Musée des Beaux-Arts, La Chaux-de-Fonds",
     "header": "La Chaux-de-Fonds, Switzerland"
   },
   "legacy-location:2911": {
@@ -20478,7 +20478,7 @@
     "location_id": "legacy-location:2925",
     "latitude": 46.4614899,
     "longitude": 6.8452851,
-    "name": "Mus\u00e9e Jenisch, Vevey",
+    "name": "Musée Jenisch, Vevey",
     "header": "Vevey, Switzerland"
   },
   "legacy-location:2926": {
@@ -20513,15 +20513,15 @@
     "location_id": "legacy-location:2930",
     "latitude": 48.1915308,
     "longitude": 16.380914,
-    "name": "\u00d6sterreichische Galerie Belvedere, Vienna",
+    "name": "Österreichische Galerie Belvedere, Vienna",
     "header": "Wien, Austria"
   },
   "legacy-location:2931": {
     "location_id": "legacy-location:2931",
     "latitude": 47.4637719,
     "longitude": 3.7432666,
-    "name": "Mus\u00e9e Zervos (Maison Romain Rolland), V\u00e9zelay, France",
-    "header": "V\u00e9zelay, France"
+    "name": "Musée Zervos (Maison Romain Rolland), Vézelay, France",
+    "header": "Vézelay, France"
   },
   "legacy-location:2932": {
     "location_id": "legacy-location:2932",
@@ -20534,14 +20534,14 @@
     "location_id": "legacy-location:2933",
     "latitude": 42.0146901,
     "longitude": 2.9832657,
-    "name": "Gala-Salvador Dal\u00ed Foundation, P\u00fabol, Spain",
-    "header": "P\u00fabol, Spain"
+    "name": "Gala-Salvador Dalí Foundation, Púbol, Spain",
+    "header": "Púbol, Spain"
   },
   "legacy-location:2934": {
     "location_id": "legacy-location:2934",
     "latitude": 48.8599614,
     "longitude": 2.3265614,
-    "name": "Mus\u00e9e d'Orsay, Paris, France, Louvre, Paris, France",
+    "name": "Musée d'Orsay, Paris, France, Louvre, Paris, France",
     "header": "Paris, France"
   },
   "legacy-location:2935": {
@@ -20613,5 +20613,33 @@
     "longitude": -77.0229563837123,
     "name": "National Gallery of Art, Sculpture Garden",
     "header": "Washington D.C., USA"
+  },
+  "review:munch:national-museum-of-art-architecture-and-design-nasjonalmuseet-oslo-norway": {
+    "location_id": "review:munch:national-museum-of-art-architecture-and-design-nasjonalmuseet-oslo-norway",
+    "latitude": 59.911628,
+    "longitude": 10.728425,
+    "name": "National Museum of Art, Architecture and Design (Nasjonalmuseet), Oslo, Norway",
+    "header": "National Museum of Art, Architecture and Design (Nasjonalmuseet), Oslo, Norway"
+  },
+  "review:munch:kode-art-museums-and-composer-homes-rasmus-meyer-collection-bergen-norway": {
+    "location_id": "review:munch:kode-art-museums-and-composer-homes-rasmus-meyer-collection-bergen-norway",
+    "latitude": 60.390802,
+    "longitude": 5.324534,
+    "name": "KODE Art Museums and Composer Homes (Rasmus Meyer Collection), Bergen, Norway",
+    "header": "KODE Art Museums and Composer Homes (Rasmus Meyer Collection), Bergen, Norway"
+  },
+  "review:munch:kode-art-museums-and-composer-homes-stenersen-collection-bergen-norway": {
+    "location_id": "review:munch:kode-art-museums-and-composer-homes-stenersen-collection-bergen-norway",
+    "latitude": 60.390802,
+    "longitude": 5.324534,
+    "name": "KODE Art Museums and Composer Homes (Stenersen Collection), Bergen, Norway",
+    "header": "KODE Art Museums and Composer Homes (Stenersen Collection), Bergen, Norway"
+  },
+  "review:munch:kode-art-museums-and-composer-homes-bergen-norway": {
+    "location_id": "review:munch:kode-art-museums-and-composer-homes-bergen-norway",
+    "latitude": 60.390802,
+    "longitude": 5.324534,
+    "name": "KODE Art Museums and Composer Homes, Bergen, Norway",
+    "header": "KODE Art Museums and Composer Homes, Bergen, Norway"
   }
 }

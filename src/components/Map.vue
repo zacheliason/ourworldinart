@@ -659,6 +659,9 @@ export default {
             if (artwork.last_verified) {
                 html += `<div class='value'><span class='key'>location checked:</span>${this.escapeHtml(this.formatDate(artwork.last_verified))}</div><br>`
             }
+            if (artwork.location_verdict) {
+                html += `<div class='value'><span class='key'>location review:</span>${this.escapeHtml(artwork.location_verdict)}</div><br>`
+            }
             if (artwork.gallery) {
                 html += `<div class='value'><span class='key'>gallery:</span>${this.escapeHtml(artwork.gallery)}</div><br>`
             }
@@ -667,7 +670,7 @@ export default {
             }
 
             html += "<hr>"
-            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id', 'artwork_id', 'location_id', 'source_refs', 'image_status', 'image_checked_at', 'image_error', 'last_verified', 'location_source', 'gallery', 'on_view']
+            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id', 'artwork_id', 'location_id', 'source_refs', 'location_review', 'image_status', 'image_checked_at', 'image_error', 'last_verified', 'location_source', 'location_verdict', 'gallery', 'on_view']
 
             // Define the order of keys
             const keyOrder = ['artist', 'location', 'Category', 'date', ...Object.keys(artwork).filter(key => (!skipKeys.includes(key)) && !['artist', 'date', 'Category', 'location'].includes(key)).sort()];

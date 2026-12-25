@@ -35,11 +35,17 @@ const runtime = {
   locations,
   artworks: registry.map(record => {
     const current = currentById.get(record.artwork_id)
+    const review = record.location_review
+    const reviewIsNewer = review?.checked_at && (!current?.datetime || review.checked_at > current.datetime)
+    const effectiveLocationId = reviewIsNewer && review.verdict === 'moved'
+      ? record.location_id
+      : current?.location_id || record.location_id
     return {
       ...record,
-      ...(current?.location_id ? { location_id: current.location_id } : {}),
-      ...(current?.datetime ? { last_verified: current.datetime } : {}),
-      ...(current?.source ? { location_source: current.source } : {}),
+      location_id: effectiveLocationId,
+      ...(reviewIsNewer && review?.checked_at ? { last_verified: review.checked_at } : current?.datetime ? { last_verified: current.datetime } : {}),
+      ...(reviewIsNewer && review?.source ? { location_source: review.source } : current?.source ? { location_source: current.source } : {}),
+      ...(reviewIsNewer && review?.verdict ? { location_verdict: review.verdict } : {}),
       ...(current?.gallery ? { gallery: current.gallery } : {}),
       ...(current?.on_view !== undefined ? { on_view: current.on_view } : {}),
     }
