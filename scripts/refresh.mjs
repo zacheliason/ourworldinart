@@ -1,4 +1,3 @@
-import { existsSync } from 'node:fs'
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 import { resolve } from 'node:path'
 
@@ -9,10 +8,9 @@ const userAgent = process.env.REFRESH_USER_AGENT || 'ourworldinart/0.1 (https://
 const readJson = path => readFile(resolve(root, path), 'utf8').then(JSON.parse)
 const sleep = milliseconds => new Promise(resolveSleep => setTimeout(resolveSleep, milliseconds))
 
-const [registry, locations, current] = await Promise.all([
+const [registry, locations] = await Promise.all([
   readJson('data/registry.json'),
   readJson('data/locations.json'),
-  existsSync(resolve(root, 'public/data.json')) ? readJson('public/data.json') : Promise.resolve({}),
 ])
 
 if (!registry.length) throw new Error('data/registry.json is missing or empty')
@@ -93,25 +91,7 @@ for (const row of rows) {
   }
 }
 
-const runtimeArtworks = registry.map(record => ({ ...record }))
-const meta = {
-  last_updated: date,
-  artwork_count: runtimeArtworks.length,
-  location_count: Object.keys(locations).length,
-  snapshot_count: rows.length,
-  unchecked_count: unchecked.length,
-  sources: rows.reduce((counts, row) => ({ ...counts, [row.source]: (counts[row.source] || 0) + 1 }), {}),
-}
-const runtime = {
-  meta,
-  locations,
-  artworks: runtimeArtworks,
-  artist_pages: current.artist_pages || {},
-  recent_moves: moves,
-}
-
 await mkdir(resolve(root, 'data/history'), { recursive: true })
 await writeFile(resolve(root, 'data/history', `${month}.jsonl`), `${rows.map(row => JSON.stringify(row)).join('\n')}\n`)
 await writeFile(resolve(root, 'data/moves.jsonl'), `${moves.map(row => JSON.stringify(row)).join('\n')}${moves.length ? '\n' : ''}`)
-await writeFile(resolve(root, 'public/data.json'), `${JSON.stringify(runtime, null, 2)}\n`)
 console.log(`Refreshed ${rows.length} records; ${moves.length} moves; ${unchecked.length} unchecked`)

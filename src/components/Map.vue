@@ -645,7 +645,7 @@ export default {
             const keyOrder = ['artist', 'location', 'Category', 'date', ...Object.keys(artwork).filter(key => (!skipKeys.includes(key)) && !['artist', 'date', 'Category', 'location'].includes(key)).sort()];
 
             for (const key of keyOrder) {
-                if (skipKeys.includes(key) || !artwork.hasOwnProperty(key)) {
+                if (skipKeys.includes(key) || !Object.prototype.hasOwnProperty.call(artwork, key)) {
                     continue;
                 }
                 const value = artwork[key];

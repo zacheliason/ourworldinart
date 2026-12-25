@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build",
+    "predev": "node scripts/build-data.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "build": "node scripts/build-data.mjs && vite build",
     "preview": "vite preview --port 4173",
     "refresh": "node scripts/refresh.mjs",
     "lint": "eslint --ext .js,.mjs scripts src/main.js vite.config.js",

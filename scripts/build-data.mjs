@@ -1,0 +1,41 @@
+import { existsSync } from 'node:fs'
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
+import { resolve } from 'node:path'
+
+const root = resolve(new URL('..', import.meta.url).pathname)
+const readJson = path => readFile(resolve(root, path), 'utf8').then(JSON.parse)
+const readLines = path => readFile(resolve(root, path), 'utf8').then(value => value.trim().split('\n').filter(Boolean).map(JSON.parse))
+
+const [registry, locations, artistPages] = await Promise.all([
+  readJson('data/registry.json'),
+  readJson('data/locations.json'),
+  readJson('data/artist_pages.json'),
+])
+
+const historyFiles = (await readdir(resolve(root, 'data/history'))).filter(name => name.endsWith('.jsonl')).sort()
+if (!historyFiles.length) throw new Error('No history snapshots found in data/history')
+const history = await readLines(`data/history/${historyFiles.at(-1)}`)
+const movesPath = resolve(root, 'data/moves.jsonl')
+const moves = existsSync(movesPath) ? await readLines('data/moves.jsonl') : []
+const sources = history.reduce((counts, row) => ({
+  ...counts,
+  [row.source]: (counts[row.source] || 0) + 1,
+}), {})
+
+const runtime = {
+  meta: {
+    last_updated: history.at(-1)?.datetime,
+    artwork_count: registry.length,
+    location_count: Object.keys(locations).length,
+    snapshot_count: history.length,
+    unchecked_count: 0,
+    sources,
+  },
+  locations,
+  artworks: registry,
+  artist_pages: artistPages,
+  recent_moves: moves,
+}
+
+await mkdir(resolve(root, 'public'), { recursive: true })
+await writeFile(resolve(root, 'public/data.json'), `${JSON.stringify(runtime, null, 2)}\n`)
