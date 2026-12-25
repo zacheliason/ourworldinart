@@ -12,6 +12,7 @@ jobs:
   dispatch:
     runs-on: ubuntu-latest
     steps:
+      # Keep deployment requests tied to the exact source commit being published.
       - name: Request deployment repository build
         uses: actions/github-script@v9
         with:
