@@ -8,6 +8,7 @@
     "build": "node scripts/build-data.mjs && vite build",
     "preview": "vite preview --port 4173",
     "refresh": "node scripts/refresh.mjs",
+    "validate:images": "node scripts/validate-images.mjs",
     "lint": "eslint --ext .js,.mjs scripts src/main.js vite.config.js",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
