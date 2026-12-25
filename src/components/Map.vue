@@ -567,6 +567,10 @@ export default {
                     type: 'geojson',
                     data: this.movedLabelsGeojson(),
                 });
+                map.addSource('moved-arrows', {
+                    type: 'geojson',
+                    data: this.movedArrowsGeojson(),
+                });
                 map.addLayer({
                     id: 'moved-paths',
                     type: 'line',
@@ -576,22 +580,31 @@ export default {
                         'line-join': 'round',
                     },
                     paint: {
-                        'line-color': '#FF4F00',
+                        'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#FFFFFF'],
                         'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3, 1.5],
                         'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
                         'line-blur': ['case', ['boolean', ['feature-state', 'hover'], false], 0, 0.8],
                     },
-                });
+                }, 'clusters');
+                map.addLayer({
+                    id: 'moved-arrows',
+                    type: 'fill',
+                    source: 'moved-arrows',
+                    paint: {
+                        'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#FFFFFF'],
+                        'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
+                    },
+                }, 'clusters');
                 map.addLayer({
                     id: 'moved-endpoints',
                     type: 'circle',
                     source: 'moved-labels',
                     paint: {
-                        'circle-color': '#FF4F00',
+                        'circle-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#FFFFFF'],
                         'circle-radius': ['case', ['boolean', ['feature-state', 'hover'], false], 5, 2.5],
                         'circle-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
                     },
-                });
+                }, 'clusters');
                 map.addLayer({
                     id: 'moved-dates',
                     type: 'symbol',
@@ -719,12 +732,61 @@ export default {
             if (!this.map) return;
             this.map.getSource('moved-lines')?.setData(this.movedLinesGeojson());
             this.map.getSource('moved-labels')?.setData(this.movedLabelsGeojson());
+            this.map.getSource('moved-arrows')?.setData(this.movedArrowsGeojson());
         },
 
         setMovedHover(moveId, hover) {
             this.map?.setFeatureState({ source: 'moved-lines', id: Number(moveId) }, { hover });
+            this.map?.setFeatureState({ source: 'moved-arrows', id: Number(moveId) }, { hover });
             this.map?.setFeatureState({ source: 'moved-labels', id: `${moveId}-from` }, { hover });
             this.map?.setFeatureState({ source: 'moved-labels', id: `${moveId}-to` }, { hover });
+        },
+
+        movedArrowsGeojson() {
+            return {
+                type: 'FeatureCollection',
+                features: this.showMoved ? this.moves.map((move, index) => {
+                    const from = this.locations?.[move.from_location_id];
+                    const to = this.locations?.[move.to_location_id];
+                    if (!from || !to) return null;
+                    const t = 0.68;
+                    const dx = to.longitude - from.longitude;
+                    const dy = to.latitude - from.latitude;
+                    const distance = Math.max(Math.hypot(dx, dy), 0.01);
+                    const bend = Math.min(distance * 0.18, 2);
+                    const control = [
+                        (from.longitude + to.longitude) / 2 - (dy / distance) * bend,
+                        (from.latitude + to.latitude) / 2 + (dx / distance) * bend,
+                    ];
+                    const point = [
+                        (1 - t) ** 2 * from.longitude + 2 * (1 - t) * t * control[0] + t ** 2 * to.longitude,
+                        (1 - t) ** 2 * from.latitude + 2 * (1 - t) * t * control[1] + t ** 2 * to.latitude,
+                    ];
+                    const tangent = [
+                        2 * (1 - t) * (control[0] - from.longitude) + 2 * t * (to.longitude - control[0]),
+                        2 * (1 - t) * (control[1] - from.latitude) + 2 * t * (to.latitude - control[1]),
+                    ];
+                    const length = Math.max(Math.hypot(tangent[0], tangent[1]), 0.01);
+                    const unit = [tangent[0] / length, tangent[1] / length];
+                    const perpendicular = [-unit[1], unit[0]];
+                    const size = Math.min(Math.max(distance * 0.035, 0.012), 0.18);
+                    const base = [point[0] - unit[0] * size * 1.4, point[1] - unit[1] * size * 1.4];
+                    return {
+                        type: 'Feature',
+                        id: index,
+                        properties: { move_id: String(index) },
+                        geometry: {
+                            type: 'Polygon',
+                            coordinates: [[
+                                [point[0] + unit[0] * size, point[1] + unit[1] * size],
+                                [base[0] + perpendicular[0] * size * 0.7, base[1] + perpendicular[1] * size * 0.7],
+                                [base[0] - perpendicular[0] * size * 0.7, base[1] - perpendicular[1] * size * 0.7],
+                                [point[0] + unit[0] * size, point[1] + unit[1] * size],
+                            ]],
+                        },
+                    };
+                }).filter(Boolean) : [],
+            };
         },
 
         handlePointClick(e) {
