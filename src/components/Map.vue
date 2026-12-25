@@ -552,7 +552,10 @@ export default {
                             '#FF4F00',
                             ['boolean', ['feature-state', 'image_failed'], false],
                             '#9a9a9a',
-                            ['to-boolean', ['get', 'image']],
+                            ['any',
+                                ['==', ['get', 'image_status'], 'available'],
+                                ['all', ['!', ['has', 'image_status']], ['to-boolean', ['get', 'image']]]
+                            ],
                             'white',
                             '#9a9a9a'
                         ],
@@ -652,7 +655,7 @@ export default {
             }
 
             html += "<hr>"
-            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id', 'artwork_id', 'location_id', 'source_refs']
+            const skipKeys = ['title', 'image', 'location_header', 'use_date', 'history_id', 'artwork_id', 'location_id', 'source_refs', 'image_status', 'image_checked_at', 'image_error']
 
             // Define the order of keys
             const keyOrder = ['artist', 'location', 'Category', 'date', ...Object.keys(artwork).filter(key => (!skipKeys.includes(key)) && !['artist', 'date', 'Category', 'location'].includes(key)).sort()];

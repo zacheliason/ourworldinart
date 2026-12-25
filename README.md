@@ -15,6 +15,7 @@ I built this because I kept wishing I knew where to find paintings by Marc Chaga
 - `data/registry.json` and `data/locations.json` are the canonical refresh inputs.
 - `scripts/refresh.mjs` creates monthly snapshots in `data/history/` and appends detected changes to `data/moves.jsonl`.
 - `scripts/build-data.mjs` generates the ignored runtime payload before dev and production builds.
+- `scripts/validate-images.mjs` checks image URLs during the monthly refresh without making builds network-dependent.
 - GitHub Actions runs the build on pull requests and refreshes data monthly.
 
 ## Data and licences
