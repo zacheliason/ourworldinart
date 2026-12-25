@@ -451,7 +451,8 @@ export default {
             
             try {
                 requestAnimationFrame(() => {
-                    this.map.getSource('markers').setData(this.filteredArtworks);
+                    const source = this.map?.getSource('markers');
+                    if (source) source.setData(this.filteredArtworks);
                 });
             } catch(e) {
                 console.error('Map update failed:', e);
@@ -707,7 +708,8 @@ export default {
         filteredArtworks(geojson) {
             if (this.map) {
                 try {
-                    this.map.getSource('markers').setData(geojson);
+                    const source = this.map.getSource('markers');
+                    if (source) source.setData(geojson);
                 } catch(e) {
                     console.error('Error updating map source:', e);
                 }
