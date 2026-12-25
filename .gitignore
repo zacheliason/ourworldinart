@@ -18,6 +18,7 @@ coverage
 *.local
 .env
 artwork-links.txt
+public/data.json
 
 /cypress/videos/
 /cypress/screenshots/

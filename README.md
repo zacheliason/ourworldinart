@@ -14,6 +14,7 @@ I built this because I kept wishing I knew where to find paintings by Marc Chaga
 - `public/data.json` is the single atomic runtime dataset used by the site.
 - `data/registry.json` and `data/locations.json` are the canonical refresh inputs.
 - `scripts/refresh.mjs` creates monthly snapshots in `data/history/` and appends detected changes to `data/moves.jsonl`.
+- `scripts/build-data.mjs` generates the ignored runtime payload before dev and production builds.
 - GitHub Actions runs the build on pull requests and refreshes data monthly.
 
 ## Data and licences
@@ -39,9 +40,10 @@ Deployments are performed by a dispatch from this source repository to the separ
 ## Project structure
 
 - `src/components/Map.vue`: map, filters, and artwork popup.
-- `public/data.json`: atomic runtime dataset containing metadata, locations, artworks, and recent moves.
+- `public/data.json`: generated, ignored runtime dataset containing metadata, locations, artworks, and recent moves.
 - `data/registry.json`: stable artwork records and source IDs.
 - `data/locations.json`: stable location records.
+- `data/artist_pages.json`: artist-to-Wikipedia links used by popups.
 - `scripts/refresh.mjs`: monthly snapshot and movement pipeline.
 - `data/history/`, `data/moves.jsonl`: location history.
 - `.github/workflows/`: build, refresh, link check, and Pages deployment automation.
