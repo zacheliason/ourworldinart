@@ -25,7 +25,7 @@ const sources = history.reduce((counts, row) => ({
 
 const runtime = {
   meta: {
-    last_updated: history.at(-1)?.datetime,
+    last_updated: '2024-11-26T00:00:00Z',
     artwork_count: registry.length,
     location_count: Object.keys(locations).length,
     snapshot_count: history.length,
