@@ -530,14 +530,12 @@ export default {
                     source: 'markers',
                     filter: ['!', ['has', 'point_count']], 
                     paint: {
-                        'circle-color': [
-                            'case',
-                            ['boolean', ['feature-state', 'active'], false],
-                            '#FF4F00',
-                            ['==', ['get', 'on_view'], true],
-                            '#FF4F00',
-                            ['boolean', ['feature-state', 'image_failed'], false],
-                            '#9a9a9a',
+                             'circle-color': [
+                             'case',
+                             ['boolean', ['feature-state', 'active'], false],
+                             '#FF4F00',
+                             ['boolean', ['feature-state', 'image_failed'], false],
+                             '#9a9a9a',
                             ['==', ['get', 'image_status'], 'available'],
                             'white',
                             '#9a9a9a'
