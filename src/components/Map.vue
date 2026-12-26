@@ -567,21 +567,21 @@ export default {
                         'line-join': 'round',
                     },
                     paint: {
-                        'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#BFC0C2'],
-                        'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3, 1.5],
+                        'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#D0D1D3'],
+                        'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3, 2],
                         'line-opacity': 1,
                         'line-blur': 0,
                     },
-                }, 'clusters');
+                });
                 map.addLayer({
                     id: 'moved-arrows',
                     type: 'fill',
                     source: 'moved-arrows',
                     paint: {
-                        'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#BFC0C2'],
+                        'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#D0D1D3'],
                         'fill-opacity': 1,
                     },
-                }, 'clusters');
+                });
                 map.addLayer({
                     id: 'moved-endpoints',
                     type: 'circle',
@@ -591,7 +591,7 @@ export default {
                         'circle-radius': ['case', ['boolean', ['feature-state', 'hover'], false], 5, 2.5],
                         'circle-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
                     },
-                }, 'clusters');
+                });
                 map.addLayer({
                     id: 'moved-dates',
                     type: 'symbol',
