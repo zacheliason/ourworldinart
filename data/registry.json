@@ -364497,5 +364497,2140 @@
     "artwork_id": "legacy:24194",
     "location_id": "legacy-location:2943",
     "source_refs": {}
+  },
+  {
+    "title": "Pioneers: Water Scene",
+    "date": 1936,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Wikipedia: in Brigham City Museum collection; medium/accession not stated | Wikipedia citing Box Elder Museum collections record [Hinc28]; museum record not directly opened.",
+    "medium": null,
+    "artwork_id": "legacy:24195",
+    "location_id": "legacy-location:2949",
+    "source_refs": {
+      "source_url": "https://en.wikipedia.org/wiki/Minerva_Teichert"
+    }
+  },
+  {
+    "title": "Handcart Pioneers",
+    "date": 1937,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "BYU Law School artwork page lists Handcart Pioneers, oil on canvas, 1937, in law school (J. Reuben Clark Building, Provo). Distinct from Church History Museum Handcart Pioneers versions (1930/1935). | POSSIBLE DUPLICATE: BYU Law lists Handcart Pioneers 1937 + Zion Ho! 1935; CHM exhibit lists Zion Ho, Handcart Pioneers 1937 — may be same canvas on loan or distinct versions; kept separate pending verification.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24196",
+    "location_id": "legacy-location:2948",
+    "source_refs": {
+      "source_url": "https://law.byu.edu/artwork/minerva-teichert"
+    }
+  },
+  {
+    "title": "Zion Ho!",
+    "date": 1935,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "BYU Law School artwork page lists Zion Ho!, oil on canvas, 1935.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24197",
+    "location_id": "legacy-location:2948",
+    "source_refs": {
+      "source_url": "https://law.byu.edu/artwork/minerva-teichert"
+    }
+  },
+  {
+    "title": "A Battle at the River Sidon",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/a994204/2147483647/strip/true/crop/640x475+0+0/resize/640x475!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Ff8%2F12%2Fa1f52b954970aae0988a9a731127%2F820038152.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: C. 1949 - 1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24198",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "A Refreshing Respite from the Wagon Train",
+    "date": 1955,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Date/medium from Artists of Utah 15 Bytes (2007) caption 'Refreshing Respite of the Wagon Train', 1955, oil on canvas, 42 x 54 in., then Stark Museum of Art; BYU News title variant used. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24199",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Alma Baptizes in the Waters of Mormon",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/40a65c1/2147483647/strip/true/crop/800x800+0+0/resize/800x800!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fd5%2F5b%2Fa09f6834435f844c3f08cf0d42db%2F820038109-pmp8qz45cypu3mwhkwi88b4kk5z72vgtgo4d35efk0.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 7/8 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24200",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Alma Overcomes Amlici",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/7952dc0/2147483647/strip/true/crop/640x476+0+0/resize/640x476!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F48%2F68%2Fdd3292c240dd9022cc6314983007%2F820038140.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24201",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Ammon Before King Limhi",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/58fa673/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fea%2F3c%2Ff61f64a54510b9dfeb91099b3981%2F820038104.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on board, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on board",
+    "artwork_id": "legacy:24202",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Ammon Saves the King’s Flocks",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/60ba4f1/2147483647/strip/true/crop/4400x3294+0+0/resize/840x629!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F55%2F90%2F60c9489c43c0b0f824eb52350c33%2F820038111.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24203",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "An Angel Appears to Alma and the Sons of Mosiah",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/04c7c63/2147483647/strip/true/crop/3300x2459+0+0/resize/840x626!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fb0%2F8a%2F3d8dbc034fd3832b7e9d5585fbff%2F820038134.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: C. 1949-1951, Oil on Board, 36 x 48 Inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on board",
+    "artwork_id": "legacy:24204",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "An Angel Flying in the Midst of Heaven",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "BYU Museum of Art caption on source page",
+    "medium": "charcoal and graphite",
+    "artwork_id": "legacy:24205",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/come-follow-me-posts/come-follow-me-august-2026"
+    }
+  },
+  {
+    "title": "Brigham Young and Party Entering Salt Lake Valley",
+    "date": 1938,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/5594867/2147483647/strip/true/crop/2560x2235+0+0/resize/840x733!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F0e%2F5c%2Fff993c007e709a2994f0dc93bd11%2F820038137-1-scaled.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1938, oil on canvas.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24206",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/artwork-of-the-week-july-19-2021/"
+    }
+  },
+  {
+    "title": "Bull Fight Sketch (Toro)",
+    "date": 1946,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1946, oil on masonite.",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24207",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/july-21-2016/"
+    }
+  },
+  {
+    "title": "Christ in America",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/a0b9a9e/2147483647/strip/true/crop/640x481+0+0/resize/640x481!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F6f%2Fd1%2Fa20c51c940efb55892d832ad9229%2F820038155.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 x 46 1/2 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24208",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Christian Converts",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/faf56e4/2147483647/strip/true/crop/640x476+0+0/resize/640x476!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F32%2Ff1%2F05883fad4f2fa3d7b8326ed1215e%2F820038145.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on board, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on board",
+    "artwork_id": "legacy:24209",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Chrysanthemums",
+    "date": null,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/5188708/2147483647/strip/true/crop/5303x4872+0+0/resize/840x772!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fbf%2F83%2Fd9e886b04710b384e774dc5dc2d9%2F240060001.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Artwork of the Week Nov 16, 2026: oil on canvas, 19 1/2 x 21 1/4 inches, gift of Alton E. and Jean Alyse Sigman, 2024. No painting date given in caption.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24210",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/artwork-of-the-week/chrysanthemums-by-minerva-teichert"
+    }
+  },
+  {
+    "title": "Day at the Rodeo",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Date/medium not stated in BYU News list. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24211",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Death of Amalickiah",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/7585880/2147483647/strip/true/crop/640x476+0+0/resize/640x476!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fef%2Ff5%2Faabf0657498ab3c39dd1e48b7701%2F820038143.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 3/4 x 47 7/8 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24212",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Defense of a Nephite City",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/fecb39a/2147483647/strip/true/crop/640x480+0+0/resize/640x480!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F63%2F99%2Ff8d4feae443eb419ae91ea8c27de%2F820038123.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24213",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Destruction on the Western Continent",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/9ce3531/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F01%2Fbf%2F6965bc7740788dd8f97f6aa4d8e1%2F820038133.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24214",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Escape of Alma’s People",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/8fff0ed/2147483647/strip/true/crop/640x478+0+0/resize/640x478!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F21%2F01%2Fc8383f9c4418bae5fbfb9a82cd24%2F820038105.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24215",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Escape of King Limhi and His People",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/654d9e8/2147483647/strip/true/crop/4400x3326+0+0/resize/840x635!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fce%2F36%2Fbfdcda1e4ccb95e1524fdee35347%2F820038120.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 7/8 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24216",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Exchange in the Foothills",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Date/medium not stated in BYU News list. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24217",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Fall Roundup",
+    "date": 1956,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/f3b594c/2147483647/strip/true/crop/1024x870+0+0/resize/840x714!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fef%2F92%2Fb912fb86aecf470777d606fd6e5c%2F010100002-1024x870.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1956, oil on canvas. Object Number: 010100002 stated on MOA page; purchased with funds provided by Amy T. Barker. | BYU Museum of Art caption on source page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24218",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/artwork-of-the-week/fall-roundup-by-minerva-teichert",
+      "accession": "010100002"
+    }
+  },
+  {
+    "title": "Flight",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/124750b/2147483647/strip/true/crop/3286x3286+549+0/resize/300x300!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fbb%2Ff9%2F9eb0b4e5491396e8331883c5bf10%2F820038129.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24219",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Four Mounted Indian Braves",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Date/medium not stated in BYU News list. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24220",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Gadianton’s Band",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/da5b01e/2147483647/strip/true/crop/640x476+0+0/resize/640x476!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fd1%2Fb9%2F0d8325984c118791cfef24c842e8%2F820038144.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on board, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on board",
+    "artwork_id": "legacy:24221",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Helaman’s Striplings/Samuel the Lamanite",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/06e5074/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fb6%2F04%2F78c2cf404bc98aabcf3734ca8637%2F820038107.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24222",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Immigrants to New York City (Jewish Refugees)",
+    "date": 1938,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "BYU Museum of Art caption on source page | MOA caption: 1938, oil on canvas.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24223",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/from-the-vault-guide"
+    }
+  },
+  {
+    "title": "Indian Night Raid",
+    "date": 1935,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Book of Mormon Art Catalog record: c.1935, oil on canvas, 45 x 68 in, Current Location Brigham Young University Museum of Art. No MOA caption found; catalog image is a placeholder, so image_url null.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24224",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://bookofmormonartcatalog.org/r_h_scripture/indian-night-raid/"
+    }
+  },
+  {
+    "title": "Jesus at the Home of Mary and Martha",
+    "date": 1935,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/8c79c3a/2147483647/strip/true/crop/515x515+143+0/resize/300x300!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F91%2F1a%2Fa02c9e6146e3ab156ed300e10dc3%2Fmary-and-martha.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: C.1935, OIL ON CANVAS. | BYU Museum of Art caption on source page; dated c.1935",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24225",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/religious-spiritual-art"
+    }
+  },
+  {
+    "title": "Journey of the Jaredites Across Asia",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/d51d70b/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Ff6%2Ffd%2F4c17705149ee861a8038fdb3c2a1%2F820038112.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on linen on masonite, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Captioned c.1949-1951; supplement text says added to series in 1952",
+    "medium": "oil on linen on masonite",
+    "artwork_id": "legacy:24226",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "King Benjamin’s Farewell Address",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/d8577cb/2147483647/strip/true/crop/798x599+0+0/resize/798x599!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F8f%2F55%2F732776a6464992cbb18dd25f58b7%2F820038128.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24227",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Lamanite Maidens",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/828b9db/2147483647/strip/true/crop/4400x3327+0+0/resize/840x635!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fbc%2Fe5%2F1cf0f64942c9aa2ba5b481ab461c%2F820038148.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24228",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Last Battle Between the Nephites and the Lamanites",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/7a1c5d4/2147483647/strip/true/crop/4400x3342+0+0/resize/840x638!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F48%2F94%2F0e5c4fed48e9868911a94a11521b%2F820038150.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24229",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Lehi in the Desert",
+    "date": 1964,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/739b8a4/2147483647/strip/true/crop/864x662+0+0/resize/840x644!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F64%2F4c%2F140edab4481e875ecff19234f567%2F080080000.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1964, oil on canvas, 81 7/16 x 103 1/16 inches. Credit/year in caption: gift of Charles and Laurie Teichert Eastwood, 2008. Later, larger Book of Mormon-topic painting (completed 1964), not one of original 42; supplement text confirms. | Captioned c.1949-1951 in supplement but text says completed 1964, later and larger than original series; Book of Mormon Art Catalog dates 1964, oil on canvas - medium/date conflict flagged",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24230",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Loading the Ship",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/45ef864/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Ffb%2Fca%2Ffaacd040417189696d867af0ef09%2F820038149.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24231",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Love Story",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/cc11eb6/2147483647/strip/true/crop/6000x4508+0+0/resize/840x631!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F21%2F5a%2F548b25284d8c8c6681e221ce709a%2Fteichertlovestory4.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24232",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Morianton’s Maidservant",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/5333fe9/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F03%2F46%2F96b299f240b3adc558a8b080df8a%2F820038142.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969.",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24233",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Moroni and the Title of Liberty",
+    "date": 1930,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/7eaea1e/2147483647/strip/true/crop/3496x2453+0+0/resize/840x589!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fd5%2F94%2F718127594e8a9c8977fa0842b9b8%2F960500000.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1930, oil on canvas, 72 x 108 inches. Credit/year in caption: 1949.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24234",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Moroni: The Last Nephite",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/663c11c/2147483647/strip/true/crop/640x475+0+0/resize/640x475!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fa2%2F0a%2F2dc5a17645d29176c1eab1b65e11%2F820038131.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24235",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Mosiah Discovers Zarahemla",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/f021142/2147483647/strip/true/crop/640x483+0+0/resize/640x483!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F22%2F53%2F3acd078d4fd9a4f44f99c3297dbe%2F820038130.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 7/8 x 47 15/16 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24236",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Mosiah Interprets the Jaredite Stone",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/b6ae8a0/2147483647/strip/true/crop/640x479+0+0/resize/640x479!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F54%2F83%2Fbe472a404b61bac7938f1b80103d%2F820038132.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24237",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Mounted Hunt",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Date/medium not stated in BYU News list. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24238",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Moving South",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/f642a92/2147483647/strip/true/crop/1024x614+0+0/resize/840x504!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F12%2F28%2F6063e9662c4aaab724a1b3313121%2F120040007-1024x614.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1949, oil on canvas. | Gift of Stark Museum of Art, Orange, Texas, 2012.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24239",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/artwork-of-the-week-september-13-2020/"
+    }
+  },
+  {
+    "title": "Nephi Bound",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/200e425/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F22%2F8c%2F12ff4bcc41f1b0f3b5ee4b446041%2F820038141.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 47 15/16 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24240",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Nephi Leads His Followers into the Wilderness",
+    "date": 1940,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/3aa7a00/2147483647/strip/true/crop/640x400+0+0/resize/640x400!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fef%2F7b%2Fd6489a5d44d89c275553ce199164%2F820038102.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1940, oil on plywood, 29 1/8 x 47 1/8 inches. Credit/year in caption: 1959. MOA Come, Follow Me supplement instead lists this title c.1949-1951, oil on masonite, 36 x 48 in.; highlights caption (c.1940, oil on plywood, 29 1/8 x 47 1/8 in., 1959) used here — possible earlier version / caption conflict, verify in eMuseum. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on plywood",
+    "artwork_id": "legacy:24241",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Nephi, the Builder, Forging Swords",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/9166531/2147483647/strip/true/crop/640x475+0+0/resize/640x475!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fd9%2F34%2F559fe5564538bedb2f0a11f33f5c%2F820038121.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 7/8 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24242",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "On the Warpath",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Date/medium not stated in BYU News list. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24243",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Queen Esther",
+    "date": 1939,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/f2cc1a3/2147483647/strip/true/crop/750x1092+0+0/resize/750x1092!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fa2%2Feb%2Fdeaf04cd42c781847b7493289252%2Fqueen-esther.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1939, oil on canvas. | One of three Queen Esther scenes. | BYU Museum of Art caption on source page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24244",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/purim-2/"
+    }
+  },
+  {
+    "title": "Record of the Jaredites",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/209f3de/2147483647/strip/true/crop/640x479+0+0/resize/640x479!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F9d%2Faf%2F7795a3514b189f100dc4d421ae96%2F820038153.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24245",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Rug Merchants",
+    "date": 1935,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/1cc6b22/2147483647/strip/true/crop/640x374+0+0/resize/640x374!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F79%2F4e%2F0958542e4d60a553f2234fc0d1cc%2F820038127-1-teichert-rug-merchants.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "BYU MOA holdings are far larger (92 paintings + 67 sketches/drawings in 2012); this file lists only individually verified titles. | MOA caption: 1935, OIL ON CANVAS. | BYU Museum of Art caption on source page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24246",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert"
+    }
+  },
+  {
+    "title": "Self-Portrait",
+    "date": 1937,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/3c8fccd/2147483647/strip/true/crop/300x300+0+0/resize/300x300!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F14%2Fdc%2F213a5ba947842ab6e519c237a86c%2Fteichert-self-portrait-300x300.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1937, graphite. Graphite, 10 5/8 x 8 3/4 inches per MOA caption.",
+    "medium": "graphite",
+    "artwork_id": "legacy:24247",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/august-28-2017/"
+    }
+  },
+  {
+    "title": "Stampede",
+    "date": 1950,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Year given in BYU News list; medium not stated there. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24248",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Stampede",
+    "date": 1959,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Year given in BYU News list; medium not stated there. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24249",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Stampede in the Canyon",
+    "date": 1956,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "One of 11 mural-sized paintings donated Dec 7, 2012 by Nelda C. and H.J. Lutcher Stark Foundation to BYU MOA (BYU News list). Year given in BYU News list; medium not stated there. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": null,
+    "artwork_id": "legacy:24250",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://news.byu.edu/news/eleven-minerva-teichert-paintings-be-donated-byu-museum-art-dec-7"
+    }
+  },
+  {
+    "title": "Standing Indian Model",
+    "date": 1915,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "BYU Magazine Winter 2008: figure-drawing sketch 'Standing Indian Model', 1915, art courtesy BYU Museum of Art. Medium not stated in text extracted.",
+    "medium": null,
+    "artwork_id": "legacy:24251",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://magazine.byu.edu/article/minerva-teichert/"
+    }
+  },
+  {
+    "title": "The Answer of Lachoneus",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/0e0ede3/2147483647/strip/true/crop/640x477+0+0/resize/640x477!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F9e%2Fd7%2F869e18ce47d78a82245e252885d6%2F820038118.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on linen on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on linen on masonite",
+    "artwork_id": "legacy:24252",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The City of Gid",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/27027be/2147483647/strip/true/crop/640x478+0+0/resize/640x478!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Ffa%2F2e%2F821d0540498d992c8abf46c6fe5f%2F820038119.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: C.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24253",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The Courting Dance",
+    "date": 1936,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/060ce0f/2147483647/strip/true/crop/1024x752+0+0/resize/840x617!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Faa%2F0e%2Fc45f890b697a3dbc2ac344dc4ee3%2F120040010-1024x752.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: c.1936, oil on canvas. | One of 11 mural-sized Stark Foundation paintings donated to BYU MOA in 2012 (Moving South, listed separately, was the 11th). Medium not stated in source.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24254",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/19878-2/"
+    }
+  },
+  {
+    "title": "The Earthquake",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/f8afeb0/2147483647/strip/true/crop/640x478+0+0/resize/640x478!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F3f%2Ff0%2F6a92e0204d5daea05e984a9b7a30%2F820038151.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24255",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The First Vision",
+    "date": 1934,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/8545204/2147483647/strip/true/crop/776x1000+0+0/resize/466x600!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F6e%2Fdf%2Fb5b89bc547fd8bcfd98a91b414a6%2F910001100.png",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1934, oil on canvas. MOA dates 1934; BYU Magazine (Winter 2008) says 1937 / hung in Montpelier, Idaho tabernacle before BYU acquisition — date conflict. | BYU Museum of Art caption on source page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24256",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/from-the-vault-2025"
+    }
+  },
+  {
+    "title": "The House of the World",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/ce5780c/2147483647/strip/true/crop/800x800+0+0/resize/800x800!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F41%2Fec%2Fdbf0db0047c9ba06fea5833f9ae4%2Fthe-house-of-the-world-teichert-scaled-pmp8rgz2ytea886jom851ombuhj654fpv4il7eny9s.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Come, Follow Me supplement caption: c.1949-1951, oil on masonite, 36 x 48 inches, BYU Museum of Art, 1969. Omitted from Highlights gallery list. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page | Dated 1949-51; BYU MOA, 1969 (acquisition year in credit line).",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24257",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/come-follow-me-book-of-mormon-study-supplement-with-minerva-teicherts-paintings"
+    }
+  },
+  {
+    "title": "The Law on the Plates of Brass",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/b53c878/2147483647/strip/true/crop/640x478+0+0/resize/640x478!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Ffd%2F6d%2F079bfe9240af81144b00bb4f257d%2F820038135.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 7/8 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24258",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The Meeting with Lamoni’s Father",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/f57901b/2147483647/strip/true/crop/640x478+0+0/resize/640x478!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F82%2F91%2Fee3602eb4a4e906825b099529035%2F820038108.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 47 15/16 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24259",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The Miracle of the Gulls",
+    "date": 1935,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/e3a9928/2147483647/strip/true/crop/1024x1024+0+0/resize/840x840!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fe2%2F7c%2F040487c844cc945b2d6ffb2b4de8%2Fcfm-march3-1-1024x1024.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: c.1935, oil on canvas. | BYU Museum of Art caption on source page; dated c.1935 | Date c.1935; gift of Flora Sundberg, 1936.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24260",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/november-23-2017/"
+    }
+  },
+  {
+    "title": "The Promised Land",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/8a04fcb/2147483647/strip/true/crop/4953x3724+0+0/resize/840x632!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F45%2F0c%2F6959ae72434b83d3e6aa2c1cb136%2F820038147.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 41 5/8 x 53 11/16 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24261",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The Sacrament",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/48aa0a6/2147483647/strip/true/crop/640x476+0+0/resize/640x476!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F0d%2F66%2F08f326fa431ca9875395b63ed5ad%2F820038106.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24262",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The Ship of Hagoth",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/31e6ad2/2147483647/strip/true/crop/640x478+0+0/resize/640x478!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F28%2Ffb%2Fe4066865435d8959cb7ce47b37d7%2F820038146.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24263",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "The Three Wise Men",
+    "date": 1937,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/115eede/2147483647/strip/true/crop/750x988+0+0/resize/750x988!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F9e%2F73%2F4580a5cf87712ef3096e1f42522e%2Fthe-three-wisemen2.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1937, oil on canvas. | BYU Museum of Art caption on source page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24264",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/artwork-of-the-week-2020-january-5/"
+    }
+  },
+  {
+    "title": "The Title of Liberty",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/934fe2a/2147483647/strip/true/crop/640x479+0+0/resize/640x479!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F37%2F0b%2F7cbc54654879a1b1fa8d37961858%2F820038154.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24265",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "They Who Had Taken Us Captive Required of Us A Song, Psa. 137",
+    "date": 1939,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/0831bf1/2147483647/strip/true/crop/300x300+0+0/resize/300x300!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F0c%2F93%2F10c0220ca8e5040fb5ef0b7b9c6b%2Fminerva-teichert-they-who-had-taken-us-captive-required-of-us-a-song-psa-137-300x300.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1939, oil on canvas.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24266",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/come-follow-me-posts/come-follow-me-september-2026"
+    }
+  },
+  {
+    "title": "Touch Me Not",
+    "date": 1937,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/59895ee/2147483647/strip/true/crop/2433x3209+0+0/resize/840x1108!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F0a%2F2c%2Fb8c622cb43cabb34f860a4aa8206%2F990120000.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1937, oil on canvas.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24267",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/p-24701"
+    }
+  },
+  {
+    "title": "Treachery of Amalickiah",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/c28c4dc/2147483647/strip/true/crop/4400x3306+0+0/resize/840x631!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F95%2F6f%2F6aa7109f4a34b403a2356a84f8e2%2F820038124.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 35 15/16 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24268",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Treasures in Exchange for the Plates of Brass",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/ec792dc/2147483647/strip/true/crop/4400x3337+0+0/resize/840x637!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F3c%2F2b%2F0fa14fa7461fbacbba68d0cd4dd9%2F820038110.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24269",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Trial of Abinadi",
+    "date": 1949,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/532615d/2147483647/strip/true/crop/4400x3325+0+0/resize/840x635!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2F07%2Ff3%2F599ad58548f29469bae5d870f2c1%2F820038139.jpeg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA Book of Mormon Highlights caption: c.1949-1951, oil on masonite, 36 x 48 inches. Credit/year in caption: 1969. | Book of Mormon series, captioned c.1949-1951, oil on masonite, 36x48 in, BYU Museum of Art, 1969 (accession year as captioned, not inventory no.); image on source page; title spelled 'Abinidi' in BYU caption, 'Abinadi' elsewhere",
+    "medium": "oil on masonite",
+    "artwork_id": "legacy:24270",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/minerva-teichert-book-of-mormon-highlights"
+    }
+  },
+  {
+    "title": "Washday on the Plains",
+    "date": 1938,
+    "image": "https://brightspotcdn.byu.edu/dims4/default/4f616de/2147483647/strip/true/crop/1024x467+0+0/resize/840x383!/quality/90/?url=https%3A%2F%2Fbrigham-young-brightspot-us-east-2.s3.us-east-2.amazonaws.com%2Fb0%2F10%2Fe76c44d259314789c21f3b4a3b02%2F980380000-1-1024x467.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA caption: 1938, oil on canvas. | BYU Museum of Art caption on source page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24271",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/artwork-of-the-week-june-21/"
+    }
+  },
+  {
+    "title": "Rescue of the Lost Lamb",
+    "date": 1939,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Date c.1939. Location claim from commercial gallery only; not corroborated on churchofjesuschrist.org in this pass.",
+    "medium": null,
+    "artwork_id": "legacy:24272",
+    "location_id": "legacy-location:2946",
+    "source_refs": {
+      "source_url": "https://minervateichertgallery.com/minerva-teichert-art-gallery/p/rescue-of-the-lost-lamb-minerva-teichert"
+    }
+  },
+  {
+    "title": "Christ Visits the Nephites",
+    "date": 1956,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Canvas painting (medium not stated in source); donated via Deseret Industries, Mesa AZ c.2009, conserved and exhibited at CHM 2024.",
+    "medium": null,
+    "artwork_id": "legacy:24273",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://newsroom.churchofjesuschrist.org/article/minerva-teichert-painting-dropped-off-at-di-church-history-museum"
+    }
+  },
+  {
+    "title": "Christ in a Red Robe",
+    "date": 1945,
+    "image": "https://www.churchofjesuschrist.org/imgs/17b96beb19ca11eea7fbeeeeac1e71026bd20bcb/pct:0,5,100,90/!1440%2C810/0/default",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Featured in 2023-24 CHM exhibition; formerly Denver First Ward meetinghouse, fire-damaged 1964. | 1945 letter describes painting it; formerly Denver First Ward meetinghouse; Church History Museum exhibit - current post-exhibit location not stated, Church stewardship assumed from exhibit/conservation page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24274",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/minerva-teichert/6?lang=eng"
+    }
+  },
+  {
+    "title": "Christ's Entry into Jerusalem",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Commissioned 1916 by American Falls/Aberdeen, Idaho United Methodist Church; acquired by Museum of Church History and Art, reported 1993. Current display/storage not verified.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24275",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.thechurchnews.com/1993/4/3/23258536/museum-gains-two-religious-masterworks-of-lds-artist/"
+    }
+  },
+  {
+    "title": "Covered Wagon Pioneers",
+    "date": 1935,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Hotel Utah President's Suite mural pair; credit line 'Courtesy Church History Museum' in BYU Studies. | Captioned courtesy Church History Museum in BYU Studies article by museum curator; Handcart 1935 is distinct larger version from 1930 painting",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24276",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://byustudies.byu.edu/article/i-have-dreamed-with-her"
+    }
+  },
+  {
+    "title": "Esther Before the King",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Commissioned 1916; acquired by Museum of Church History and Art, reported 1993. Distinct from 1939 Queen Esther at BYU MOA.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24277",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.thechurchnews.com/1993/4/3/23258536/museum-gains-two-religious-masterworks-of-lds-artist/"
+    }
+  },
+  {
+    "title": "Handcart Pioneers",
+    "date": 1930,
+    "image": "https://www.churchofjesuschrist.org/imgs/7ce104e715f011ee9cd3eeeeac1eb6097497720e/pct:0,5,100,90/!1440%2C810/0/default",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Tithing donation 1929 per museum page (painting dated 1930); distinct from 1935 Handcart Pioneers. | Church History Museum online exhibit (With This Covenant in My Heart, 2023-24); donated to Church 1929 per page - date discrepancy vs 1930 caption in BYU Studies",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24278",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/minerva-teichert/8?lang=eng"
+    }
+  },
+  {
+    "title": "Handcart Pioneers",
+    "date": 1935,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Hotel Utah President's Suite mural pair; credit line 'Courtesy Church History Museum' in BYU Studies (curator-authored). Distinct from 1930 version. | Captioned courtesy Church History Museum in BYU Studies article by museum curator; Handcart 1935 is distinct larger version from 1930 painting",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24279",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://byustudies.byu.edu/article/i-have-dreamed-with-her"
+    }
+  },
+  {
+    "title": "Madonna of 1847",
+    "date": 1935,
+    "image": "https://www.churchofjesuschrist.org/imgs/3015f88215ee11eeb371eeeeac1eb09c81a64c3c/full/!672%2C415/0/default",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Also called Madonna at Dawn; formerly hung at South Cache High/Middle School, Hyrum; conserved 2023. | Also called Madonna at Dawn; formerly South Cache High/Middle School, Hyrum; conserved 2023 for Church History Museum exhibit; title year is subject, not assumed creation date",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24280",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/minerva-teichert/5?lang=eng"
+    }
+  },
+  {
+    "title": "Manti Temple North Wall World Room Mural Study Sketch",
+    "date": 1947,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Study for Manti Temple World Room mural; credit line 'Courtesy Church History Museum'. | Captioned courtesy Church History Museum in BYU Studies article by museum curator; Handcart 1935 is distinct larger version from 1930 painting",
+    "medium": "watercolor and graphite on paper",
+    "artwork_id": "legacy:24281",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://byustudies.byu.edu/article/i-have-dreamed-with-her"
+    }
+  },
+  {
+    "title": "Portrait of Alice Merrill Horne",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Captioned courtesy Church History Museum in BYU Studies article by museum curator; Handcart 1935 is distinct larger version from 1930 painting",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24282",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://byustudies.byu.edu/article/i-have-dreamed-with-her"
+    }
+  },
+  {
+    "title": "Restoration of the Melchizedek Priesthood (fragment)",
+    "date": 1934,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Fragment only (19.5 x 72.5 in); remainder destroyed in 2010 Provo Tabernacle fire; originally painted with a First Vision scene for Montpelier Idaho Tabernacle. | Painted for Montpelier Idaho Tabernacle 1934, moved Provo Tabernacle 1952, almost completely destroyed in 2010 fire; charred fragment exhibited Church History Museum 2023-24",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24283",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/minerva-teichert/1?lang=eng"
+    }
+  },
+  {
+    "title": "Saved by Seagulls",
+    "date": 1931,
+    "image": "https://www.churchofjesuschrist.org/imgs/a88dcd790fa511eeb9ebeeeeac1ed982a0d35376/pct:0,3.3,100,56.3/!1440%2C810/0/default",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Dated 1931-1937 by museum; date field is start year. Sold 1937 per Church Newsroom conservation account. | Dated 1931-1937 on page; repainted before 1937 over earlier gull painting",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24284",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/minerva-teichert/4?lang=eng"
+    }
+  },
+  {
+    "title": "Zion Ho, Handcart Pioneers",
+    "date": 1937,
+    "image": "https://www.churchofjesuschrist.org/imgs/ad8810640fa511ee9e3eeeeeac1e9222f794e04f/pct:0,5,100,90/!1440%2C810/0/default",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Church History Museum online exhibit; no year in retrieved text | POSSIBLE DUPLICATE: BYU Law lists Handcart Pioneers 1937 + Zion Ho! 1935; CHM exhibit lists Zion Ho, Handcart Pioneers 1937 — may be same canvas on loan or distinct versions; kept separate pending verification.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24285",
+    "location_id": "legacy-location:2945",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/minerva-teichert/7?lang=eng"
+    }
+  },
+  {
+    "title": "The Spinner",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Offered in 2018 district auction, did not sell, remained in district collection per 2018 report; current status not verified.",
+    "medium": null,
+    "artwork_id": "legacy:24286",
+    "location_id": "legacy-location:2950",
+    "source_refs": {
+      "source_url": "https://artistsofutah.org/15Bytes/revisiting-the-logan-art-auction/"
+    }
+  },
+  {
+    "title": "World Room of the Manti Temple",
+    "date": 1947,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "in-situ mural. c.4,000 sq ft, four walls; assisted by Frank Stevens and Nancy Taylor Stevens; conserved 2021-24, retained in place; corroborated by Church Newsroom 2024. | IN-SITU mural, ~4,000 sq ft World Room; retained in place after 2021 renovation reversal, conserved 2021-24 (Wikipedia); medium not stated on opened page",
+    "medium": "oil on canvas murals treated with casein and beeswax",
+    "artwork_id": "legacy:24287",
+    "location_id": "legacy-location:2951",
+    "source_refs": {
+      "source_url": "https://www.centerforlatterdaysaintarts.org/study-lesson-d-teensadults-belnap"
+    }
+  },
+  {
+    "title": "Not Alone",
+    "date": 1920,
+    "image": "https://www.churchofjesuschrist.org/imgs/9c9c302d15f011ee93afeeeeac1e4732cd93ad8b/full/!672%2C528/0/default",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "In temple (not in-situ mural; movable canvas). Commissioned for Pocatello chapel 1920, conserved 2021 and moved to Pocatello Temple. | In-situ church building (temple), not museum; conserved 2021 and moved to Pocatello Temple per Church page",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24288",
+    "location_id": "legacy-location:2952",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/not-alone?lang=eng"
+    }
+  },
+  {
+    "title": "Hereford Roundup",
+    "date": 1956,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Museum acquisition through trade; not currently on view per record. | Springville Museum of Art online collection kiosk listing (search-indexed page); no accession/image retrieved",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24289",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/info?query=Portfolios%20%3D%20%22159%22&sort=61&page=635",
+      "accession": "2002.009"
+    }
+  },
+  {
+    "title": "Indian Captives at Night",
+    "date": 1939,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Gift from Lund Wassmer Collection trust; not currently on view per record. Source URL simplified from indexed record URL. | Springville Museum of Art online collection kiosk listing (search-indexed page); no accession/image retrieved",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24290",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/info?query=Portfolios%20%3D%20%22154%22&sort=0&page=564",
+      "accession": "1988.077"
+    }
+  },
+  {
+    "title": "Indian Raiding Party",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Dated 1930s in list.",
+    "medium": "watercolor",
+    "artwork_id": "legacy:24291",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/list?records=25&query=portfolios%20%3D%20%22154%22&sort=7&page=81"
+    }
+  },
+  {
+    "title": "Indians from story 'Myrtle Ann's task'",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Dated 1940s in list; title punctuation as in list.",
+    "medium": "pencil",
+    "artwork_id": "legacy:24292",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/list?records=25&query=portfolios%20%3D%20%22154%22&sort=7&page=81"
+    }
+  },
+  {
+    "title": "Jesus Christ is the God of that Land",
+    "date": 1948,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Utah Collection list; accession not retrieved (direct kiosk returned 503, cached list used). | Springville Museum of Art online collection kiosk listing (search-indexed page); no accession/image retrieved",
+    "medium": "oil on board",
+    "artwork_id": "legacy:24293",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/list?records=25&query=portfolios%20%3D%20%22154%22&sort=7&page=81"
+    }
+  },
+  {
+    "title": "Study for Indian Captives",
+    "date": 1938,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "",
+    "medium": "pencil on paper",
+    "artwork_id": "legacy:24294",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/list?records=25&query=portfolios%20%3D%20%22154%22&sort=7&page=81"
+    }
+  },
+  {
+    "title": "Turkey and Grasshopper",
+    "date": 1900,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Date c.1900 in list.",
+    "medium": "pencil",
+    "artwork_id": "legacy:24295",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/list?records=25&query=portfolios%20%3D%20%22154%22&sort=7&page=81"
+    }
+  },
+  {
+    "title": "Cache",
+    "date": 1934,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Monumental canvas/mural of Captain Bonneville in Cache Valley; donated 2024 (Franzen/Robinson families). Listed on Utah State Capitol 1st floor in 2026 Capitol art map.",
+    "medium": null,
+    "artwork_id": "legacy:24296",
+    "location_id": "legacy-location:2953",
+    "source_refs": {
+      "source_url": "https://le.utah.gov/interim/2025/pdf/00004390.pdf"
+    }
+  },
+  {
+    "title": "Battle of the Bulls",
+    "date": 1946,
+    "image": "https://umfa.utah.edu/wp-content/uploads/2025/05/UMFA2004.2.1.jpg",
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Date ca.1946. | Wikipedia Legacy section: UMFA owns two Teicherts, this dated c.1946; medium/accession not stated",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24297",
+    "location_id": "legacy-location:1359",
+    "source_refs": {
+      "source_url": "https://umfa.utah.edu/third-saturday-online/3d-landscapes/",
+      "accession": "UMFA2004.2.1"
+    }
+  },
+  {
+    "title": "Market Girl",
+    "date": 1912,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Wikipedia Legacy section: UMFA owns two Teicherts, this dated c.1912; medium/accession not stated | Date circa 1912; Wikipedia citing UMFA Argus collection (portal not directly searchable in this pass). UMFA said to own exactly two Teicherts.",
+    "medium": null,
+    "artwork_id": "legacy:24298",
+    "location_id": "legacy-location:1359",
+    "source_refs": {
+      "source_url": "https://en.wikipedia.org/wiki/Minerva_Teichert"
+    }
+  },
+  {
+    "title": "Jim Bridger Meets the Indians",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Minerva Teichert",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "On display Capitol 1st floor per 2026 map; ownership (state vs loan) not stated in source opened.",
+    "medium": null,
+    "artwork_id": "legacy:24299",
+    "location_id": "legacy-location:2954",
+    "source_refs": {
+      "source_url": "https://utahstatecapitol.utah.gov/wp-content/uploads/2026-4.28-Capitol-Art-Exhibits-Map.pdf"
+    }
+  },
+  {
+    "title": "Nativity",
+    "date": 2006,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "89x204 in; gift of anonymous donor 2011; permanent collection, on view year-round. Movable painting (not in-situ mural).",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24300",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/come-follow-me-posts/come-follow-me-december-2025"
+    }
+  },
+  {
+    "title": "Sleeping Musicians",
+    "date": 2001,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA lists as permanent-collection addition via Burnham family; artist made several same-title versions 2000-2001, exact version/date uncertain.",
+    "medium": null,
+    "artwork_id": "legacy:24301",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/blog/the-museum-honors-the-legacy-of-lewis-burnham"
+    }
+  },
+  {
+    "title": "Cat Gift",
+    "date": 2001,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "MOA permanent collection via Burnham family; date as given in MOA post.",
+    "medium": null,
+    "artwork_id": "legacy:24302",
+    "location_id": "legacy-location:2646",
+    "source_refs": {
+      "source_url": "https://moa.byu.edu/blog/the-museum-honors-the-legacy-of-lewis-burnham"
+    }
+  },
+  {
+    "title": "Fallen Icarus in the Park",
+    "date": 1988,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Gift from artist; not currently on view.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24303",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/info?query=Artist_Maker%20%3D%20%22397%22&sort=0",
+      "accession": "1990.038"
+    }
+  },
+  {
+    "title": "Flight Practice with Instructor",
+    "date": 2000,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Title also rendered 'Flight practice with instruction'; in Springville webkiosk artist list (6 works). Accession not captured (webkiosk 503 via curl).",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24304",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://www.kershisnik.com/where-to-see"
+    }
+  },
+  {
+    "title": "Massacre of the Innocents",
+    "date": 2006,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "c.2006; gift of Valton and Shari King; not on view.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24305",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/info/4493?sort=0",
+      "accession": "2015.023"
+    }
+  },
+  {
+    "title": "Fish Dance",
+    "date": 2015,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Spring Salon acquisition per webkiosk portfolio.",
+    "medium": "bronze",
+    "artwork_id": "legacy:24306",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/list?records=25&query=Portfolios%20%3D%20%22180%22&sort=9&page=4"
+    }
+  },
+  {
+    "title": "Iappo makes me Nervous",
+    "date": 1995,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "c.1995-96; created with Joe Adams; gift of the artists.",
+    "medium": "mixed media",
+    "artwork_id": "legacy:24307",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/info/8805?query=_id%20%3D%20%22all%22&sort=61&page=2563",
+      "accession": "2020.024"
+    }
+  },
+  {
+    "title": "Angels and Cars",
+    "date": 1998,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Created with Joe Adams; museum purchase 1999.",
+    "medium": "mixed media on paper",
+    "artwork_id": "legacy:24308",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://webkiosk.springvilleutah.gov/objects-1/info/8806?sort=0",
+      "accession": "2020.023"
+    }
+  },
+  {
+    "title": "Acrobat and Dog",
+    "date": 1992,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Gift of The Phillips Collection; no image on record.",
+    "medium": "Oil on canvas",
+    "artwork_id": "legacy:24309",
+    "location_id": "legacy-location:2955",
+    "source_refs": {
+      "source_url": "https://artmuseum-collection.usu.edu/objects-1/info/3271?query=keywordPath%20%3D%20%22GW%22%20and%20Disp_Obj_Type%20%3D%20%22Painting%22%20and%20Disp_Maker_1%20%3D%20%22Brian%20Kershisnik%22&sort=52&page=1",
+      "accession": "1999.68"
+    }
+  },
+  {
+    "title": "Flight Practice",
+    "date": 1997,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Gift of Driek and Michael Zirinsky; early version of flying-lesson motif, distinct from Springville 2000 painting.",
+    "medium": "Oil on paper",
+    "artwork_id": "legacy:24310",
+    "location_id": "legacy-location:2955",
+    "source_refs": {
+      "source_url": "https://artmuseum-collection.usu.edu/objects-1/info/5699?query=_ID%20%3D%20%22ALL%22&sort=9&page=1785",
+      "accession": "2020.3.10"
+    }
+  },
+  {
+    "title": "She Will Find What Is Lost",
+    "date": 2012,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "132x96 in; Church acquired 2018 via partial gift/sale after 2014 loan; hangs in Conference Center. Some sources date completion 2013.",
+    "medium": "Oil on canvas",
+    "artwork_id": "legacy:24311",
+    "location_id": "legacy-location:2946",
+    "source_refs": {
+      "source_url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/exhibits/work-and-wonder/list-of-artwork?lang=eng"
+    }
+  },
+  {
+    "title": "Welsh Poet with a Dog (Portrait of Leslie Norris)",
+    "date": 1994,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Also titled 'A Young Welsh Poet With a Dancing Dog'; bought by Utah Arts Council from 1994 Statewide Annual for State Fine Art Collection.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24312",
+    "location_id": "legacy-location:2953",
+    "source_refs": {
+      "source_url": "https://artistsofutah.org/15Bytes/if-you-dont-buy-it-we-will/"
+    }
+  },
+  {
+    "title": "The Work of Many (left panel)",
+    "date": 2022,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "204x96 in; commissioned 2022, in-situ corporate lobby display; plus 20 large drawings (titles unknown, excluded).",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24313",
+    "location_id": "legacy-location:2956",
+    "source_refs": {
+      "source_url": "https://www.kershisnik.com/where-to-see"
+    }
+  },
+  {
+    "title": "The Work of Many (right panel)",
+    "date": 2022,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "204x96 in; commissioned 2022, in-situ corporate lobby display.",
+    "medium": "oil on canvas",
+    "artwork_id": "legacy:24314",
+    "location_id": "legacy-location:2956",
+    "source_refs": {
+      "source_url": "https://www.kershisnik.com/where-to-see"
+    }
+  },
+  {
+    "title": "[Untitled — Tanner Dance / College of Education commission 1 of 2]",
+    "date": 2014,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "State of Utah Public Art Program commission, two large paintings for building interior; titles not published in sources found.",
+    "medium": null,
+    "artwork_id": "legacy:24315",
+    "location_id": "legacy-location:2957",
+    "source_refs": {
+      "source_url": "https://www.kershisnik.com/cv2"
+    }
+  },
+  {
+    "title": "[Untitled — Tanner Dance / College of Education commission 2 of 2]",
+    "date": 2014,
+    "image": null,
+    "style": null,
+    "artist": "Brian Kershisnik",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "See commission 1 note.",
+    "medium": null,
+    "artwork_id": "legacy:24316",
+    "location_id": "legacy-location:2957",
+    "source_refs": {
+      "source_url": "https://www.kershisnik.com/cv2"
+    }
+  },
+  {
+    "title": "Ocean Heart",
+    "date": 2021,
+    "image": null,
+    "style": null,
+    "artist": "Colby Sanford",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "Listed in Springville Museum of Art's online collection database (Utah Collection portfolio; also 2022 Acquisitions portfolio) as 'Ocean Heart', Sanford, Colby Adams, acrylic on panel, 2021. Movable painting. No accession number or image exposed in the list view. Also shown in the museum's Contemporary Portraiture exhibition Aug 27, 2026-Jul 23, 2027.",
+    "medium": "acrylic on panel",
+    "artwork_id": "legacy:24317",
+    "location_id": "legacy-location:2947",
+    "source_refs": {
+      "source_url": "https://museum.springvilleutah.gov/objects-1/list?records=25&query=Portfolios%20%3D%20%22347%22&sort=0"
+    }
+  },
+  {
+    "title": "Patchwork Sky",
+    "date": null,
+    "image": null,
+    "style": null,
+    "artist": "Colby Sanford",
+    "use_date": 0,
+    "description": null,
+    "period": null,
+    "Notes": "Artist CV (corroborated by Meyer Gallery bio) records '2022 Purchase Award, Patchwork Sky, State of Utah Alice Merrill Horne Art Collection'. The state collection has no public per-object database found; works are displayed in state buildings (Governor's Mansion, State Capitol, Scott Matheson Courthouse) or stored by Utah Division of Arts & Museums in Salt Lake City, so city is the collection's home, not a verified display location. Creation year and medium not stated in sources found; do not assume 2022 is the painting date. Movable painting.",
+    "medium": null,
+    "artwork_id": "legacy:24318",
+    "location_id": "legacy-location:2953",
+    "source_refs": {
+      "source_url": "https://www.colbyasanford.com/page-cv"
+    }
+  },
+  {
+    "title": "How This Branch Twists and Turns",
+    "date": 2021,
+    "image": null,
+    "style": null,
+    "artist": "Colby Sanford",
+    "use_date": 1,
+    "description": null,
+    "period": null,
+    "Notes": "IN-SITU mural, not movable. Painted for Downtown Provo's monthly mural program, completed for the Oct 1, 2021 Art Stroll (BYU Daily Universe, Oct 19, 2021; Artists of Utah documented it at 198 W. Center Street in 2021). UTA Provo-Orem Art Crawl lists it at 20 N. Freedom Blvd., western wall of Joey's, best viewed from Utah Valley Convention Center courtyard. Depicts two children in a tree. Image exists on UTA page but is a credited photo (Amber Sorensen), not museum/Wikimedia, so image_url left null per instructions.",
+    "medium": "mural (exterior wall painting)",
+    "artwork_id": "legacy:24319",
+    "location_id": "legacy-location:2958",
+    "source_refs": {
+      "source_url": "https://www.rideuta.com/Rider-Info/Fun-in-Transit/Provo-Orem-Art-Crawl-Guide"
+    }
   }
 ]

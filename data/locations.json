@@ -20641,5 +20641,103 @@
     "longitude": 5.324534,
     "name": "KODE Art Museums and Composer Homes, Bergen, Norway",
     "header": "KODE Art Museums and Composer Homes, Bergen, Norway"
+  },
+  "legacy-location:2945": {
+    "location_id": "legacy-location:2945",
+    "latitude": 40.7710661,
+    "longitude": -111.8943491,
+    "name": "Church History Museum, Salt Lake City, UT, US",
+    "header": "Salt Lake City, United States"
+  },
+  "legacy-location:2946": {
+    "location_id": "legacy-location:2946",
+    "latitude": 40.7725907,
+    "longitude": -111.8923229,
+    "name": "LDS Conference Center, Salt Lake City, UT, US",
+    "header": "Salt Lake City, United States"
+  },
+  "legacy-location:2947": {
+    "location_id": "legacy-location:2947",
+    "latitude": 40.160567,
+    "longitude": -111.6083473,
+    "name": "Springville Museum of Art, Springville, UT, US",
+    "header": "Springville, United States"
+  },
+  "legacy-location:2948": {
+    "location_id": "legacy-location:2948",
+    "latitude": 40.2498073,
+    "longitude": -111.6499458,
+    "name": "J. Reuben Clark Law School, Brigham Young University, Provo, UT, US",
+    "header": "Provo, United States"
+  },
+  "legacy-location:2949": {
+    "location_id": "legacy-location:2949",
+    "latitude": 41.5110434,
+    "longitude": -112.0154991,
+    "name": "Brigham City Museum of Art & History, Brigham City, UT, US",
+    "header": "Brigham City, United States"
+  },
+  "legacy-location:2950": {
+    "location_id": "legacy-location:2950",
+    "latitude": 41.7313063,
+    "longitude": -111.834914,
+    "name": "Logan City School District, Logan, UT, US",
+    "header": "Logan, United States"
+  },
+  "legacy-location:2951": {
+    "location_id": "legacy-location:2951",
+    "latitude": 39.2731655,
+    "longitude": -111.6337817,
+    "name": "Manti Utah Temple, Manti, UT, US",
+    "header": "Manti, United States"
+  },
+  "legacy-location:2952": {
+    "location_id": "legacy-location:2952",
+    "latitude": 42.915178,
+    "longitude": -112.4063997,
+    "name": "Pocatello Idaho Temple, Pocatello, ID, US",
+    "header": "Pocatello, United States"
+  },
+  "legacy-location:2953": {
+    "location_id": "legacy-location:2953",
+    "latitude": 40.7773958,
+    "longitude": -111.8882173,
+    "name": "State of Utah Alice Merrill Horne Art Collection, Salt Lake City, UT, US",
+    "header": "Salt Lake City, United States"
+  },
+  "legacy-location:2954": {
+    "location_id": "legacy-location:2954",
+    "latitude": 40.7773958,
+    "longitude": -111.8882173,
+    "name": "Utah State Capitol, Salt Lake City, UT, US",
+    "header": "Salt Lake City, United States"
+  },
+  "legacy-location:2955": {
+    "location_id": "legacy-location:2955",
+    "latitude": 41.7432464,
+    "longitude": -111.8061508,
+    "name": "Nora Eccles Harrison Museum of Art, Utah State University, Logan, UT, US",
+    "header": "Logan, United States"
+  },
+  "legacy-location:2956": {
+    "location_id": "legacy-location:2956",
+    "latitude": 40.6079451,
+    "longitude": -111.918164,
+    "name": "Zions Technology Center, Midvale, UT, US",
+    "header": "Midvale, United States"
+  },
+  "legacy-location:2957": {
+    "location_id": "legacy-location:2957",
+    "latitude": 40.7629315,
+    "longitude": -111.8415913,
+    "name": "Beverley Taylor Sorenson Arts and Education Complex, University of Utah, Salt Lake City, UT, US",
+    "header": "Salt Lake City, United States"
+  },
+  "legacy-location:2958": {
+    "location_id": "legacy-location:2958",
+    "latitude": 40.2340583,
+    "longitude": -111.6621118,
+    "name": "Joey's, 20 N. Freedom Blvd., Provo, UT, US",
+    "header": "Provo, United States"
   }
 }

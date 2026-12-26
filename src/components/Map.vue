@@ -37,27 +37,12 @@
                 </option>
             </datalist>
         </div>
-        <div id="moved-filter-section" v-if="show_tab">
-            <label class="moved-filter">
-                <input type="checkbox" v-model="showMoved">
-                <span>Show moved works</span>
-            </label>
-        </div>
         <div id="filter-tab" v-if="show_tab" @click="() => show_tab=false" title="click to minimize">
             <p>Click on individual artpieces (the white circles) to pull up metadata associated with each one. The artworks on the map continually filter as you type inside the artists box.</p>
             <p>This map is a snapshot of locations of works I could find or scrape from public sources (museum open-data APIs, Wikidata, Wikipedia). Each work links to the source used for its location. Treat every pin as “last seen here” rather than “definitely here today”—artpieces are frequently bought, in storage, in conservation, or on loan, or transferred.</p>
             <p>Images are public-domain or openly licensed where shown and credited to their source. a “no image found” tile means the image is missing or its source link has fallen to internet decay.</p>
             <p id="about">I built this map because I kept wishing I knew where to find paintings by Marc Chagall!</p>
             <p>The color theme for this website is <a target="_blank" href='https://en.wikipedia.org/wiki/International_orange'>International Orange</a>; the type is set in <span class='key' style='padding-right:0;'><a target="_blank" href='https://en.wikipedia.org/wiki/Futura_(typeface)'>Futura</a></span> and <span style="font-style:italic"><a target="_blank" href='https://en.wikipedia.org/wiki/Mrs_Eaves'>Mrs Eaves</a></span>.</p>
-            <section v-if="moves.length" class="recent-moves">
-                <h3>Recently moved</h3>
-                <p v-for="move in moves.slice().reverse().slice(0, 10)" :key="`${move.artwork_id}-${move.datetime}`">
-                    <strong>{{ move.artwork_id }}</strong><br>
-                    {{ locationName(move.from_location_id) }} → {{ locationName(move.to_location_id) }}<br>
-                    <small>{{ formatDate(move.datetime) }}</small>
-                </p>
-            </section>
-            
             <div class="icons">
                 <a href="https://github.com/zacheliason" title="Zach Eliason Github"><i class="fa-brands fa-github"></i></a>
                 <a href="https://github.com/zacheliason/ourworldinart" title="Source code"><i class="fa fa-code"></i></a>
@@ -86,7 +71,7 @@ export default {
             locations: null,
             desktopSearchQuery: '',
             mobileSearchQuery: '',
-            showMoved: false,
+            showMoved: new URLSearchParams(window.location.search).get('show_moved_pieces') === 'true',
             moves: [],
             debouncedSearchQuery: '',
             artistSearchQuery: '',
@@ -241,7 +226,7 @@ export default {
 
         initializeMapWhenReady() {
             if (!this.artworks || !this.locations || this.map) return
-            const joinedArtworks = this.join_location(this.artworks, this.locations)
+            const joinedArtworks = this.join_location(this.filterMoved(this.artworks), this.locations)
             this.initMap(this.to_geojson(this.jitter(joinedArtworks)))
         },
 
@@ -769,7 +754,7 @@ export default {
                     const length = Math.max(Math.hypot(tangent[0], tangent[1]), 0.01);
                     const unit = [tangent[0] / length, tangent[1] / length];
                     const perpendicular = [-unit[1], unit[0]];
-                    const size = Math.min(Math.max(distance * 0.035, 0.012), 0.18);
+                    const size = Math.min(Math.max(distance * 0.012, 0.003), 0.025);
                     const base = [point[0] - unit[0] * size * 1.4, point[1] - unit[1] * size * 1.4];
                     return {
                         type: 'Feature',
@@ -985,32 +970,6 @@ img {
 
 .last-updated.popup-open {
     display: none;
-}
-
-.moved-filter {
-    display: flex;
-    align-items: center;
-    margin: 0;
-    color: white;
-    font-family: 'futura-pt', sans-serif;
-    font-size: .8rem;
-    text-transform: uppercase;
-}
-
-.moved-filter input {
-    width: auto !important;
-    margin: 0 .55rem 0 0;
-    accent-color: #FF4F00;
-}
-
-#moved-filter-section {
-    flex: 0 0 auto;
-    width: 100%;
-    box-sizing: border-box;
-    padding: .8rem 2rem;
-    color: white;
-    background-color: rgba(125, 125, 125, .95);
-    border-bottom: 1px solid #cfcfcf;
 }
 
 .recent-moves h3 {
@@ -1350,11 +1309,6 @@ body, html {
     #filter-box {
         background-color: grey;
         border-radius: 0 !important;
-    }
-
-    #moved-filter-section {
-        width: 100vw;
-        padding: .8rem 1em;
     }
 
     input {
