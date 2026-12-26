@@ -754,8 +754,12 @@ export default {
                     const length = Math.max(Math.hypot(tangent[0], tangent[1]), 0.01);
                     const unit = [tangent[0] / length, tangent[1] / length];
                     const perpendicular = [-unit[1], unit[0]];
-                    const size = Math.min(Math.max(distance * 0.012, 0.003), 0.025);
-                    const base = [point[0] - unit[0] * size * 1.4, point[1] - unit[1] * size * 1.4];
+                    // Keep the arrowhead visually subordinate to the path. The
+                    // previous distance-based size made long moves overwhelm the
+                    // line and the wide base read as an uneven wedge.
+                    const size = Math.min(Math.max(distance * 0.0008, 0.00006), 0.00014);
+                    const base = [point[0] - unit[0] * size, point[1] - unit[1] * size];
+                    const halfWidth = size * 0.28;
                     return {
                         type: 'Feature',
                         id: index,
@@ -764,8 +768,8 @@ export default {
                             type: 'Polygon',
                             coordinates: [[
                                 [point[0] + unit[0] * size, point[1] + unit[1] * size],
-                                [base[0] + perpendicular[0] * size * 0.7, base[1] + perpendicular[1] * size * 0.7],
-                                [base[0] - perpendicular[0] * size * 0.7, base[1] - perpendicular[1] * size * 0.7],
+                                [base[0] + perpendicular[0] * halfWidth, base[1] + perpendicular[1] * halfWidth],
+                                [base[0] - perpendicular[0] * halfWidth, base[1] - perpendicular[1] * halfWidth],
                                 [point[0] + unit[0] * size, point[1] + unit[1] * size],
                             ]],
                         },
@@ -834,7 +838,7 @@ export default {
             if (artwork.last_verified) {
                 html += `<div class='value'><span class='key'>location checked:</span>${this.escapeHtml(this.formatDate(artwork.last_verified))}</div><br>`
             }
-            if (artwork.location_verdict) {
+            if (artwork.location_verdict && String(artwork.location_verdict).toLowerCase() !== 'moved') {
                 html += `<div class='value'><span class='key'>location review:</span>${this.escapeHtml(artwork.location_verdict)}</div><br>`
             }
             if (artwork.gallery) {
