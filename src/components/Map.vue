@@ -227,7 +227,9 @@ export default {
         initializeMapWhenReady() {
             if (!this.artworks || !this.locations || this.map) return
             const joinedArtworks = this.join_location(this.filterMoved(this.artworks), this.locations)
-            this.initMap(this.to_geojson(this.jitter(joinedArtworks)))
+            const geojson = this.to_geojson(this.jitter(joinedArtworks))
+            this.cachedGeojson = geojson
+            this.initMap(geojson)
         },
 
         isMobile() {
@@ -565,10 +567,10 @@ export default {
                         'line-join': 'round',
                     },
                     paint: {
-                        'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#FFFFFF'],
+                        'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#BFC0C2'],
                         'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3, 1.5],
-                        'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
-                        'line-blur': ['case', ['boolean', ['feature-state', 'hover'], false], 0, 0.8],
+                        'line-opacity': 1,
+                        'line-blur': 0,
                     },
                 }, 'clusters');
                 map.addLayer({
@@ -576,8 +578,8 @@ export default {
                     type: 'fill',
                     source: 'moved-arrows',
                     paint: {
-                        'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#FFFFFF'],
-                        'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
+                        'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#BFC0C2'],
+                        'fill-opacity': 1,
                     },
                 }, 'clusters');
                 map.addLayer({
@@ -598,8 +600,8 @@ export default {
                         'text-field': ['get', 'date'],
                         'text-font': ['DIN Offc Pro Medium'],
                         'text-size': 11,
-                        'text-anchor': 'top',
-                        'text-offset': [0, 1.15],
+                        'text-anchor': 'bottom',
+                        'text-offset': [0, -0.65],
                     },
                     paint: {
                         'text-color': '#FF4F00',
@@ -659,22 +661,22 @@ export default {
             return {
                 type: 'FeatureCollection',
                 features: this.showMoved ? this.moves.map((move, index) => {
-                    const from = this.locations?.[move.from_location_id];
-                    const to = this.locations?.[move.to_location_id];
-                    if (!from || !to) return null;
-                    const dx = to.longitude - from.longitude;
-                    const dy = to.latitude - from.latitude;
+                    const endpoints = this.movedEndpointCoordinates(move);
+                    if (!endpoints) return null;
+                    const { from, to } = endpoints;
+                    const dx = to[0] - from[0];
+                    const dy = to[1] - from[1];
                     const distance = Math.max(Math.hypot(dx, dy), 0.01);
                     const bend = Math.min(distance * 0.18, 2);
                     const control = [
-                        (from.longitude + to.longitude) / 2 - (dy / distance) * bend,
-                        (from.latitude + to.latitude) / 2 + (dx / distance) * bend,
+                        (from[0] + to[0]) / 2 - (dy / distance) * bend,
+                        (from[1] + to[1]) / 2 + (dx / distance) * bend,
                     ];
                     const coordinates = Array.from({ length: 21 }, (_, step) => {
                         const t = step / 20;
                         return [
-                            (1 - t) ** 2 * from.longitude + 2 * (1 - t) * t * control[0] + t ** 2 * to.longitude,
-                            (1 - t) ** 2 * from.latitude + 2 * (1 - t) * t * control[1] + t ** 2 * to.latitude,
+                            (1 - t) ** 2 * from[0] + 2 * (1 - t) * t * control[0] + t ** 2 * to[0],
+                            (1 - t) ** 2 * from[1] + 2 * (1 - t) * t * control[1] + t ** 2 * to[1],
                         ];
                     });
                     return {
@@ -691,22 +693,22 @@ export default {
             return {
                 type: 'FeatureCollection',
                 features: this.showMoved ? this.moves.flatMap((move, index) => {
-                    const from = this.locations?.[move.from_location_id];
-                    const to = this.locations?.[move.to_location_id];
-                    if (!from || !to) return [];
+                    const endpoints = this.movedEndpointCoordinates(move);
+                    if (!endpoints) return [];
+                    const { from, to } = endpoints;
                     const date = this.formatDate(move.datetime);
                     return [
                         {
                             type: 'Feature',
                             id: `${index}-from`,
                             properties: { move_id: String(index), date },
-                            geometry: { type: 'Point', coordinates: [from.longitude, from.latitude] },
+                            geometry: { type: 'Point', coordinates: from },
                         },
                         {
                             type: 'Feature',
                             id: `${index}-to`,
                             properties: { move_id: String(index), date },
-                            geometry: { type: 'Point', coordinates: [to.longitude, to.latitude] },
+                            geometry: { type: 'Point', coordinates: to },
                         },
                     ];
                 }) : [],
@@ -731,25 +733,25 @@ export default {
             return {
                 type: 'FeatureCollection',
                 features: this.showMoved ? this.moves.map((move, index) => {
-                    const from = this.locations?.[move.from_location_id];
-                    const to = this.locations?.[move.to_location_id];
-                    if (!from || !to) return null;
+                    const endpoints = this.movedEndpointCoordinates(move);
+                    if (!endpoints) return null;
+                    const { from, to } = endpoints;
                     const t = 0.68;
-                    const dx = to.longitude - from.longitude;
-                    const dy = to.latitude - from.latitude;
+                    const dx = to[0] - from[0];
+                    const dy = to[1] - from[1];
                     const distance = Math.max(Math.hypot(dx, dy), 0.01);
                     const bend = Math.min(distance * 0.18, 2);
                     const control = [
-                        (from.longitude + to.longitude) / 2 - (dy / distance) * bend,
-                        (from.latitude + to.latitude) / 2 + (dx / distance) * bend,
+                        (from[0] + to[0]) / 2 - (dy / distance) * bend,
+                        (from[1] + to[1]) / 2 + (dx / distance) * bend,
                     ];
                     const point = [
-                        (1 - t) ** 2 * from.longitude + 2 * (1 - t) * t * control[0] + t ** 2 * to.longitude,
-                        (1 - t) ** 2 * from.latitude + 2 * (1 - t) * t * control[1] + t ** 2 * to.latitude,
+                        (1 - t) ** 2 * from[0] + 2 * (1 - t) * t * control[0] + t ** 2 * to[0],
+                        (1 - t) ** 2 * from[1] + 2 * (1 - t) * t * control[1] + t ** 2 * to[1],
                     ];
                     const tangent = [
-                        2 * (1 - t) * (control[0] - from.longitude) + 2 * t * (to.longitude - control[0]),
-                        2 * (1 - t) * (control[1] - from.latitude) + 2 * t * (to.latitude - control[1]),
+                        2 * (1 - t) * (control[0] - from[0]) + 2 * t * (to[0] - control[0]),
+                        2 * (1 - t) * (control[1] - from[1]) + 2 * t * (to[1] - control[1]),
                     ];
                     const length = Math.max(Math.hypot(tangent[0], tangent[1]), 0.01);
                     const unit = [tangent[0] / length, tangent[1] / length];
@@ -775,6 +777,31 @@ export default {
                         },
                     };
                 }).filter(Boolean) : [],
+            };
+        },
+
+        movedEndpointCoordinates(move) {
+            const from = this.locations?.[move.from_location_id];
+            const to = this.locations?.[move.to_location_id];
+            if (!from || !to) return null;
+
+            const artwork = this.artworks?.find(item => item.artwork_id === move.artwork_id);
+            const artworkFeature = this.cachedGeojson?.features?.find(feature =>
+                String(feature.properties?.artwork_id) === String(move.artwork_id)
+            );
+            const destination = [to.longitude, to.latitude];
+            const artworkPoint = artworkFeature?.geometry?.coordinates ||
+                (artwork?.Longitude != null && artwork?.Latitude != null
+                    ? [artwork.Longitude, artwork.Latitude]
+                    : destination);
+            const offset = [
+                artworkPoint[0] - destination[0],
+                artworkPoint[1] - destination[1],
+            ];
+
+            return {
+                from: [from.longitude + offset[0], from.latitude + offset[1]],
+                to: artworkPoint,
             };
         },
 
