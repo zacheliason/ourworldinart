@@ -20739,5 +20739,992 @@
     "longitude": -111.6621118,
     "name": "Joey's, 20 N. Freedom Blvd., Provo, UT, US",
     "header": "Provo, United States"
+  },
+  "legacy-location:2959": {
+    "location_id": "legacy-location:2959",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Philip A. and Lynn G. Straus Collection, New York, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:2960": {
+    "location_id": "legacy-location:2960",
+    "latitude": 42.583645,
+    "longitude": -83.2454883,
+    "name": "Gilbert B. and Lila Silverman Collection, Bloomfield Hills, Michigan",
+    "header": "Bloomfield Hills, Michigan"
+  },
+  "legacy-location:2961": {
+    "location_id": "legacy-location:2961",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Elizabeth R. and Michael M. Rea Collection, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:2962": {
+    "location_id": "legacy-location:2962",
+    "latitude": 51.1638175,
+    "longitude": 10.4478313,
+    "name": "Private collection, Germany",
+    "header": "Germany"
+  },
+  "legacy-location:2963": {
+    "location_id": "legacy-location:2963",
+    "latitude": 1.2902557,
+    "longitude": 103.8514709,
+    "name": "National Gallery Singapore, Singapore",
+    "header": "Singapore"
+  },
+  "legacy-location:2964": {
+    "location_id": "legacy-location:2964",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Assadour O. Tavitian Trust, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:2965": {
+    "location_id": "legacy-location:2965",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "The Frick Collection, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:2966": {
+    "location_id": "legacy-location:2966",
+    "latitude": 48.8534951,
+    "longitude": 2.3483915,
+    "name": "Private collection (artist's descendants), Paris",
+    "header": "Paris"
+  },
+  "legacy-location:2967": {
+    "location_id": "legacy-location:2967",
+    "latitude": 48.4197241,
+    "longitude": -123.3678678,
+    "name": "Royal BC Museum, Victoria",
+    "header": "Victoria"
+  },
+  "legacy-location:2968": {
+    "location_id": "legacy-location:2968",
+    "latitude": 52.3723035,
+    "longitude": -126.7556778,
+    "name": "Nuxalk Nation / Snuxyaltwa family, Bella Coola, British Columbia",
+    "header": "Bella Coola, British Columbia"
+  },
+  "legacy-location:2969": {
+    "location_id": "legacy-location:2969",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Douglas Latchford family collection / estate, London",
+    "header": "London"
+  },
+  "legacy-location:2970": {
+    "location_id": "legacy-location:2970",
+    "latitude": 11.5730391,
+    "longitude": 104.857807,
+    "name": "Ministry of Culture and Fine Arts, Cambodia, Phnom Penh",
+    "header": "Phnom Penh"
+  },
+  "legacy-location:2971": {
+    "location_id": "legacy-location:2971",
+    "latitude": 43.6676565,
+    "longitude": -79.3946988,
+    "name": "Royal Ontario Museum, Toronto",
+    "header": "Toronto"
+  },
+  "legacy-location:2972": {
+    "location_id": "legacy-location:2972",
+    "latitude": 52.8482697,
+    "longitude": -108.9434281,
+    "name": "Chief Poundmaker Museum / Poundmaker family, Poundmaker Cree Nation, Poundmaker Cree Nation, Saskatchewan",
+    "header": "Poundmaker Cree Nation, Saskatchewan"
+  },
+  "legacy-location:2973": {
+    "location_id": "legacy-location:2973",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Private collection, London",
+    "header": "London"
+  },
+  "legacy-location:2974": {
+    "location_id": "legacy-location:2974",
+    "latitude": 52.3730796,
+    "longitude": 4.8924534,
+    "name": "Private collection (A.H. Nijhoff), Amsterdam",
+    "header": "Amsterdam"
+  },
+  "legacy-location:2975": {
+    "location_id": "legacy-location:2975",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Tate and Museum of the Home (joint), London",
+    "header": "London"
+  },
+  "legacy-location:2976": {
+    "location_id": "legacy-location:2976",
+    "latitude": 52.5094628,
+    "longitude": 13.3645625,
+    "name": "Ethnologisches Museum, Staatliche Museen zu Berlin, Berlin",
+    "header": "Berlin"
+  },
+  "legacy-location:2977": {
+    "location_id": "legacy-location:2977",
+    "latitude": 10.835,
+    "longitude": -73.675,
+    "name": "Kogi (Kágaba) community, via Government of Colombia, Sierra Nevada de Santa Marta, Colombia",
+    "header": "Sierra Nevada de Santa Marta, Colombia"
+  },
+  "legacy-location:2978": {
+    "location_id": "legacy-location:2978",
+    "latitude": 52.9692892,
+    "longitude": -2.6838472,
+    "name": "Private collection (2021 auction buyer, export barred), Whitchurch",
+    "header": "Whitchurch"
+  },
+  "legacy-location:2979": {
+    "location_id": "legacy-location:2979",
+    "latitude": 24.5337913,
+    "longitude": 54.3982453,
+    "name": "Louvre Abu Dhabi, Abu Dhabi",
+    "header": "Abu Dhabi"
+  },
+  "legacy-location:2980": {
+    "location_id": "legacy-location:2980",
+    "latitude": 53.4660226,
+    "longitude": -2.2330858,
+    "name": "Manchester Museum, University of Manchester, Manchester",
+    "header": "Manchester"
+  },
+  "legacy-location:2981": {
+    "location_id": "legacy-location:2981",
+    "latitude": -13.9805252,
+    "longitude": 136.5868801,
+    "name": "Anindilyakwa community / Anindilyakwa Land Council, Umbakumba, Groote Eylandt, Northern Territory",
+    "header": "Umbakumba, Groote Eylandt, Northern Territory"
+  },
+  "legacy-location:2982": {
+    "location_id": "legacy-location:2982",
+    "latitude": 55.9533456,
+    "longitude": -3.1883749,
+    "name": "National Museum of Scotland (National Museums Scotland), Edinburgh",
+    "header": "Edinburgh"
+  },
+  "legacy-location:2983": {
+    "location_id": "legacy-location:2983",
+    "latitude": 55.0326819,
+    "longitude": -129.5788474,
+    "name": "Hli G̱oothl Wilp-Adoḵshl Nisg̱a'a — Nisga'a Museum, Lax̱g̱alts'ap, British Columbia",
+    "header": "Lax̱g̱alts'ap, British Columbia"
+  },
+  "legacy-location:2984": {
+    "location_id": "legacy-location:2984",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Josie and Julian Robertson Collection, New York, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:2985": {
+    "location_id": "legacy-location:2985",
+    "latitude": 40.416782,
+    "longitude": -3.703507,
+    "name": "Bernat Gallery, Madrid",
+    "header": "Madrid"
+  },
+  "legacy-location:2986": {
+    "location_id": "legacy-location:2986",
+    "latitude": 40.4137925,
+    "longitude": -3.6920407,
+    "name": "Museo Nacional del Prado, Madrid",
+    "header": "Madrid"
+  },
+  "legacy-location:2987": {
+    "location_id": "legacy-location:2987",
+    "latitude": 41.8755616,
+    "longitude": -87.6244212,
+    "name": "Marilyn and Larry Fields Collection, Chicago, Illinois",
+    "header": "Chicago, United States"
+  },
+  "legacy-location:2988": {
+    "location_id": "legacy-location:2988",
+    "latitude": 41.8972217,
+    "longitude": -87.6211234,
+    "name": "Museum of Contemporary Art Chicago, Chicago, Illinois",
+    "header": "Chicago, United States"
+  },
+  "legacy-location:2989": {
+    "location_id": "legacy-location:2989",
+    "latitude": 50.5331612,
+    "longitude": 2.1523287,
+    "name": "Private collection (Alana Collection, winning bidder, export blocked), Senlis",
+    "header": "Senlis"
+  },
+  "legacy-location:2990": {
+    "location_id": "legacy-location:2990",
+    "latitude": 52.3730796,
+    "longitude": 4.8924534,
+    "name": "Private collection, Amsterdam",
+    "header": "Amsterdam"
+  },
+  "legacy-location:2991": {
+    "location_id": "legacy-location:2991",
+    "latitude": 6.9104168,
+    "longitude": 79.8609194,
+    "name": "National Museum of Colombo, Colombo",
+    "header": "Colombo"
+  },
+  "legacy-location:2992": {
+    "location_id": "legacy-location:2992",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Private collection (Emily Fisher Landau / Fisher Landau Center for Art), New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:2993": {
+    "location_id": "legacy-location:2993",
+    "latitude": 41.6833813,
+    "longitude": -86.2500066,
+    "name": "Estate of Ernestine Morris Carmichael Raclin, South Bend, Indiana",
+    "header": "South Bend, Indiana"
+  },
+  "legacy-location:2994": {
+    "location_id": "legacy-location:2994",
+    "latitude": 41.7045677,
+    "longitude": -86.2382203,
+    "name": "Raclin Murphy Museum of Art, University of Notre Dame, South Bend, Indiana",
+    "header": "South Bend, Indiana"
+  },
+  "legacy-location:2995": {
+    "location_id": "legacy-location:2995",
+    "latitude": 40.416782,
+    "longitude": -3.703507,
+    "name": "Private collection, Madrid",
+    "header": "Madrid"
+  },
+  "legacy-location:2996": {
+    "location_id": "legacy-location:2996",
+    "latitude": 22.3009979,
+    "longitude": 114.1591398,
+    "name": "M+, Hong Kong",
+    "header": "Hong Kong"
+  },
+  "legacy-location:2997": {
+    "location_id": "legacy-location:2997",
+    "latitude": 34.0536923,
+    "longitude": -118.2427676,
+    "name": "Fowler Museum at UCLA, Los Angeles",
+    "header": "Los Angeles, United States"
+  },
+  "legacy-location:2998": {
+    "location_id": "legacy-location:2998",
+    "latitude": 6.6985605,
+    "longitude": -1.6233086,
+    "name": "Manhyia Palace Museum / Asantehene Otumfuo Osei Tutu II, Kumasi",
+    "header": "Kumasi"
+  },
+  "legacy-location:2999": {
+    "location_id": "legacy-location:2999",
+    "latitude": 50.8579855,
+    "longitude": 5.6969882,
+    "name": "Private collection via Zebregs&Röell at TEFAF, Maastricht",
+    "header": "Maastricht"
+  },
+  "legacy-location:3000": {
+    "location_id": "legacy-location:3000",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Victoria and Albert Museum and British Museum, London",
+    "header": "London"
+  },
+  "legacy-location:3001": {
+    "location_id": "legacy-location:3001",
+    "latitude": 6.7041635,
+    "longitude": -1.6159392,
+    "name": "Manhyia Palace Museum, Kumasi",
+    "header": "Kumasi"
+  },
+  "legacy-location:3002": {
+    "location_id": "legacy-location:3002",
+    "latitude": 52.1902006,
+    "longitude": 0.1222558,
+    "name": "Trinity College and Museum of Archaeology and Anthropology, University of Cambridge, Cambridge",
+    "header": "Cambridge"
+  },
+  "legacy-location:3003": {
+    "location_id": "legacy-location:3003",
+    "latitude": -34.0213901,
+    "longitude": 151.2259489,
+    "name": "La Perouse Aboriginal Community (interim care: Chau Chak Wing Museum, University of Sydney), Sydney (future visitor centre at Kurnell, Kamay/Botany Bay)",
+    "header": "Sydney (future visitor centre at Kurnell, Kamay/Botany Bay)"
+  },
+  "legacy-location:3004": {
+    "location_id": "legacy-location:3004",
+    "latitude": 13.7524938,
+    "longitude": 100.4935089,
+    "name": "Bangkok National Museum (National Museum Bangkok), Bangkok",
+    "header": "Bangkok"
+  },
+  "legacy-location:3005": {
+    "location_id": "legacy-location:3005",
+    "latitude": 52.5173885,
+    "longitude": 13.3951309,
+    "name": "Pergamonmuseum South Wing, Berlin",
+    "header": "Berlin"
+  },
+  "legacy-location:3006": {
+    "location_id": "legacy-location:3006",
+    "latitude": 52.5173885,
+    "longitude": 13.3951309,
+    "name": "Storage / interim locations, then Pergamonmuseum North Wing (Islamic Art) or depot, Berlin",
+    "header": "Berlin"
+  },
+  "legacy-location:3007": {
+    "location_id": "legacy-location:3007",
+    "latitude": 48.1371079,
+    "longitude": 11.5753822,
+    "name": "Private collection via Ketterer Kunst auction, Munich",
+    "header": "Munich"
+  },
+  "legacy-location:3008": {
+    "location_id": "legacy-location:3008",
+    "latitude": 47.5581077,
+    "longitude": 7.5878261,
+    "name": "Im Obersteg Foundation, deposit at Kunstmuseum Basel, Basel",
+    "header": "Basel"
+  },
+  "legacy-location:3009": {
+    "location_id": "legacy-location:3009",
+    "latitude": 52.1902006,
+    "longitude": 0.1222558,
+    "name": "Museum of Archaeology and Anthropology, University of Cambridge, Cambridge",
+    "header": "Cambridge"
+  },
+  "legacy-location:3010": {
+    "location_id": "legacy-location:3010",
+    "latitude": 0.3358574,
+    "longitude": 32.5825786,
+    "name": "Uganda Museum, Kampala",
+    "header": "Kampala"
+  },
+  "legacy-location:3011": {
+    "location_id": "legacy-location:3011",
+    "latitude": 47.5581077,
+    "longitude": 7.5878261,
+    "name": "Pace and Gray (Art Basel Basel, Unlimited), Basel",
+    "header": "Basel"
+  },
+  "legacy-location:3012": {
+    "location_id": "legacy-location:3012",
+    "latitude": -20.1243324,
+    "longitude": -44.2186738,
+    "name": "Instituto Inhotim, Brumadinho",
+    "header": "Brumadinho"
+  },
+  "legacy-location:3013": {
+    "location_id": "legacy-location:3013",
+    "latitude": 50.0820384,
+    "longitude": 8.2416556,
+    "name": "Commission / Reinhard Ernst collection, Wiesbaden",
+    "header": "Wiesbaden"
+  },
+  "legacy-location:3014": {
+    "location_id": "legacy-location:3014",
+    "latitude": 50.0784811,
+    "longitude": 8.2459489,
+    "name": "Museum Reinhard Ernst, Wiesbaden",
+    "header": "Wiesbaden"
+  },
+  "legacy-location:3015": {
+    "location_id": "legacy-location:3015",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Christie's (auction, private consignor), London",
+    "header": "London"
+  },
+  "legacy-location:3016": {
+    "location_id": "legacy-location:3016",
+    "latitude": 11.5654592,
+    "longitude": 104.929295,
+    "name": "National Museum of Cambodia, Phnom Penh",
+    "header": "Phnom Penh"
+  },
+  "legacy-location:3017": {
+    "location_id": "legacy-location:3017",
+    "latitude": 40.0774342,
+    "longitude": 116.6074865,
+    "name": "The Palace Museum, Beijing",
+    "header": "Beijing"
+  },
+  "legacy-location:3018": {
+    "location_id": "legacy-location:3018",
+    "latitude": 22.3015389,
+    "longitude": 114.1561984,
+    "name": "Hong Kong Palace Museum, Hong Kong",
+    "header": "Hong Kong"
+  },
+  "legacy-location:3019": {
+    "location_id": "legacy-location:3019",
+    "latitude": 48.2083537,
+    "longitude": 16.3725042,
+    "name": "Private collection (Lower Austrian physicians' collection, donation), Vienna",
+    "header": "Vienna"
+  },
+  "legacy-location:3020": {
+    "location_id": "legacy-location:3020",
+    "latitude": -19.6481652,
+    "longitude": 134.1899847,
+    "name": "Nyinkka Nyunyu Art and Culture Centre, Warumungu community, Tennant Creek, Northern Territory",
+    "header": "Tennant Creek, Northern Territory"
+  },
+  "legacy-location:3021": {
+    "location_id": "legacy-location:3021",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "International private collector (via Ordovas, London reported), London",
+    "header": "London"
+  },
+  "legacy-location:3022": {
+    "location_id": "legacy-location:3022",
+    "latitude": 48.8611473,
+    "longitude": 2.3380277,
+    "name": "Musee du Louvre, Paris",
+    "header": "Paris"
+  },
+  "legacy-location:3023": {
+    "location_id": "legacy-location:3023",
+    "latitude": 51.4421796,
+    "longitude": -0.0613245,
+    "name": "Horniman Museum and Gardens, London",
+    "header": "London"
+  },
+  "legacy-location:3024": {
+    "location_id": "legacy-location:3024",
+    "latitude": 48.8588897,
+    "longitude": 2.320041,
+    "name": "Perrotin gallery and artist, Paris",
+    "header": "Paris"
+  },
+  "legacy-location:3025": {
+    "location_id": "legacy-location:3025",
+    "latitude": 48.8588897,
+    "longitude": 2.320041,
+    "name": "Centre Pompidou / Musée national d'art moderne, Paris",
+    "header": "Paris"
+  },
+  "legacy-location:3026": {
+    "location_id": "legacy-location:3026",
+    "latitude": 52.3730796,
+    "longitude": 4.8924534,
+    "name": "Wereldmuseum, Dutch State Collection, Amsterdam",
+    "header": "Amsterdam"
+  },
+  "legacy-location:3027": {
+    "location_id": "legacy-location:3027",
+    "latitude": -6.1754049,
+    "longitude": 106.827168,
+    "name": "National Museum of Indonesia (Museum Nasional), Jakarta",
+    "header": "Jakarta"
+  },
+  "legacy-location:3028": {
+    "location_id": "legacy-location:3028",
+    "latitude": 37.5666791,
+    "longitude": 126.9782914,
+    "name": "National Museum of Modern and Contemporary Art, Korea (MMCA), Seoul",
+    "header": "Seoul"
+  },
+  "legacy-location:3029": {
+    "location_id": "legacy-location:3029",
+    "latitude": 42.282398,
+    "longitude": -73.3123684,
+    "name": "Aso O. Tavitian Foundation, Stockbridge, Massachusetts",
+    "header": "Stockbridge, Massachusetts"
+  },
+  "legacy-location:3030": {
+    "location_id": "legacy-location:3030",
+    "latitude": 46.2017559,
+    "longitude": 6.1466014,
+    "name": "Olivier Varenne and Guillaume Levy-Lambert (MONAD), Geneva",
+    "header": "Geneva"
+  },
+  "legacy-location:3031": {
+    "location_id": "legacy-location:3031",
+    "latitude": 37.9792895,
+    "longitude": 23.7260415,
+    "name": "The artist",
+    "header": "unknown"
+  },
+  "legacy-location:3032": {
+    "location_id": "legacy-location:3032",
+    "latitude": 51.8456176,
+    "longitude": -0.9267193,
+    "name": "Estate of Jacob, 4th Baron Rothschild, Waddesdon",
+    "header": "Waddesdon"
+  },
+  "legacy-location:3033": {
+    "location_id": "legacy-location:3033",
+    "latitude": 25.7741566,
+    "longitude": -80.1935973,
+    "name": "Jorge M. and Darlene Pérez Collection, Miami",
+    "header": "Miami, United States"
+  },
+  "legacy-location:3034": {
+    "location_id": "legacy-location:3034",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Private collection (Clémence and William von Mueffling), New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3035": {
+    "location_id": "legacy-location:3035",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Private collection (Leonard A. Lauder), New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3036": {
+    "location_id": "legacy-location:3036",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Private collection (Spencer House), London",
+    "header": "London"
+  },
+  "legacy-location:3037": {
+    "location_id": "legacy-location:3037",
+    "latitude": 51.2211097,
+    "longitude": 4.3997081,
+    "name": "Private collection, Antwerp",
+    "header": "Antwerp"
+  },
+  "legacy-location:3038": {
+    "location_id": "legacy-location:3038",
+    "latitude": 51.2211097,
+    "longitude": 4.3997081,
+    "name": "KMSKA / Flemish Community Collection, Antwerp",
+    "header": "Antwerp"
+  },
+  "legacy-location:3039": {
+    "location_id": "legacy-location:3039",
+    "latitude": 42.1497514,
+    "longitude": -77.0541641,
+    "name": "Corning Museum of Glass, Corning, New York",
+    "header": "Corning, United States"
+  },
+  "legacy-location:3040": {
+    "location_id": "legacy-location:3040",
+    "latitude": 39.738331,
+    "longitude": -75.5527467,
+    "name": "Jeffrey and Carol Horvitz Collection, Wilmington",
+    "header": "Wilmington"
+  },
+  "legacy-location:3041": {
+    "location_id": "legacy-location:3041",
+    "latitude": 50.8512438,
+    "longitude": 5.6909768,
+    "name": "David Levy gallery (TEFAF Maastricht), Maastricht",
+    "header": "Maastricht"
+  },
+  "legacy-location:3042": {
+    "location_id": "legacy-location:3042",
+    "latitude": 50.8579855,
+    "longitude": 5.6969882,
+    "name": "Agnews (TEFAF), Maastricht",
+    "header": "Maastricht"
+  },
+  "legacy-location:3043": {
+    "location_id": "legacy-location:3043",
+    "latitude": 50.8579855,
+    "longitude": 5.6969882,
+    "name": "Caretto & Occhinegro (TEFAF Maastricht), Maastricht",
+    "header": "Maastricht"
+  },
+  "legacy-location:3044": {
+    "location_id": "legacy-location:3044",
+    "latitude": 50.8579855,
+    "longitude": 5.6969882,
+    "name": "Koetser Gallery (TEFAF), Maastricht",
+    "header": "Maastricht"
+  },
+  "legacy-location:3045": {
+    "location_id": "legacy-location:3045",
+    "latitude": 50.8579855,
+    "longitude": 5.6969882,
+    "name": "Galerie Pauline Pavec (TEFAF Maastricht), Maastricht",
+    "header": "Maastricht"
+  },
+  "legacy-location:3046": {
+    "location_id": "legacy-location:3046",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Oslo University Hospital, via Christie's, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3047": {
+    "location_id": "legacy-location:3047",
+    "latitude": 28.6138954,
+    "longitude": 77.2090057,
+    "name": "Kiran Nadar Museum of Art (KNMA), New Delhi",
+    "header": "New Delhi"
+  },
+  "legacy-location:3048": {
+    "location_id": "legacy-location:3048",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Sir Percival David Foundation, London",
+    "header": "London"
+  },
+  "legacy-location:3049": {
+    "location_id": "legacy-location:3049",
+    "latitude": 50.8467372,
+    "longitude": 4.352493,
+    "name": "Galerie David Lévy, Brussels",
+    "header": "Brussels"
+  },
+  "legacy-location:3050": {
+    "location_id": "legacy-location:3050",
+    "latitude": 24.4538352,
+    "longitude": 54.3774014,
+    "name": "Department of Culture and Tourism – Abu Dhabi (Abu Dhabi Collection), Abu Dhabi",
+    "header": "Abu Dhabi"
+  },
+  "legacy-location:3051": {
+    "location_id": "legacy-location:3051",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Robert Simon Fine Art, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3052": {
+    "location_id": "legacy-location:3052",
+    "latitude": 49.1082004,
+    "longitude": 6.1815828,
+    "name": "Centre Pompidou-Metz, Metz",
+    "header": "Metz"
+  },
+  "legacy-location:3053": {
+    "location_id": "legacy-location:3053",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "National Gallery storage / other wings / conservation (Sainsbury Wing closed Feb 2023), London",
+    "header": "London"
+  },
+  "legacy-location:3054": {
+    "location_id": "legacy-location:3054",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "National Gallery Sainsbury Wing (C C Land: The Wonder of Art rehang), London",
+    "header": "London"
+  },
+  "legacy-location:3055": {
+    "location_id": "legacy-location:3055",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "V&A Blythe House / V&A storage (South Kensington collections), London",
+    "header": "London"
+  },
+  "legacy-location:3056": {
+    "location_id": "legacy-location:3056",
+    "latitude": 51.54496,
+    "longitude": -0.0171772,
+    "name": "V&A East Storehouse, Here East, Queen Elizabeth Olympic Park, London",
+    "header": "London"
+  },
+  "legacy-location:3057": {
+    "location_id": "legacy-location:3057",
+    "latitude": 51.4965193,
+    "longitude": -0.2127794,
+    "name": "Blythe House, London",
+    "header": "London"
+  },
+  "legacy-location:3058": {
+    "location_id": "legacy-location:3058",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "V&A East Storehouse Study Centre, London",
+    "header": "London"
+  },
+  "legacy-location:3059": {
+    "location_id": "legacy-location:3059",
+    "latitude": 52.1518157,
+    "longitude": 4.4811089,
+    "name": "Wereldmuseum, Dutch State Collection (113) and Municipality of Rotterdam (6), Leiden",
+    "header": "Leiden"
+  },
+  "legacy-location:3060": {
+    "location_id": "legacy-location:3060",
+    "latitude": 6.4550575,
+    "longitude": 3.3941795,
+    "name": "National Museum, Lagos (National Commission for Museums and Monuments), Lagos",
+    "header": "Lagos"
+  },
+  "legacy-location:3061": {
+    "location_id": "legacy-location:3061",
+    "latitude": 6.3330586,
+    "longitude": 5.6221058,
+    "name": "Oba of Benin, via National Commission for Museums and Monuments, Benin City",
+    "header": "Benin City"
+  },
+  "legacy-location:3062": {
+    "location_id": "legacy-location:3062",
+    "latitude": 40.3627666,
+    "longitude": -75.9117629,
+    "name": "Freedman Gallery, Albright College, Reading, Pennsylvania",
+    "header": "Reading, Pennsylvania"
+  },
+  "legacy-location:3063": {
+    "location_id": "legacy-location:3063",
+    "latitude": 38.6254063,
+    "longitude": -90.190009,
+    "name": "John and Susan Horseman Collection, St. Louis, Missouri",
+    "header": "St. Louis, Missouri"
+  },
+  "legacy-location:3064": {
+    "location_id": "legacy-location:3064",
+    "latitude": 40.3496953,
+    "longitude": -74.6597376,
+    "name": "Henry and Rose Pearlman Foundation (long-term loan at Princeton University Art Museum since 1976), Princeton, New Jersey",
+    "header": "Princeton, New Jersey"
+  },
+  "legacy-location:3065": {
+    "location_id": "legacy-location:3065",
+    "latitude": 39.9527237,
+    "longitude": -75.1635262,
+    "name": "University of the Arts (UArts), Philadelphia",
+    "header": "Philadelphia, United States"
+  },
+  "legacy-location:3066": {
+    "location_id": "legacy-location:3066",
+    "latitude": 49.2608724,
+    "longitude": -123.113952,
+    "name": "Museum of Anthropology at UBC, Vancouver",
+    "header": "Vancouver"
+  },
+  "legacy-location:3067": {
+    "location_id": "legacy-location:3067",
+    "latitude": 55.0302204,
+    "longitude": -129.5909778,
+    "name": "Nisga'a Museum, Laxgalts'ap, British Columbia",
+    "header": "Laxgalts'ap, British Columbia"
+  },
+  "legacy-location:3068": {
+    "location_id": "legacy-location:3068",
+    "latitude": 33.4325135,
+    "longitude": -86.1148878,
+    "name": "Talladega College, Talladega",
+    "header": "Talladega"
+  },
+  "legacy-location:3069": {
+    "location_id": "legacy-location:3069",
+    "latitude": 48.8534951,
+    "longitude": 2.3483915,
+    "name": "Fondation Cartier, Boulevard Raspail (Rive Gauche), Paris",
+    "header": "Paris"
+  },
+  "legacy-location:3070": {
+    "location_id": "legacy-location:3070",
+    "latitude": 48.8534951,
+    "longitude": 2.3483915,
+    "name": "Fondation Cartier, 2 Place du Palais-Royal (former Grands Magasins du Louvre), Paris",
+    "header": "Paris"
+  },
+  "legacy-location:3071": {
+    "location_id": "legacy-location:3071",
+    "latitude": -35.2975906,
+    "longitude": 149.1012676,
+    "name": "National Gallery of Australia, via Tweed Regional Gallery, Canberra",
+    "header": "Canberra"
+  },
+  "legacy-location:3072": {
+    "location_id": "legacy-location:3072",
+    "latitude": -38.146917,
+    "longitude": 144.3569382,
+    "name": "Geelong Gallery, Geelong",
+    "header": "Geelong"
+  },
+  "legacy-location:3073": {
+    "location_id": "legacy-location:3073",
+    "latitude": 43.7697955,
+    "longitude": 11.2556404,
+    "name": "Private collection via Robilant+Voena, Florence",
+    "header": "Florence"
+  },
+  "legacy-location:3074": {
+    "location_id": "legacy-location:3074",
+    "latitude": 43.76873,
+    "longitude": 11.25359,
+    "name": "Gallerie degli Uffizi, Florence",
+    "header": "Florence"
+  },
+  "legacy-location:3075": {
+    "location_id": "legacy-location:3075",
+    "latitude": 44.6377349,
+    "longitude": -73.7563494,
+    "name": "Studio Museum in Harlem former building/storage (144 West 125th Street site, closed 2018), New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3076": {
+    "location_id": "legacy-location:3076",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Studio Museum in Harlem new building (144 West 125th Street), New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3077": {
+    "location_id": "legacy-location:3077",
+    "latitude": 40.7127281,
+    "longitude": -74.0060152,
+    "name": "Kallir Family / Galerie St. Etienne, New York, New York",
+    "header": "New York, United States"
+  },
+  "legacy-location:3078": {
+    "location_id": "legacy-location:3078",
+    "latitude": 37.780315,
+    "longitude": -122.4159922,
+    "name": "Asian Art Museum of San Francisco, San Francisco",
+    "header": "San Francisco, United States"
+  },
+  "legacy-location:3079": {
+    "location_id": "legacy-location:3079",
+    "latitude": 13.7524938,
+    "longitude": 100.4935089,
+    "name": "National Museum Bangkok / Fine Arts Department of Thailand, Bangkok",
+    "header": "Bangkok"
+  },
+  "legacy-location:3080": {
+    "location_id": "legacy-location:3080",
+    "latitude": 52.1518157,
+    "longitude": 4.4811089,
+    "name": "Naturalis Biodiversity Center, Leiden",
+    "header": "Leiden"
+  },
+  "legacy-location:3081": {
+    "location_id": "legacy-location:3081",
+    "latitude": -6.176228,
+    "longitude": 106.8216525,
+    "name": "National Museum of Indonesia, Jakarta",
+    "header": "Jakarta"
+  },
+  "legacy-location:3082": {
+    "location_id": "legacy-location:3082",
+    "latitude": 48.1371079,
+    "longitude": 11.5753822,
+    "name": "Private collection (on loan Bayerisches Nationalmuseum since 1981), Munich",
+    "header": "Munich"
+  },
+  "legacy-location:3083": {
+    "location_id": "legacy-location:3083",
+    "latitude": 51.5074456,
+    "longitude": -0.1277653,
+    "name": "Douglas Latchford family / estate, London",
+    "header": "London"
+  },
+  "legacy-location:3084": {
+    "location_id": "legacy-location:3084",
+    "latitude": 43.7697955,
+    "longitude": 11.2556404,
+    "name": "Private collection, Florence",
+    "header": "Florence"
+  },
+  "legacy-location:3085": {
+    "location_id": "legacy-location:3085",
+    "latitude": 41.8933203,
+    "longitude": 12.4829321,
+    "name": "Palazzo Barberini / Gallerie Nazionali di Arte Antica, Rome",
+    "header": "Rome"
+  },
+  "legacy-location:3086": {
+    "location_id": "legacy-location:3086",
+    "latitude": 48.8609943,
+    "longitude": 2.2979696,
+    "name": "Musée du quai Branly – Jacques Chirac, Paris",
+    "header": "Paris"
+  },
+  "legacy-location:3087": {
+    "location_id": "legacy-location:3087",
+    "latitude": 5.3335507,
+    "longitude": -4.024175,
+    "name": "Musée des Civilisations de Côte d'Ivoire, Abidjan",
+    "header": "Abidjan"
+  },
+  "legacy-location:3088": {
+    "location_id": "legacy-location:3088",
+    "latitude": 34.0536923,
+    "longitude": -118.2427676,
+    "name": "LACMA former galleries/storage (Pereira/Hardy Holzman buildings, demolished/replaced), Los Angeles",
+    "header": "Los Angeles, United States"
+  },
+  "legacy-location:3089": {
+    "location_id": "legacy-location:3089",
+    "latitude": 34.0628561,
+    "longitude": -118.3573303,
+    "name": "LACMA David Geffen Galleries, Los Angeles",
+    "header": "Los Angeles, United States"
+  },
+  "legacy-location:3090": {
+    "location_id": "legacy-location:3090",
+    "latitude": 38.8950982,
+    "longitude": -77.0363849,
+    "name": "Smithsonian National Museum of Asian Art, Washington, DC",
+    "header": "Washington, United States"
+  },
+  "legacy-location:3091": {
+    "location_id": "legacy-location:3091",
+    "latitude": 28.6138954,
+    "longitude": 77.2090057,
+    "name": "National Museum, New Delhi / Government of India, New Delhi",
+    "header": "New Delhi"
+  },
+  "legacy-location:3092": {
+    "location_id": "legacy-location:3092",
+    "latitude": 18.384239,
+    "longitude": -66.05344,
+    "name": "Diana and Moises Berezdivin Collection, San Juan, Puerto Rico",
+    "header": "San Juan, Puerto Rico"
+  },
+  "legacy-location:3093": {
+    "location_id": "legacy-location:3093",
+    "latitude": 46.212083,
+    "longitude": 6.1457199,
+    "name": "Ethnographic Museum at University of Zurich (14), Museum Rietberg Zurich (2), Musée d'Ethnographie de Genève (2), Zurich / Geneva",
+    "header": "Zurich / Geneva"
+  },
+  "legacy-location:3094": {
+    "location_id": "legacy-location:3094",
+    "latitude": 49.2764624,
+    "longitude": -0.7024738,
+    "name": "Bayeux Tapestry Museum, Bayeux",
+    "header": "Bayeux"
+  },
+  "legacy-location:3095": {
+    "location_id": "legacy-location:3095",
+    "latitude": 59.3251172,
+    "longitude": 18.0710935,
+    "name": "National Museums of World Culture (Världskulturmuseerna), Sweden, Stockholm",
+    "header": "Stockholm"
+  },
+  "legacy-location:3096": {
+    "location_id": "legacy-location:3096",
+    "latitude": 6.4550575,
+    "longitude": 3.3941795,
+    "name": "National Commission for Museums and Monuments / National Museum, Lagos, Lagos",
+    "header": "Lagos"
+  },
+  "legacy-location:3097": {
+    "location_id": "legacy-location:3097",
+    "latitude": 36.0804305,
+    "longitude": -79.7583718,
+    "name": "Bennett College (on long-term loan to North Carolina Museum of Art, Raleigh, 2011-2026), Greensboro, North Carolina / Raleigh",
+    "header": "Greensboro, North Carolina / Raleigh"
+  },
+  "legacy-location:3098": {
+    "location_id": "legacy-location:3098",
+    "latitude": 24.4538352,
+    "longitude": 54.3774014,
+    "name": "Guggenheim Abu Dhabi collection in storage / artist commission (assembled since 2009), Abu Dhabi",
+    "header": "Abu Dhabi"
+  },
+  "legacy-location:3099": {
+    "location_id": "legacy-location:3099",
+    "latitude": 24.4538352,
+    "longitude": 54.3774014,
+    "name": "Guggenheim Abu Dhabi, Saadiyat Cultural District, Abu Dhabi",
+    "header": "Abu Dhabi"
   }
 }

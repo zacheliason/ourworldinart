@@ -15,9 +15,28 @@ const [registry, locations, artistPages] = await Promise.all([
 const historyFiles = (await readdir(resolve(root, 'data/history'))).filter(name => name.endsWith('.jsonl')).sort()
 if (!historyFiles.length) throw new Error('No history snapshots found in data/history')
 const history = await readLines(`data/history/${historyFiles.at(-1)}`)
-const currentById = new Map(history.map(row => [row.artwork_id, row]))
 const movesPath = resolve(root, 'data/moves.jsonl')
 const moves = existsSync(movesPath) ? await readLines('data/moves.jsonl') : []
+const currentById = new Map(history.map(row => [row.artwork_id, row]))
+const latestMoveById = new Map()
+for (const move of moves) {
+  const latestMove = latestMoveById.get(move.artwork_id)
+  if (!latestMove || new Date(move.datetime) > new Date(latestMove.datetime)) {
+    latestMoveById.set(move.artwork_id, move)
+  }
+  const current = currentById.get(move.artwork_id)
+  if (!current || new Date(move.datetime) > new Date(current.datetime)) {
+    currentById.set(move.artwork_id, {
+      ...current,
+      artwork_id: move.artwork_id,
+      datetime: move.datetime,
+      location_id: move.to_location_id,
+      source: 'movement-research-2023-2026',
+      ...(move.to_gallery !== null && move.to_gallery !== undefined ? { gallery: move.to_gallery } : {}),
+      ...(move.to_on_view !== null && move.to_on_view !== undefined ? { on_view: move.to_on_view } : {}),
+    })
+  }
+}
 const sources = history.reduce((counts, row) => ({
   ...counts,
   [row.source]: (counts[row.source] || 0) + 1,
@@ -36,10 +55,19 @@ const runtime = {
   artworks: registry.map(record => {
     const current = currentById.get(record.artwork_id)
     const review = record.location_review
-    const reviewIsNewer = review?.checked_at && (!current?.datetime || review.checked_at > current.datetime)
+    const reviewIsNewer = review?.checked_at && (
+      !current?.datetime ||
+      new Date(review.checked_at) >= new Date(current.datetime)
+    )
+    const latestMove = latestMoveById.get(record.artwork_id)
+    const registryLocationIsMovedDestination = latestMove &&
+      record.location_id === latestMove.to_location_id &&
+      record.location_id !== current?.location_id
     const effectiveLocationId = reviewIsNewer && review.verdict === 'moved'
       ? record.location_id
-      : current?.location_id || record.location_id
+      : registryLocationIsMovedDestination
+        ? record.location_id
+        : current?.location_id || record.location_id
     return {
       ...record,
       image_status: record.image_status || (record.image ? 'unchecked' : 'missing'),
