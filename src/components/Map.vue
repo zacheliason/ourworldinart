@@ -562,6 +562,20 @@ export default {
                     data: this.movedArrowsGeojson(),
                 });
                 map.addLayer({
+                    id: 'moved-path-casing',
+                    type: 'line',
+                    source: 'moved-lines',
+                    layout: {
+                        'line-cap': 'round',
+                        'line-join': 'round',
+                    },
+                    paint: {
+                        'line-color': '#222',
+                        'line-width': 5,
+                        'line-opacity': 0.85,
+                    },
+                });
+                map.addLayer({
                     id: 'moved-paths',
                     type: 'line',
                     source: 'moved-lines',
@@ -570,9 +584,9 @@ export default {
                         'line-join': 'round',
                     },
                     paint: {
-                        'line-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#D0D1D3'],
-                        'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3, 2],
-                        'line-opacity': 1,
+                        'line-color': '#FF4F00',
+                        'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 3.5, 2.5],
+                        'line-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 1, 0.9],
                         'line-blur': 0,
                     },
                 });
@@ -581,8 +595,8 @@ export default {
                     type: 'fill',
                     source: 'moved-arrows',
                     paint: {
-                        'fill-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#D0D1D3'],
-                        'fill-opacity': 1,
+                        'fill-color': '#FF4F00',
+                        'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 1, 0.9],
                     },
                 });
                 map.addLayer({
@@ -590,9 +604,9 @@ export default {
                     type: 'circle',
                     source: 'moved-labels',
                     paint: {
-                        'circle-color': ['case', ['boolean', ['feature-state', 'hover'], false], '#FF4F00', '#FFFFFF'],
+                        'circle-color': '#FF4F00',
                         'circle-radius': ['case', ['boolean', ['feature-state', 'hover'], false], 5, 2.5],
-                        'circle-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.95, 0.28],
+                        'circle-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 1, 0.9],
                     },
                 });
                 map.addLayer({
