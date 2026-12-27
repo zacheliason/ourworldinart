@@ -29,7 +29,7 @@ This is a monthly snapshot, not a live availability service. A pin means an artw
 
 ## Run locally
 
-Use Node.js 20.19+ (20.x) or 22.12+. The repository pins the CI/development
+Use Node.js 22.18+. The repository pins the CI/development
 baseline in `.nvmrc` and npm will reject unsupported Node versions.
 
 ```sh
