@@ -1,5 +1,10 @@
 <template> 
     <div ref="mapContainer" class="map-container"></div>
+    <div v-if="showMoved" id="movement-legend" role="status" aria-label="Moved artwork legend">
+        <strong>Recent movements</strong>
+        <span><i class="legend-line"></i> previous location to current location</span>
+        <span><i class="legend-dot"></i> artwork location</span>
+    </div>
     <div id='popup' v-if="current_popup !== ''">
         <div @click='() => current_popup=""' class="x"></div>
         <div id='pop' v-html="current_popup"></div>
@@ -620,6 +625,7 @@ export default {
                     if (moveId) this.setMovedHover(moveId, false);
                 });
                 this.updateMovedLayer();
+                this.fitMovedBounds();
             });
 
             // Optimize event handlers
@@ -718,6 +724,28 @@ export default {
             this.map.getSource('moved-lines')?.setData(this.movedLinesGeojson());
             this.map.getSource('moved-labels')?.setData(this.movedLabelsGeojson());
             this.map.getSource('moved-arrows')?.setData(this.movedArrowsGeojson());
+        },
+
+        fitMovedBounds() {
+            if (!this.map || !this.showMoved || !this.moves.length) return;
+
+            const bounds = new mapboxgl.LngLatBounds();
+            let hasCoordinates = false;
+            for (const move of this.moves) {
+                const endpoints = this.movedEndpointCoordinates(move);
+                if (!endpoints) continue;
+                bounds.extend(endpoints.from);
+                bounds.extend(endpoints.to);
+                hasCoordinates = true;
+            }
+
+            if (hasCoordinates) {
+                this.map.fitBounds(bounds, {
+                    padding: this.is_mobile ? 48 : 96,
+                    maxZoom: 4.5,
+                    duration: 0,
+                });
+            }
         },
 
         setMovedHover(moveId, hover) {
@@ -935,6 +963,7 @@ export default {
     watch: {
         showMoved() {
             this.updateMovedLayer();
+            this.fitMovedBounds();
         },
         // Update the artistSearchQuery watcher to use debounce
         artistSearchQuery(newValue) {
@@ -982,6 +1011,54 @@ img {
 
 .map-container {
   flex: 1;
+}
+
+#movement-legend {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 2;
+    display: grid;
+    gap: .35rem;
+    min-width: 13rem;
+    padding: .75rem .9rem;
+    color: #fff;
+    background: rgba(34, 34, 34, .9);
+    border: 1px solid rgba(255, 255, 255, .28);
+    border-radius: 4px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .25);
+    font-family: 'futura-pt', sans-serif;
+    font-size: .75rem;
+    line-height: 1.3;
+}
+
+#movement-legend strong {
+    color: #ffb199;
+    font-size: .8rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+#movement-legend span {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+}
+
+.legend-line {
+    display: inline-block;
+    width: 1.4rem;
+    height: 2px;
+    background: #d0d1d3;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: .45rem;
+    height: .45rem;
+    margin: 0 .475rem;
+    border-radius: 50%;
+    background: #fff;
 }
 
 .last-updated {
