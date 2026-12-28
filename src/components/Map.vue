@@ -834,13 +834,13 @@ export default {
                 (artwork?.Longitude != null && artwork?.Latitude != null
                     ? [artwork.Longitude, artwork.Latitude]
                     : destination);
-            const offset = [
-                artworkPoint[0] - destination[0],
-                artworkPoint[1] - destination[1],
-            ];
 
             return {
-                from: [from.longitude + offset[0], from.latitude + offset[1]],
+                // Artwork dots sharing a destination are spread out to make them
+                // clickable. Keep the historical endpoint at its real location
+                // instead of applying that same spread offset: otherwise a short
+                // move remains short and its connector is hidden beneath the dots.
+                from: [from.longitude, from.latitude],
                 to: artworkPoint,
             };
         },
