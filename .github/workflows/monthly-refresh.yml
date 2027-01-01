@@ -30,7 +30,7 @@ jobs:
       - name: Check image links
         uses: lycheeverse/lychee-action@v2
         with:
-           args: --verbose --no-progress --root-dir dist 'dist/**/*.html'
+          args: --verbose --no-progress --root-dir dist 'dist/**/*.html'
           fail: true
       - name: Save changed data
         uses: stefanzweifel/git-auto-commit-action@v7
